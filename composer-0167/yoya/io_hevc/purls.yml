@@ -4,3 +4,5 @@
 - pkg:composer/yoya/io_hevc@1.4
 - pkg:composer/yoya/io_hevc@1.5
 - pkg:composer/yoya/io_hevc@1.6
+- pkg:composer/yoya/io_hevc@2.0
+- pkg:composer/yoya/io_hevc@2.1

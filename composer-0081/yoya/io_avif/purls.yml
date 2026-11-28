@@ -11,3 +11,5 @@
 - pkg:composer/yoya/io_avif@1.9
 - pkg:composer/yoya/io_avif@2.0
 - pkg:composer/yoya/io_avif@2.2
+- pkg:composer/yoya/io_avif@3.0
+- pkg:composer/yoya/io_avif@3.1

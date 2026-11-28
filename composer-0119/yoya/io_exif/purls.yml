@@ -1,1 +1,4 @@
 - pkg:composer/yoya/io_exif@1.2
+- pkg:composer/yoya/io_exif@2.0
+- pkg:composer/yoya/io_exif@2.1
+- pkg:composer/yoya/io_exif@2.1.1
