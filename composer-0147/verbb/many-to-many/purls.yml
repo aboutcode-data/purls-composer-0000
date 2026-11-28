@@ -17,6 +17,7 @@
 - pkg:composer/verbb/many-to-many@4.0.0-beta.1
 - pkg:composer/verbb/many-to-many@4.0.0-beta.2
 - pkg:composer/verbb/many-to-many@4.0.1
+- pkg:composer/verbb/many-to-many@4.0.10
 - pkg:composer/verbb/many-to-many@4.0.2
 - pkg:composer/verbb/many-to-many@4.0.3
 - pkg:composer/verbb/many-to-many@4.0.4
