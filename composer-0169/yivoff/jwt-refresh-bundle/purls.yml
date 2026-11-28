@@ -14,3 +14,4 @@
 - pkg:composer/yivoff/jwt-refresh-bundle@v2.2.0
 - pkg:composer/yivoff/jwt-refresh-bundle@v2.2.1
 - pkg:composer/yivoff/jwt-refresh-bundle@v3.0.0
+- pkg:composer/yivoff/jwt-refresh-bundle@v4.0.0
