@@ -9,3 +9,4 @@
 - pkg:composer/alies-dev/psalm-plugin-pest@1.0.0
 - pkg:composer/alies-dev/psalm-plugin-pest@1.0.0-rc.1
 - pkg:composer/alies-dev/psalm-plugin-pest@1.0.0-rc.2
+- pkg:composer/alies-dev/psalm-plugin-pest@1.0.1
