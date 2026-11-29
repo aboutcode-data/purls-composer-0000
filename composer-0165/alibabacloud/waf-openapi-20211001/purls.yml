@@ -75,3 +75,5 @@
 - pkg:composer/alibabacloud/waf-openapi-20211001@7.8.5
 - pkg:composer/alibabacloud/waf-openapi-20211001@7.8.6
 - pkg:composer/alibabacloud/waf-openapi-20211001@7.8.7
+- pkg:composer/alibabacloud/waf-openapi-20211001@7.9.0
+- pkg:composer/alibabacloud/waf-openapi-20211001@7.9.1
