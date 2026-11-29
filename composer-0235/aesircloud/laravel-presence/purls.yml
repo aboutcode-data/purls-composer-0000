@@ -1,3 +1,4 @@
 - pkg:composer/aesircloud/laravel-presence@1.0.0
 - pkg:composer/aesircloud/laravel-presence@1.0.1
 - pkg:composer/aesircloud/laravel-presence@1.1.0
+- pkg:composer/aesircloud/laravel-presence@2.0.0

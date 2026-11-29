@@ -17,3 +17,5 @@
 - pkg:composer/aesircloud/laravel-domains@2.0.4
 - pkg:composer/aesircloud/laravel-domains@2.0.5
 - pkg:composer/aesircloud/laravel-domains@2.0.6
+- pkg:composer/aesircloud/laravel-domains@2.0.7
+- pkg:composer/aesircloud/laravel-domains@3.0.0
