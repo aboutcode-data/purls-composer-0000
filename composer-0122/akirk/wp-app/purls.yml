@@ -35,3 +35,5 @@
 - pkg:composer/akirk/wp-app@v2.0.0-alpha.2
 - pkg:composer/akirk/wp-app@v2.1.0
 - pkg:composer/akirk/wp-app@v2.1.1
+- pkg:composer/akirk/wp-app@v2.2.0
+- pkg:composer/akirk/wp-app@v2.3.0
