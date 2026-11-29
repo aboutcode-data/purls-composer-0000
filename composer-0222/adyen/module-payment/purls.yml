@@ -45,6 +45,7 @@
 - pkg:composer/adyen/module-payment@11.3.0
 - pkg:composer/adyen/module-payment@11.3.1
 - pkg:composer/adyen/module-payment@11.3.2
+- pkg:composer/adyen/module-payment@11.4.0
 - pkg:composer/adyen/module-payment@2.0.0
 - pkg:composer/adyen/module-payment@2.0.1
 - pkg:composer/adyen/module-payment@2.0.2
