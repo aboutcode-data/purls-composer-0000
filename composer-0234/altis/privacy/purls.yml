@@ -55,6 +55,8 @@
 - pkg:composer/altis/privacy@27.0.1
 - pkg:composer/altis/privacy@28.0.0
 - pkg:composer/altis/privacy@28.0.0-beta.1
+- pkg:composer/altis/privacy@29.0.0
+- pkg:composer/altis/privacy@29.0.0-beta.1
 - pkg:composer/altis/privacy@5.1-RC
 - pkg:composer/altis/privacy@6.0.0
 - pkg:composer/altis/privacy@6.0.0-beta1
