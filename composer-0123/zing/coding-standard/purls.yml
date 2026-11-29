@@ -137,6 +137,7 @@
 - pkg:composer/zing/coding-standard@7.28.1
 - pkg:composer/zing/coding-standard@7.29.0
 - pkg:composer/zing/coding-standard@7.3.0
+- pkg:composer/zing/coding-standard@7.30.0
 - pkg:composer/zing/coding-standard@7.4.0
 - pkg:composer/zing/coding-standard@7.5.0
 - pkg:composer/zing/coding-standard@7.6.0
