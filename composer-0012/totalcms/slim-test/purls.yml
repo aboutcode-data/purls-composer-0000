@@ -44,3 +44,5 @@
 - pkg:composer/totalcms/slim-test@v3.2.4
 - pkg:composer/totalcms/slim-test@v3.2.5
 - pkg:composer/totalcms/slim-test@v4.0.0
+- pkg:composer/totalcms/slim-test@v5.0.0
+- pkg:composer/totalcms/slim-test@v5.1.0
