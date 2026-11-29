@@ -19,3 +19,10 @@
 - pkg:composer/adachsoft/workflow@v5.1.0
 - pkg:composer/adachsoft/workflow@v5.2.0
 - pkg:composer/adachsoft/workflow@v6.0.0
+- pkg:composer/adachsoft/workflow@v6.1.0
+- pkg:composer/adachsoft/workflow@v7.0.0
+- pkg:composer/adachsoft/workflow@v7.1.0
+- pkg:composer/adachsoft/workflow@v7.2.0
+- pkg:composer/adachsoft/workflow@v7.3.0
+- pkg:composer/adachsoft/workflow@v7.4.0
+- pkg:composer/adachsoft/workflow@v7.5.0
