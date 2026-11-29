@@ -76,3 +76,7 @@
 - pkg:composer/alibabacloud/cloudfw-20171207@8.4.3
 - pkg:composer/alibabacloud/cloudfw-20171207@8.5.0
 - pkg:composer/alibabacloud/cloudfw-20171207@8.6.0
+- pkg:composer/alibabacloud/cloudfw-20171207@8.6.1
+- pkg:composer/alibabacloud/cloudfw-20171207@8.6.2
+- pkg:composer/alibabacloud/cloudfw-20171207@9.0.0
+- pkg:composer/alibabacloud/cloudfw-20171207@9.0.1
