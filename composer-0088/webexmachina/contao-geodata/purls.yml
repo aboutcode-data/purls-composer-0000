@@ -17,3 +17,4 @@
 - pkg:composer/webexmachina/contao-geodata@v2.0.2
 - pkg:composer/webexmachina/contao-geodata@v2.0.3
 - pkg:composer/webexmachina/contao-geodata@v3.0.0
+- pkg:composer/webexmachina/contao-geodata@v4.0.0
