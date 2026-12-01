@@ -1,3 +1,4 @@
+- pkg:composer/arshaviras/weather-widget@1.6.1
 - pkg:composer/arshaviras/weather-widget@v1.0.0
 - pkg:composer/arshaviras/weather-widget@v1.0.1
 - pkg:composer/arshaviras/weather-widget@v1.1.0
@@ -6,3 +7,7 @@
 - pkg:composer/arshaviras/weather-widget@v1.4.0
 - pkg:composer/arshaviras/weather-widget@v1.5.0
 - pkg:composer/arshaviras/weather-widget@v1.6.0
+- pkg:composer/arshaviras/weather-widget@v1.7.0
+- pkg:composer/arshaviras/weather-widget@v1.7.1
+- pkg:composer/arshaviras/weather-widget@v2.0.0
+- pkg:composer/arshaviras/weather-widget@v2.0.1
