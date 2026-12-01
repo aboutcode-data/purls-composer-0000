@@ -76,6 +76,8 @@
 - pkg:composer/aspose/cells-sdk-php@26.1
 - pkg:composer/aspose/cells-sdk-php@26.1.1
 - pkg:composer/aspose/cells-sdk-php@26.10
+- pkg:composer/aspose/cells-sdk-php@26.10.1
+- pkg:composer/aspose/cells-sdk-php@26.11
 - pkg:composer/aspose/cells-sdk-php@26.2
 - pkg:composer/aspose/cells-sdk-php@26.3.1
 - pkg:composer/aspose/cells-sdk-php@26.4
