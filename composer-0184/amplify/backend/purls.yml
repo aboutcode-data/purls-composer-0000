@@ -99,3 +99,5 @@
 - pkg:composer/amplify/backend@2.2.5
 - pkg:composer/amplify/backend@2.2.6
 - pkg:composer/amplify/backend@2.2.7
+- pkg:composer/amplify/backend@2.2.8
+- pkg:composer/amplify/backend@2.2.9
