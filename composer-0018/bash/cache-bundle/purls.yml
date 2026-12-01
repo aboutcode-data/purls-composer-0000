@@ -13,3 +13,4 @@
 - pkg:composer/bash/cache-bundle@1.2.0
 - pkg:composer/bash/cache-bundle@2.0.0
 - pkg:composer/bash/cache-bundle@2.0.1
+- pkg:composer/bash/cache-bundle@2.1.1
