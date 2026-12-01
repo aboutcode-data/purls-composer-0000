@@ -19,3 +19,6 @@
 - pkg:composer/asseco-voice/laravel-json-query-builder@v2.2.5
 - pkg:composer/asseco-voice/laravel-json-query-builder@v2.3.0
 - pkg:composer/asseco-voice/laravel-json-query-builder@v2.4.0
+- pkg:composer/asseco-voice/laravel-json-query-builder@v2.4.1
+- pkg:composer/asseco-voice/laravel-json-query-builder@v2.5.0
+- pkg:composer/asseco-voice/laravel-json-query-builder@v2.6.0
