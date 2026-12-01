@@ -105,6 +105,8 @@
 - pkg:composer/automattic/jetpack-stats-admin@v0.4.1
 - pkg:composer/automattic/jetpack-stats-admin@v0.40.0
 - pkg:composer/automattic/jetpack-stats-admin@v0.40.1
+- pkg:composer/automattic/jetpack-stats-admin@v0.41.0
+- pkg:composer/automattic/jetpack-stats-admin@v0.41.1
 - pkg:composer/automattic/jetpack-stats-admin@v0.5.0
 - pkg:composer/automattic/jetpack-stats-admin@v0.6.0
 - pkg:composer/automattic/jetpack-stats-admin@v0.6.1
