@@ -193,7 +193,14 @@
 - pkg:composer/webonyx/graphql-php@v15.38.4
 - pkg:composer/webonyx/graphql-php@v15.38.5
 - pkg:composer/webonyx/graphql-php@v15.39.0
+- pkg:composer/webonyx/graphql-php@v15.39.1
+- pkg:composer/webonyx/graphql-php@v15.39.2
+- pkg:composer/webonyx/graphql-php@v15.39.3
 - pkg:composer/webonyx/graphql-php@v15.4.0
+- pkg:composer/webonyx/graphql-php@v15.40.0
+- pkg:composer/webonyx/graphql-php@v15.41.0
+- pkg:composer/webonyx/graphql-php@v15.42.0
+- pkg:composer/webonyx/graphql-php@v15.43.0
 - pkg:composer/webonyx/graphql-php@v15.5.0
 - pkg:composer/webonyx/graphql-php@v15.5.1
 - pkg:composer/webonyx/graphql-php@v15.5.2
