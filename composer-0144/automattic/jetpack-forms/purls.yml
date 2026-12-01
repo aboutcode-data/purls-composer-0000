@@ -243,3 +243,5 @@
 - pkg:composer/automattic/jetpack-forms@v8.3.7
 - pkg:composer/automattic/jetpack-forms@v8.3.8
 - pkg:composer/automattic/jetpack-forms@v8.4.0
+- pkg:composer/automattic/jetpack-forms@v8.4.1
+- pkg:composer/automattic/jetpack-forms@v8.4.2
