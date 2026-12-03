@@ -11,6 +11,10 @@
 - pkg:composer/wexample/symfony-user-ds@12.0.10
 - pkg:composer/wexample/symfony-user-ds@12.0.11
 - pkg:composer/wexample/symfony-user-ds@12.0.12
+- pkg:composer/wexample/symfony-user-ds@12.0.13
+- pkg:composer/wexample/symfony-user-ds@12.0.14
+- pkg:composer/wexample/symfony-user-ds@12.0.15
+- pkg:composer/wexample/symfony-user-ds@12.0.16
 - pkg:composer/wexample/symfony-user-ds@12.0.2
 - pkg:composer/wexample/symfony-user-ds@12.0.3
 - pkg:composer/wexample/symfony-user-ds@12.0.4
