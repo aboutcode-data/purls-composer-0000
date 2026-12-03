@@ -49,3 +49,4 @@
 - pkg:composer/zing/laravel-query-builder@3.2.0
 - pkg:composer/zing/laravel-query-builder@3.3.0
 - pkg:composer/zing/laravel-query-builder@3.4.0
+- pkg:composer/zing/laravel-query-builder@4.0.0
