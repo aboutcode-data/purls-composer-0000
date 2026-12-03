@@ -47,6 +47,8 @@
 - pkg:composer/voidagency/vactory@3.2.2
 - pkg:composer/voidagency/vactory@3.2.3
 - pkg:composer/voidagency/vactory@3.3.0-rc1
+- pkg:composer/voidagency/vactory@3.3.0-rc10
+- pkg:composer/voidagency/vactory@3.3.0-rc11
 - pkg:composer/voidagency/vactory@3.3.0-rc2
 - pkg:composer/voidagency/vactory@3.3.0-rc3
 - pkg:composer/voidagency/vactory@3.3.0-rc4
@@ -54,3 +56,4 @@
 - pkg:composer/voidagency/vactory@3.3.0-rc6
 - pkg:composer/voidagency/vactory@3.3.0-rc7
 - pkg:composer/voidagency/vactory@3.3.0-rc8
+- pkg:composer/voidagency/vactory@3.3.0-rc9
