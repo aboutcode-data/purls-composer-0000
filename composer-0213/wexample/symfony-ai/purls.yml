@@ -55,3 +55,7 @@
 - pkg:composer/wexample/symfony-ai@6.1.8
 - pkg:composer/wexample/symfony-ai@6.1.9
 - pkg:composer/wexample/symfony-ai@6.2.0
+- pkg:composer/wexample/symfony-ai@6.3.0
+- pkg:composer/wexample/symfony-ai@7.0.0
+- pkg:composer/wexample/symfony-ai@8.0.0
+- pkg:composer/wexample/symfony-ai@9.0.0
