@@ -3,6 +3,7 @@
 - pkg:composer/webx-ui/module-blog@v0.101.1
 - pkg:composer/webx-ui/module-blog@v0.102.0
 - pkg:composer/webx-ui/module-blog@v0.102.1
+- pkg:composer/webx-ui/module-blog@v0.103.0
 - pkg:composer/webx-ui/module-blog@v0.23.0
 - pkg:composer/webx-ui/module-blog@v0.24.1
 - pkg:composer/webx-ui/module-blog@v0.25.0

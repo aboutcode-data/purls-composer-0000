@@ -3,6 +3,7 @@
 - pkg:composer/webx-ui/module-events@v0.101.1
 - pkg:composer/webx-ui/module-events@v0.102.0
 - pkg:composer/webx-ui/module-events@v0.102.1
+- pkg:composer/webx-ui/module-events@v0.103.0
 - pkg:composer/webx-ui/module-events@v0.43.0
 - pkg:composer/webx-ui/module-events@v0.44.0
 - pkg:composer/webx-ui/module-events@v0.44.1
