@@ -70,6 +70,7 @@
 - pkg:composer/adyen/adyen-shopware6@3.23.0
 - pkg:composer/adyen/adyen-shopware6@3.24.0
 - pkg:composer/adyen/adyen-shopware6@3.24.1
+- pkg:composer/adyen/adyen-shopware6@3.24.2
 - pkg:composer/adyen/adyen-shopware6@3.3.0
 - pkg:composer/adyen/adyen-shopware6@3.3.1
 - pkg:composer/adyen/adyen-shopware6@3.4.0
@@ -135,6 +136,8 @@
 - pkg:composer/adyen/adyen-shopware6@4.8.0
 - pkg:composer/adyen/adyen-shopware6@4.9.0
 - pkg:composer/adyen/adyen-shopware6@4.9.1
+- pkg:composer/adyen/adyen-shopware6@4.9.2
+- pkg:composer/adyen/adyen-shopware6@4.9.3
 - pkg:composer/adyen/adyen-shopware6@5.0.0
 - pkg:composer/adyen/adyen-shopware6@5.0.1
 - pkg:composer/adyen/adyen-shopware6@5.0.10
@@ -171,3 +174,5 @@
 - pkg:composer/adyen/adyen-shopware6@5.5.0
 - pkg:composer/adyen/adyen-shopware6@5.6.0
 - pkg:composer/adyen/adyen-shopware6@5.6.1
+- pkg:composer/adyen/adyen-shopware6@5.6.2
+- pkg:composer/adyen/adyen-shopware6@5.6.3
