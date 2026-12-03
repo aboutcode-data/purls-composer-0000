@@ -42,3 +42,6 @@
 - pkg:composer/alibabacloud/dysmsapi-20170525@4.5.0
 - pkg:composer/alibabacloud/dysmsapi-20170525@4.5.1
 - pkg:composer/alibabacloud/dysmsapi-20170525@4.6.0
+- pkg:composer/alibabacloud/dysmsapi-20170525@4.6.1
+- pkg:composer/alibabacloud/dysmsapi-20170525@5.0.0
+- pkg:composer/alibabacloud/dysmsapi-20170525@5.0.1
