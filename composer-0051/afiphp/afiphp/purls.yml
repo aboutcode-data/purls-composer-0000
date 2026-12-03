@@ -5,3 +5,5 @@
 - pkg:composer/afiphp/afiphp@4.0.0
 - pkg:composer/afiphp/afiphp@4.1.0
 - pkg:composer/afiphp/afiphp@5.0.0
+- pkg:composer/afiphp/afiphp@6.0.0
+- pkg:composer/afiphp/afiphp@6.1.0
