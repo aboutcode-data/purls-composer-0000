@@ -22,3 +22,5 @@
 - pkg:composer/whitespace-se/matomo-modern-theme@5.0.7
 - pkg:composer/whitespace-se/matomo-modern-theme@5.0.8
 - pkg:composer/whitespace-se/matomo-modern-theme@5.0.9
+- pkg:composer/whitespace-se/matomo-modern-theme@5.1.0
+- pkg:composer/whitespace-se/matomo-modern-theme@6.0.0
