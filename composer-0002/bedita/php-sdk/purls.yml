@@ -20,3 +20,4 @@
 - pkg:composer/bedita/php-sdk@v4.1.0
 - pkg:composer/bedita/php-sdk@v4.1.1
 - pkg:composer/bedita/php-sdk@v4.2.0
+- pkg:composer/bedita/php-sdk@v4.3.0
