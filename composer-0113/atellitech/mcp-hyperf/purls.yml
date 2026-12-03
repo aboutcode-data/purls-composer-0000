@@ -1,1 +1,3 @@
 - pkg:composer/atellitech/mcp-hyperf@v1.0.0
+- pkg:composer/atellitech/mcp-hyperf@v1.1.0
+- pkg:composer/atellitech/mcp-hyperf@v1.1.1
