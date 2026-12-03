@@ -52,6 +52,7 @@
 - pkg:composer/bearcms/forums-addon@v1.2.0
 - pkg:composer/bearcms/forums-addon@v1.20.0
 - pkg:composer/bearcms/forums-addon@v1.20.1
+- pkg:composer/bearcms/forums-addon@v1.20.2
 - pkg:composer/bearcms/forums-addon@v1.3.0
 - pkg:composer/bearcms/forums-addon@v1.4.0
 - pkg:composer/bearcms/forums-addon@v1.5.0
