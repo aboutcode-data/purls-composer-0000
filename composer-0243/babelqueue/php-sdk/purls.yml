@@ -27,6 +27,7 @@
 - pkg:composer/babelqueue/php-sdk@v1.3.0
 - pkg:composer/babelqueue/php-sdk@v1.30.0
 - pkg:composer/babelqueue/php-sdk@v1.31.0
+- pkg:composer/babelqueue/php-sdk@v1.31.1
 - pkg:composer/babelqueue/php-sdk@v1.4.0
 - pkg:composer/babelqueue/php-sdk@v1.5.0
 - pkg:composer/babelqueue/php-sdk@v1.6.0
