@@ -435,6 +435,13 @@
 - pkg:composer/c975l/site-bundle@v8.45.4
 - pkg:composer/c975l/site-bundle@v8.45.5
 - pkg:composer/c975l/site-bundle@v8.45.6
+- pkg:composer/c975l/site-bundle@v8.45.7
+- pkg:composer/c975l/site-bundle@v8.46.0
+- pkg:composer/c975l/site-bundle@v8.46.1
+- pkg:composer/c975l/site-bundle@v8.47.0
+- pkg:composer/c975l/site-bundle@v8.47.1
+- pkg:composer/c975l/site-bundle@v8.47.2
+- pkg:composer/c975l/site-bundle@v8.48.0
 - pkg:composer/c975l/site-bundle@v8.5.0
 - pkg:composer/c975l/site-bundle@v8.6.0
 - pkg:composer/c975l/site-bundle@v8.6.1
