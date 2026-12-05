@@ -1,3 +1,4 @@
 - pkg:composer/cloudobjects/sdk@0.8
 - pkg:composer/cloudobjects/sdk@0.9
 - pkg:composer/cloudobjects/sdk@1.0
+- pkg:composer/cloudobjects/sdk@1.1
