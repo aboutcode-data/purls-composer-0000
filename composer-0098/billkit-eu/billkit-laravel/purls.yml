@@ -3,3 +3,4 @@
 - pkg:composer/billkit-eu/billkit-laravel@v0.8.0
 - pkg:composer/billkit-eu/billkit-laravel@v0.9.0
 - pkg:composer/billkit-eu/billkit-laravel@v1.0.0
+- pkg:composer/billkit-eu/billkit-laravel@v1.0.1
