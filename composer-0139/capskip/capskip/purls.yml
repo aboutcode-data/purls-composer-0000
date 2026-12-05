@@ -1,6 +1,7 @@
 - pkg:composer/capskip/capskip@v1.0.1
 - pkg:composer/capskip/capskip@v1.0.2
 - pkg:composer/capskip/capskip@v1.1.0
+- pkg:composer/capskip/capskip@v1.10.0
 - pkg:composer/capskip/capskip@v1.2.0
 - pkg:composer/capskip/capskip@v1.3.0
 - pkg:composer/capskip/capskip@v1.4.0
@@ -8,3 +9,4 @@
 - pkg:composer/capskip/capskip@v1.6.0
 - pkg:composer/capskip/capskip@v1.7.0
 - pkg:composer/capskip/capskip@v1.8.0
+- pkg:composer/capskip/capskip@v1.9.0
