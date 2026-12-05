@@ -22,3 +22,6 @@
 - pkg:composer/cloudpdf/sdk@v3.1.0
 - pkg:composer/cloudpdf/sdk@v3.2.0
 - pkg:composer/cloudpdf/sdk@v3.3.0
+- pkg:composer/cloudpdf/sdk@v3.4.0
+- pkg:composer/cloudpdf/sdk@v3.5.0
+- pkg:composer/cloudpdf/sdk@v3.6.0
