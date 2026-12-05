@@ -80,6 +80,7 @@
 - pkg:composer/adt/doctrine-components@v3.13
 - pkg:composer/adt/doctrine-components@v3.14
 - pkg:composer/adt/doctrine-components@v3.14.1
+- pkg:composer/adt/doctrine-components@v3.15
 - pkg:composer/adt/doctrine-components@v3.2
 - pkg:composer/adt/doctrine-components@v3.2.1
 - pkg:composer/adt/doctrine-components@v3.2.2
