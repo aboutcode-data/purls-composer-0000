@@ -26,4 +26,6 @@
 - pkg:composer/bkhim/laravel-geolocation@4.5.0
 - pkg:composer/bkhim/laravel-geolocation@4.6.0
 - pkg:composer/bkhim/laravel-geolocation@4.7.0
+- pkg:composer/bkhim/laravel-geolocation@4.8.0
+- pkg:composer/bkhim/laravel-geolocation@4.8.1
 - pkg:composer/bkhim/laravel-geolocation@v2.0.0
