@@ -41,3 +41,4 @@
 - pkg:composer/bnomei/kirby3-fingerprint@5.1.0
 - pkg:composer/bnomei/kirby3-fingerprint@5.2.0
 - pkg:composer/bnomei/kirby3-fingerprint@5.2.1
+- pkg:composer/bnomei/kirby3-fingerprint@6.0.0

@@ -35,3 +35,4 @@
 - pkg:composer/bnomei/autoloader-for-kirby@4.3.3
 - pkg:composer/bnomei/autoloader-for-kirby@4.4.0
 - pkg:composer/bnomei/autoloader-for-kirby@5.0.0
+- pkg:composer/bnomei/autoloader-for-kirby@6.0.0
