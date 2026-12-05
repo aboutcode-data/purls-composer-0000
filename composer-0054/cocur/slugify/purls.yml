@@ -45,3 +45,4 @@
 - pkg:composer/cocur/slugify@v4.6.0
 - pkg:composer/cocur/slugify@v4.7.0
 - pkg:composer/cocur/slugify@v4.7.1
+- pkg:composer/cocur/slugify@v4.8.0
