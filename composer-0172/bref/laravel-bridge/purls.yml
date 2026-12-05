@@ -59,3 +59,4 @@
 - pkg:composer/bref/laravel-bridge@3.1.6
 - pkg:composer/bref/laravel-bridge@3.1.7
 - pkg:composer/bref/laravel-bridge@3.1.8
+- pkg:composer/bref/laravel-bridge@4.0.0-beta1
