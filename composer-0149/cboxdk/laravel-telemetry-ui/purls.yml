@@ -40,3 +40,4 @@
 - pkg:composer/cboxdk/laravel-telemetry-ui@v3.3.0
 - pkg:composer/cboxdk/laravel-telemetry-ui@v3.4.0
 - pkg:composer/cboxdk/laravel-telemetry-ui@v3.5.0
+- pkg:composer/cboxdk/laravel-telemetry-ui@v3.6.0
