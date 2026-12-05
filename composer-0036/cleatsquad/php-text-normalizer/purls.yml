@@ -1,2 +1,3 @@
 - pkg:composer/cleatsquad/php-text-normalizer@v0.1.0
 - pkg:composer/cleatsquad/php-text-normalizer@v1.0.0
+- pkg:composer/cleatsquad/php-text-normalizer@v1.0.1
