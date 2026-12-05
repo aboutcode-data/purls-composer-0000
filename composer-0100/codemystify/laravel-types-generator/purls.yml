@@ -4,3 +4,4 @@
 - pkg:composer/codemystify/laravel-types-generator@0.4
 - pkg:composer/codemystify/laravel-types-generator@0.5
 - pkg:composer/codemystify/laravel-types-generator@0.6
+- pkg:composer/codemystify/laravel-types-generator@0.7
