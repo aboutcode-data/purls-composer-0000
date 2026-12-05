@@ -102,6 +102,13 @@
 - pkg:composer/chieftools/sdk@v0.130.1
 - pkg:composer/chieftools/sdk@v0.131.0
 - pkg:composer/chieftools/sdk@v0.132.0
+- pkg:composer/chieftools/sdk@v0.132.1
+- pkg:composer/chieftools/sdk@v0.133.0
+- pkg:composer/chieftools/sdk@v0.133.1
+- pkg:composer/chieftools/sdk@v0.133.2
+- pkg:composer/chieftools/sdk@v0.133.3
+- pkg:composer/chieftools/sdk@v0.134.0
+- pkg:composer/chieftools/sdk@v0.135.0
 - pkg:composer/chieftools/sdk@v0.14.0
 - pkg:composer/chieftools/sdk@v0.14.1
 - pkg:composer/chieftools/sdk@v0.14.2
