@@ -8,3 +8,6 @@
 - pkg:composer/bogdancondorachi/kirby-table-field@2.4.1
 - pkg:composer/bogdancondorachi/kirby-table-field@2.4.2
 - pkg:composer/bogdancondorachi/kirby-table-field@2.4.3
+- pkg:composer/bogdancondorachi/kirby-table-field@2.5.0
+- pkg:composer/bogdancondorachi/kirby-table-field@2.5.1
+- pkg:composer/bogdancondorachi/kirby-table-field@3.0.0
