@@ -1,5 +1,10 @@
 - pkg:composer/dashed/dashed-seo@v4.0.0
 - pkg:composer/dashed/dashed-seo@v4.1.0
+- pkg:composer/dashed/dashed-seo@v4.10.0
+- pkg:composer/dashed/dashed-seo@v4.10.1
+- pkg:composer/dashed/dashed-seo@v4.11.0
+- pkg:composer/dashed/dashed-seo@v4.12.0
+- pkg:composer/dashed/dashed-seo@v4.12.1
 - pkg:composer/dashed/dashed-seo@v4.2.0
 - pkg:composer/dashed/dashed-seo@v4.3.0
 - pkg:composer/dashed/dashed-seo@v4.4.0
