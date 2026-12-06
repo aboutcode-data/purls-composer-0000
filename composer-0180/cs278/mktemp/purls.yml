@@ -2,3 +2,5 @@
 - pkg:composer/cs278/mktemp@v1.1.0
 - pkg:composer/cs278/mktemp@v1.2.0
 - pkg:composer/cs278/mktemp@v1.3.0
+- pkg:composer/cs278/mktemp@v1.4.0
+- pkg:composer/cs278/mktemp@v1.5.0-beta1
