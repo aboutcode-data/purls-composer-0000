@@ -1,3 +1,7 @@
 - pkg:composer/derkosmonaut/kern-contao@v1.0.0
 - pkg:composer/derkosmonaut/kern-contao@v1.1.0
 - pkg:composer/derkosmonaut/kern-contao@v1.2.0-RC1
+- pkg:composer/derkosmonaut/kern-contao@v1.3.0-RC1
+- pkg:composer/derkosmonaut/kern-contao@v1.3.0-RC2
+- pkg:composer/derkosmonaut/kern-contao@v1.3.0-RC3
+- pkg:composer/derkosmonaut/kern-contao@v1.3.0-RC4
