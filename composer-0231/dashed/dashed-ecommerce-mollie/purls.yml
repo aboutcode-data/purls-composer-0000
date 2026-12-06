@@ -34,3 +34,4 @@
 - pkg:composer/dashed/dashed-ecommerce-mollie@v4.6.0
 - pkg:composer/dashed/dashed-ecommerce-mollie@v4.7.0
 - pkg:composer/dashed/dashed-ecommerce-mollie@v4.7.1
+- pkg:composer/dashed/dashed-ecommerce-mollie@v4.7.2
