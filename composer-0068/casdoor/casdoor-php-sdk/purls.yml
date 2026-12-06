@@ -12,3 +12,4 @@
 - pkg:composer/casdoor/casdoor-php-sdk@v1.5.4
 - pkg:composer/casdoor/casdoor-php-sdk@v1.6.0
 - pkg:composer/casdoor/casdoor-php-sdk@v1.6.1
+- pkg:composer/casdoor/casdoor-php-sdk@v1.6.2
