@@ -50,3 +50,5 @@
 - pkg:composer/cyclonedx/cyclonedx-php-composer@v6.0.0
 - pkg:composer/cyclonedx/cyclonedx-php-composer@v6.1.0
 - pkg:composer/cyclonedx/cyclonedx-php-composer@v6.2.0
+- pkg:composer/cyclonedx/cyclonedx-php-composer@v7.0.0
+- pkg:composer/cyclonedx/cyclonedx-php-composer@v7.0.0-RC1

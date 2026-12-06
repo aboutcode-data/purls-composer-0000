@@ -34,6 +34,9 @@
 - pkg:composer/cycle/database@2.23.1
 - pkg:composer/cycle/database@2.23.2
 - pkg:composer/cycle/database@2.23.3
+- pkg:composer/cycle/database@2.23.4
+- pkg:composer/cycle/database@2.23.5
+- pkg:composer/cycle/database@2.24.0
 - pkg:composer/cycle/database@2.3.0
 - pkg:composer/cycle/database@2.4.0
 - pkg:composer/cycle/database@2.4.1

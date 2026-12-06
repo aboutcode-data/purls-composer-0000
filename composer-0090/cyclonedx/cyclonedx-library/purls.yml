@@ -51,3 +51,6 @@
 - pkg:composer/cyclonedx/cyclonedx-library@v4.0.0-rc.2
 - pkg:composer/cyclonedx/cyclonedx-library@v4.1.0
 - pkg:composer/cyclonedx/cyclonedx-library@v4.2.0
+- pkg:composer/cyclonedx/cyclonedx-library@v5.0.0
+- pkg:composer/cyclonedx/cyclonedx-library@v5.0.0-RC1
+- pkg:composer/cyclonedx/cyclonedx-library@v5.1.0
