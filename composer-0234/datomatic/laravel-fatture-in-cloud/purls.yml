@@ -24,3 +24,4 @@
 - pkg:composer/datomatic/laravel-fatture-in-cloud@v1.6.0
 - pkg:composer/datomatic/laravel-fatture-in-cloud@v1.7.0
 - pkg:composer/datomatic/laravel-fatture-in-cloud@v1.7.1
+- pkg:composer/datomatic/laravel-fatture-in-cloud@v1.8.0

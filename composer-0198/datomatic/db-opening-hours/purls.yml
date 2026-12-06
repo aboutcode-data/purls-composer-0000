@@ -5,3 +5,4 @@
 - pkg:composer/datomatic/db-opening-hours@v0.2.0
 - pkg:composer/datomatic/db-opening-hours@v1.0.0
 - pkg:composer/datomatic/db-opening-hours@v1.1.0
+- pkg:composer/datomatic/db-opening-hours@v1.2.0
