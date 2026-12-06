@@ -32,7 +32,11 @@
 - pkg:composer/dbdiff/dbdiff@v3.0.0-rc.36
 - pkg:composer/dbdiff/dbdiff@v3.0.0-rc.37
 - pkg:composer/dbdiff/dbdiff@v3.0.0-rc.38
+- pkg:composer/dbdiff/dbdiff@v3.0.0-rc.39
 - pkg:composer/dbdiff/dbdiff@v3.0.0-rc.4
+- pkg:composer/dbdiff/dbdiff@v3.0.0-rc.40
+- pkg:composer/dbdiff/dbdiff@v3.0.0-rc.41
+- pkg:composer/dbdiff/dbdiff@v3.0.0-rc.42
 - pkg:composer/dbdiff/dbdiff@v3.0.0-rc.5
 - pkg:composer/dbdiff/dbdiff@v3.0.0-rc.6
 - pkg:composer/dbdiff/dbdiff@v3.0.0-rc.7
