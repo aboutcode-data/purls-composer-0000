@@ -43,3 +43,8 @@
 - pkg:composer/dicebear/schema@v2.0.1
 - pkg:composer/dicebear/schema@v2.0.2
 - pkg:composer/dicebear/schema@v2.1.0
+- pkg:composer/dicebear/schema@v3.0.0
+- pkg:composer/dicebear/schema@v3.0.0-rc.1
+- pkg:composer/dicebear/schema@v3.1.0
+- pkg:composer/dicebear/schema@v3.1.0-rc.1
+- pkg:composer/dicebear/schema@v3.2.0
