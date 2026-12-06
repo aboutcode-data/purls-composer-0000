@@ -3,3 +3,4 @@
 - pkg:composer/cv001/openai-php@v0.0.3
 - pkg:composer/cv001/openai-php@v0.0.4
 - pkg:composer/cv001/openai-php@v0.0.5
+- pkg:composer/cv001/openai-php@v1.0.0
