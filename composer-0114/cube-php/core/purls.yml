@@ -20,3 +20,4 @@
 - pkg:composer/cube-php/core@0.1.35
 - pkg:composer/cube-php/core@0.2.0
 - pkg:composer/cube-php/core@0.2.1
+- pkg:composer/cube-php/core@0.2.3
