@@ -23,3 +23,4 @@
 - pkg:composer/davidhirtz/yii2-location@3.7.0
 - pkg:composer/davidhirtz/yii2-location@3.8.0
 - pkg:composer/davidhirtz/yii2-location@3.9.0
+- pkg:composer/davidhirtz/yii2-location@3.9.1
