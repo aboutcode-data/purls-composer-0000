@@ -18,3 +18,4 @@
 - pkg:composer/dcentrica/metaport-agent-php@1.2.4
 - pkg:composer/dcentrica/metaport-agent-php@1.2.5
 - pkg:composer/dcentrica/metaport-agent-php@1.2.6
+- pkg:composer/dcentrica/metaport-agent-php@1.2.7
