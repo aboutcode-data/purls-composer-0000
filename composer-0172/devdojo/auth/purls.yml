@@ -30,3 +30,6 @@
 - pkg:composer/devdojo/auth@v2.4.4
 - pkg:composer/devdojo/auth@v2.4.5
 - pkg:composer/devdojo/auth@v2.4.6
+- pkg:composer/devdojo/auth@v3.0
+- pkg:composer/devdojo/auth@v3.0.1
+- pkg:composer/devdojo/auth@v3.0.2
