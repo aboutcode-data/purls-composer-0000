@@ -16,3 +16,4 @@
 - pkg:composer/dotkernel/dot-debugbar@1.2.4
 - pkg:composer/dotkernel/dot-debugbar@1.2.5
 - pkg:composer/dotkernel/dot-debugbar@1.3.0
+- pkg:composer/dotkernel/dot-debugbar@1.3.1
