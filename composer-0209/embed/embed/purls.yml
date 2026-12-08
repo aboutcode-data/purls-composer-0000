@@ -180,3 +180,7 @@
 - pkg:composer/embed/embed@v4.6.0
 - pkg:composer/embed/embed@v4.6.1
 - pkg:composer/embed/embed@v4.6.2
+- pkg:composer/embed/embed@v4.6.3
+- pkg:composer/embed/embed@v4.7.0
+- pkg:composer/embed/embed@v4.8.0
+- pkg:composer/embed/embed@v4.8.1
