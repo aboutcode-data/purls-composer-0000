@@ -40,6 +40,7 @@
 - pkg:composer/dotkernel/dot-log@5.3.0
 - pkg:composer/dotkernel/dot-log@5.3.1
 - pkg:composer/dotkernel/dot-log@5.4.0
+- pkg:composer/dotkernel/dot-log@6.0.0
 - pkg:composer/dotkernel/dot-log@v1.1.1
 - pkg:composer/dotkernel/dot-log@v1.1.2
 - pkg:composer/dotkernel/dot-log@v2.0.0
