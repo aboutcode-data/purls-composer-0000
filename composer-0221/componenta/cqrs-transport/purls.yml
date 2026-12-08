@@ -5,3 +5,4 @@
 - pkg:composer/componenta/cqrs-transport@v3.0.0
 - pkg:composer/componenta/cqrs-transport@v3.0.1
 - pkg:composer/componenta/cqrs-transport@v5.0.0
+- pkg:composer/componenta/cqrs-transport@v5.1.0
