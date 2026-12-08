@@ -6,3 +6,5 @@
 - pkg:composer/drupalwxt/wxt_bootstrap@11.3.0
 - pkg:composer/drupalwxt/wxt_bootstrap@11.3.1
 - pkg:composer/drupalwxt/wxt_bootstrap@11.3.2
+- pkg:composer/drupalwxt/wxt_bootstrap@11.3.3
+- pkg:composer/drupalwxt/wxt_bootstrap@11.4.0
