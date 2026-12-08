@@ -17,6 +17,7 @@
 - pkg:composer/comhon-project/custom-action@v18.0.0
 - pkg:composer/comhon-project/custom-action@v18.1.0
 - pkg:composer/comhon-project/custom-action@v18.2.0
+- pkg:composer/comhon-project/custom-action@v19.0.0
 - pkg:composer/comhon-project/custom-action@v2.0.0
 - pkg:composer/comhon-project/custom-action@v3.0.0
 - pkg:composer/comhon-project/custom-action@v4.0.0
