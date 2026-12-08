@@ -58,3 +58,5 @@
 - pkg:composer/elyerr/oauth2-passport-server@v9.0.2
 - pkg:composer/elyerr/oauth2-passport-server@v9.0.3
 - pkg:composer/elyerr/oauth2-passport-server@v9.0.4
+- pkg:composer/elyerr/oauth2-passport-server@v9.1.0
+- pkg:composer/elyerr/oauth2-passport-server@v9.1.1
