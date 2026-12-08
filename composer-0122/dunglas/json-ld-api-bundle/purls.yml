@@ -383,6 +383,8 @@
 - pkg:composer/dunglas/json-ld-api-bundle@v4.4.0-beta.2
 - pkg:composer/dunglas/json-ld-api-bundle@v4.4.0-beta.3
 - pkg:composer/dunglas/json-ld-api-bundle@v4.4.1
+- pkg:composer/dunglas/json-ld-api-bundle@v4.4.10
+- pkg:composer/dunglas/json-ld-api-bundle@v4.4.11
 - pkg:composer/dunglas/json-ld-api-bundle@v4.4.2
 - pkg:composer/dunglas/json-ld-api-bundle@v4.4.3
 - pkg:composer/dunglas/json-ld-api-bundle@v4.4.4
@@ -398,6 +400,8 @@
 - pkg:composer/dunglas/json-ld-api-bundle@v5.0.0-beta.1
 - pkg:composer/dunglas/json-ld-api-bundle@v5.0.0-beta.2
 - pkg:composer/dunglas/json-ld-api-bundle@v5.0.1
+- pkg:composer/dunglas/json-ld-api-bundle@v5.0.10
+- pkg:composer/dunglas/json-ld-api-bundle@v5.0.11
 - pkg:composer/dunglas/json-ld-api-bundle@v5.0.2
 - pkg:composer/dunglas/json-ld-api-bundle@v5.0.3
 - pkg:composer/dunglas/json-ld-api-bundle@v5.0.4
@@ -405,3 +409,5 @@
 - pkg:composer/dunglas/json-ld-api-bundle@v5.0.6
 - pkg:composer/dunglas/json-ld-api-bundle@v5.0.7
 - pkg:composer/dunglas/json-ld-api-bundle@v5.0.8
+- pkg:composer/dunglas/json-ld-api-bundle@v5.0.9
+- pkg:composer/dunglas/json-ld-api-bundle@v5.1.0-alpha.1
