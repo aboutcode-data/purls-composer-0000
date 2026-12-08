@@ -102,3 +102,5 @@
 - pkg:composer/eappointment/zmsdldb@2026.3.1
 - pkg:composer/eappointment/zmsdldb@3.0.0
 - pkg:composer/eappointment/zmsdldb@3.1.0
+- pkg:composer/eappointment/zmsdldb@3.2.0
+- pkg:composer/eappointment/zmsdldb@3.2.1

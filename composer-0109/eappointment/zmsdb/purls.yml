@@ -134,3 +134,5 @@
 - pkg:composer/eappointment/zmsdb@3.0.8
 - pkg:composer/eappointment/zmsdb@3.0.9
 - pkg:composer/eappointment/zmsdb@3.1.0
+- pkg:composer/eappointment/zmsdb@3.2.0
+- pkg:composer/eappointment/zmsdb@3.2.1
