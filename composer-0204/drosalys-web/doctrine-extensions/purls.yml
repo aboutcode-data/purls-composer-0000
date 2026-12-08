@@ -9,3 +9,4 @@
 - pkg:composer/drosalys-web/doctrine-extensions@v1.2.1
 - pkg:composer/drosalys-web/doctrine-extensions@v1.3.0
 - pkg:composer/drosalys-web/doctrine-extensions@v1.4.0
+- pkg:composer/drosalys-web/doctrine-extensions@v1.4.1
