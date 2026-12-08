@@ -31,6 +31,10 @@
 - pkg:composer/eelcol/laravel-meilisearch@2.2.0
 - pkg:composer/eelcol/laravel-meilisearch@2.3.0
 - pkg:composer/eelcol/laravel-meilisearch@2.3.1
+- pkg:composer/eelcol/laravel-meilisearch@2.3.10
+- pkg:composer/eelcol/laravel-meilisearch@2.3.11
+- pkg:composer/eelcol/laravel-meilisearch@2.3.12
+- pkg:composer/eelcol/laravel-meilisearch@2.3.13
 - pkg:composer/eelcol/laravel-meilisearch@2.3.2
 - pkg:composer/eelcol/laravel-meilisearch@2.3.3
 - pkg:composer/eelcol/laravel-meilisearch@2.3.4
@@ -39,3 +43,7 @@
 - pkg:composer/eelcol/laravel-meilisearch@2.3.7
 - pkg:composer/eelcol/laravel-meilisearch@2.3.8
 - pkg:composer/eelcol/laravel-meilisearch@2.3.9
+- pkg:composer/eelcol/laravel-meilisearch@3.0.0
+- pkg:composer/eelcol/laravel-meilisearch@3.1.0
+- pkg:composer/eelcol/laravel-meilisearch@3.2.0
+- pkg:composer/eelcol/laravel-meilisearch@3.2.1
