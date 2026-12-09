@@ -51,3 +51,4 @@
 - pkg:composer/faridlab/salt-laravel-product@v10.0.98
 - pkg:composer/faridlab/salt-laravel-product@v10.1.0
 - pkg:composer/faridlab/salt-laravel-product@v10.1.1
+- pkg:composer/faridlab/salt-laravel-product@v10.1.2
