@@ -12,3 +12,5 @@
 - pkg:composer/extport/grpc@1.85.1
 - pkg:composer/extport/grpc@1.85.2
 - pkg:composer/extport/grpc@1.85.3
+- pkg:composer/extport/grpc@1.85.4
+- pkg:composer/extport/grpc@1.86.0
