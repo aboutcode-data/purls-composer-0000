@@ -22,3 +22,6 @@
 - pkg:composer/illuminate/image@v13.40.0
 - pkg:composer/illuminate/image@v13.42.0
 - pkg:composer/illuminate/image@v13.43.0
+- pkg:composer/illuminate/image@v13.44.1
+- pkg:composer/illuminate/image@v13.45.0
+- pkg:composer/illuminate/image@v13.46.0
