@@ -11,3 +11,4 @@
 - pkg:composer/gfn/telegram-php-sdk@1.6.4
 - pkg:composer/gfn/telegram-php-sdk@1.6.5
 - pkg:composer/gfn/telegram-php-sdk@2.0.0
+- pkg:composer/gfn/telegram-php-sdk@2.1.0
