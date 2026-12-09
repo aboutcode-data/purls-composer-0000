@@ -149,3 +149,4 @@
 - pkg:composer/horde/activesync@v3.1.0
 - pkg:composer/horde/activesync@v3.2.0
 - pkg:composer/horde/activesync@v3.3.0
+- pkg:composer/horde/activesync@v3.3.1
