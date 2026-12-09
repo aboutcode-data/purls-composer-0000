@@ -8,3 +8,9 @@
 - pkg:composer/foxws/laravel-essentials@1.1.1
 - pkg:composer/foxws/laravel-essentials@1.2.0
 - pkg:composer/foxws/laravel-essentials@2.0.0
+- pkg:composer/foxws/laravel-essentials@2.1.0
+- pkg:composer/foxws/laravel-essentials@3.0.0
+- pkg:composer/foxws/laravel-essentials@3.1.0
+- pkg:composer/foxws/laravel-essentials@3.2.0
+- pkg:composer/foxws/laravel-essentials@3.2.1
+- pkg:composer/foxws/laravel-essentials@3.3.0
