@@ -20,3 +20,5 @@
 - pkg:composer/hakuryo/database-client@2.1.4
 - pkg:composer/hakuryo/database-client@2.1.5
 - pkg:composer/hakuryo/database-client@3.0.0
+- pkg:composer/hakuryo/database-client@4.0.0
+- pkg:composer/hakuryo/database-client@4.0.1
