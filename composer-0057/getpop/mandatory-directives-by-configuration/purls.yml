@@ -141,6 +141,8 @@
 - pkg:composer/getpop/mandatory-directives-by-configuration@20.0.0
 - pkg:composer/getpop/mandatory-directives-by-configuration@20.0.1
 - pkg:composer/getpop/mandatory-directives-by-configuration@20.0.2
+- pkg:composer/getpop/mandatory-directives-by-configuration@21.0.0
+- pkg:composer/getpop/mandatory-directives-by-configuration@21.1.0
 - pkg:composer/getpop/mandatory-directives-by-configuration@3.0.0
 - pkg:composer/getpop/mandatory-directives-by-configuration@4.0.0
 - pkg:composer/getpop/mandatory-directives-by-configuration@4.0.1
