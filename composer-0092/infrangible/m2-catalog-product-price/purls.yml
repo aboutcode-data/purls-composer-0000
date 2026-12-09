@@ -3,3 +3,5 @@
 - pkg:composer/infrangible/m2-catalog-product-price@1.1.0
 - pkg:composer/infrangible/m2-catalog-product-price@1.2.0
 - pkg:composer/infrangible/m2-catalog-product-price@1.2.1
+- pkg:composer/infrangible/m2-catalog-product-price@2.0.0
+- pkg:composer/infrangible/m2-catalog-product-price@2.0.1
