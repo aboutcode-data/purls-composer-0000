@@ -112,3 +112,4 @@
 - pkg:composer/inertiajs/inertia-laravel@v3.5.2
 - pkg:composer/inertiajs/inertia-laravel@v3.6.0
 - pkg:composer/inertiajs/inertia-laravel@v3.7.0
+- pkg:composer/inertiajs/inertia-laravel@v3.8.0
