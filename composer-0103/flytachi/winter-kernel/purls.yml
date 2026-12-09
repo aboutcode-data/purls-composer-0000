@@ -104,3 +104,9 @@
 - pkg:composer/flytachi/winter-kernel@v4.6.0-rc.4
 - pkg:composer/flytachi/winter-kernel@v4.7.0
 - pkg:composer/flytachi/winter-kernel@v4.7.0-rc
+- pkg:composer/flytachi/winter-kernel@v4.7.1
+- pkg:composer/flytachi/winter-kernel@v4.7.2
+- pkg:composer/flytachi/winter-kernel@v4.8.0
+- pkg:composer/flytachi/winter-kernel@v4.8.1
+- pkg:composer/flytachi/winter-kernel@v4.8.2
+- pkg:composer/flytachi/winter-kernel@v4.8.3
