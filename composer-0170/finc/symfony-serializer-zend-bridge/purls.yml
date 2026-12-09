@@ -8,3 +8,4 @@
 - pkg:composer/finc/symfony-serializer-zend-bridge@v1.0.2
 - pkg:composer/finc/symfony-serializer-zend-bridge@v2.0.0
 - pkg:composer/finc/symfony-serializer-zend-bridge@v2.1.0
+- pkg:composer/finc/symfony-serializer-zend-bridge@v2.1.1
