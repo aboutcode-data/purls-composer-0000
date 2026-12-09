@@ -1,6 +1,9 @@
 - pkg:composer/grazulex/laravel-sharelink@V1.2.0
 - pkg:composer/grazulex/laravel-sharelink@v1.0.0
 - pkg:composer/grazulex/laravel-sharelink@v1.1.0
+- pkg:composer/grazulex/laravel-sharelink@v1.10.0
+- pkg:composer/grazulex/laravel-sharelink@v1.10.1
+- pkg:composer/grazulex/laravel-sharelink@v1.10.2
 - pkg:composer/grazulex/laravel-sharelink@v1.3.0
 - pkg:composer/grazulex/laravel-sharelink@v1.4.0
 - pkg:composer/grazulex/laravel-sharelink@v1.4.1
@@ -10,3 +13,6 @@
 - pkg:composer/grazulex/laravel-sharelink@v1.6.0
 - pkg:composer/grazulex/laravel-sharelink@v1.7.0
 - pkg:composer/grazulex/laravel-sharelink@v1.7.1
+- pkg:composer/grazulex/laravel-sharelink@v1.7.2
+- pkg:composer/grazulex/laravel-sharelink@v1.8.0
+- pkg:composer/grazulex/laravel-sharelink@v1.9.0

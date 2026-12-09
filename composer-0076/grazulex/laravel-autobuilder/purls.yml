@@ -10,6 +10,8 @@
 - pkg:composer/grazulex/laravel-autobuilder@v1.0.8
 - pkg:composer/grazulex/laravel-autobuilder@v1.0.9
 - pkg:composer/grazulex/laravel-autobuilder@v1.1.0
+- pkg:composer/grazulex/laravel-autobuilder@v1.10.0
+- pkg:composer/grazulex/laravel-autobuilder@v1.10.1
 - pkg:composer/grazulex/laravel-autobuilder@v1.2.0
 - pkg:composer/grazulex/laravel-autobuilder@v1.2.1
 - pkg:composer/grazulex/laravel-autobuilder@v1.2.2
@@ -24,3 +26,8 @@
 - pkg:composer/grazulex/laravel-autobuilder@v1.5.4
 - pkg:composer/grazulex/laravel-autobuilder@v1.6.0
 - pkg:composer/grazulex/laravel-autobuilder@v1.7.0
+- pkg:composer/grazulex/laravel-autobuilder@v1.8.0
+- pkg:composer/grazulex/laravel-autobuilder@v1.9.0
+- pkg:composer/grazulex/laravel-autobuilder@v1.9.1
+- pkg:composer/grazulex/laravel-autobuilder@v1.9.2
+- pkg:composer/grazulex/laravel-autobuilder@v1.9.3
