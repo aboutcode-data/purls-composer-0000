@@ -166,6 +166,9 @@
 - pkg:composer/infection/infection@0.35.10
 - pkg:composer/infection/infection@0.35.11
 - pkg:composer/infection/infection@0.35.12
+- pkg:composer/infection/infection@0.35.13
+- pkg:composer/infection/infection@0.35.14
+- pkg:composer/infection/infection@0.35.15
 - pkg:composer/infection/infection@0.35.2
 - pkg:composer/infection/infection@0.35.3
 - pkg:composer/infection/infection@0.35.4
