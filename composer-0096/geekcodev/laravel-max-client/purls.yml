@@ -17,3 +17,5 @@
 - pkg:composer/geekcodev/laravel-max-client@v1.2.1
 - pkg:composer/geekcodev/laravel-max-client@v1.2.2
 - pkg:composer/geekcodev/laravel-max-client@v1.2.3
+- pkg:composer/geekcodev/laravel-max-client@v2.0.0
+- pkg:composer/geekcodev/laravel-max-client@v2.0.1
