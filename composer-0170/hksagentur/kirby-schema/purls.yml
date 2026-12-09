@@ -84,4 +84,7 @@
 - pkg:composer/hksagentur/kirby-schema@2.0.0-alpha.3
 - pkg:composer/hksagentur/kirby-schema@2.0.0-alpha.4
 - pkg:composer/hksagentur/kirby-schema@2.0.0-alpha.5
+- pkg:composer/hksagentur/kirby-schema@2.0.0-alpha.6
+- pkg:composer/hksagentur/kirby-schema@2.0.0-alpha.7
+- pkg:composer/hksagentur/kirby-schema@2.0.0-alpha.8
 - pkg:composer/hksagentur/kirby-schema@v1.43.0
