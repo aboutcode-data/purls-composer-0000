@@ -115,6 +115,8 @@
 - pkg:composer/google/cloud-ai-platform@v1.66.3
 - pkg:composer/google/cloud-ai-platform@v1.67.0
 - pkg:composer/google/cloud-ai-platform@v1.68.0
+- pkg:composer/google/cloud-ai-platform@v1.69.0
 - pkg:composer/google/cloud-ai-platform@v1.7.0
+- pkg:composer/google/cloud-ai-platform@v1.70.0
 - pkg:composer/google/cloud-ai-platform@v1.8.0
 - pkg:composer/google/cloud-ai-platform@v1.9.0
