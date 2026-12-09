@@ -37,3 +37,4 @@
 - pkg:composer/ez-php/log-transport@2.6.5
 - pkg:composer/ez-php/log-transport@2.7.0
 - pkg:composer/ez-php/log-transport@2.7.1
+- pkg:composer/ez-php/log-transport@2.7.2
