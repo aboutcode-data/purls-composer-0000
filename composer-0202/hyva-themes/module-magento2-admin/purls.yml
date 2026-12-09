@@ -29,6 +29,7 @@
 - pkg:composer/hyva-themes/module-magento2-admin@1.1.26
 - pkg:composer/hyva-themes/module-magento2-admin@1.1.27
 - pkg:composer/hyva-themes/module-magento2-admin@1.1.28
+- pkg:composer/hyva-themes/module-magento2-admin@1.1.29
 - pkg:composer/hyva-themes/module-magento2-admin@1.1.3
 - pkg:composer/hyva-themes/module-magento2-admin@1.1.4
 - pkg:composer/hyva-themes/module-magento2-admin@1.1.5
@@ -36,3 +37,4 @@
 - pkg:composer/hyva-themes/module-magento2-admin@1.1.7
 - pkg:composer/hyva-themes/module-magento2-admin@1.1.8
 - pkg:composer/hyva-themes/module-magento2-admin@1.1.9
+- pkg:composer/hyva-themes/module-magento2-admin@2.0.0
