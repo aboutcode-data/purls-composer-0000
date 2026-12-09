@@ -18,3 +18,6 @@
 - pkg:composer/friendlylabs/surveyr@0.4.2
 - pkg:composer/friendlylabs/surveyr@0.5.1
 - pkg:composer/friendlylabs/surveyr@0.5.2
+- pkg:composer/friendlylabs/surveyr@1.0.0-beta
+- pkg:composer/friendlylabs/surveyr@1.1.0-beta
+- pkg:composer/friendlylabs/surveyr@1.2.0
