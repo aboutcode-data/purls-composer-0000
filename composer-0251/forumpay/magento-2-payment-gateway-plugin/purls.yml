@@ -10,3 +10,4 @@
 - pkg:composer/forumpay/magento-2-payment-gateway-plugin@2.3.0
 - pkg:composer/forumpay/magento-2-payment-gateway-plugin@2.4.0
 - pkg:composer/forumpay/magento-2-payment-gateway-plugin@2.5.0
+- pkg:composer/forumpay/magento-2-payment-gateway-plugin@2.6.0
