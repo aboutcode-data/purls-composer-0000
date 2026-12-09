@@ -1,1 +1,4 @@
 - pkg:composer/homekeg/core-module@1.0.0
+- pkg:composer/homekeg/core-module@v2.0.0
+- pkg:composer/homekeg/core-module@v2.1.0
+- pkg:composer/homekeg/core-module@v2.1.1
