@@ -7,3 +7,4 @@
 - pkg:composer/funphp/elasticsearch@1.1.5
 - pkg:composer/funphp/elasticsearch@1.1.6
 - pkg:composer/funphp/elasticsearch@1.1.7
+- pkg:composer/funphp/elasticsearch@2.0-rc-1
