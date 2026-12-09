@@ -5,12 +5,17 @@
 - pkg:composer/gingerminds/laravel-cms@2.10.4
 - pkg:composer/gingerminds/laravel-cms@2.11.0
 - pkg:composer/gingerminds/laravel-cms@2.11.1
+- pkg:composer/gingerminds/laravel-cms@2.11.10
 - pkg:composer/gingerminds/laravel-cms@2.11.2
 - pkg:composer/gingerminds/laravel-cms@2.11.3
 - pkg:composer/gingerminds/laravel-cms@2.11.4
 - pkg:composer/gingerminds/laravel-cms@2.11.5
 - pkg:composer/gingerminds/laravel-cms@2.11.6
 - pkg:composer/gingerminds/laravel-cms@2.11.7
+- pkg:composer/gingerminds/laravel-cms@2.11.8
+- pkg:composer/gingerminds/laravel-cms@2.11.9
+- pkg:composer/gingerminds/laravel-cms@2.12.0
+- pkg:composer/gingerminds/laravel-cms@2.13.0
 - pkg:composer/gingerminds/laravel-cms@2.6.0
 - pkg:composer/gingerminds/laravel-cms@2.6.1
 - pkg:composer/gingerminds/laravel-cms@2.6.2
