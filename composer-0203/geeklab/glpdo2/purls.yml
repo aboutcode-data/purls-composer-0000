@@ -21,6 +21,9 @@
 - pkg:composer/geeklab/glpdo2@3.0.2
 - pkg:composer/geeklab/glpdo2@4.0.0
 - pkg:composer/geeklab/glpdo2@4.0.1
+- pkg:composer/geeklab/glpdo2@4.0.10
+- pkg:composer/geeklab/glpdo2@4.0.11
+- pkg:composer/geeklab/glpdo2@4.0.12
 - pkg:composer/geeklab/glpdo2@4.0.2
 - pkg:composer/geeklab/glpdo2@4.0.3
 - pkg:composer/geeklab/glpdo2@4.0.4
@@ -29,3 +32,5 @@
 - pkg:composer/geeklab/glpdo2@4.0.7
 - pkg:composer/geeklab/glpdo2@4.0.8
 - pkg:composer/geeklab/glpdo2@4.0.9
+- pkg:composer/geeklab/glpdo2@4.1.0
+- pkg:composer/geeklab/glpdo2@5.0.0

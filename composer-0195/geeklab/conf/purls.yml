@@ -13,3 +13,5 @@
 - pkg:composer/geeklab/conf@3.2.1
 - pkg:composer/geeklab/conf@3.2.2
 - pkg:composer/geeklab/conf@4.0.0
+- pkg:composer/geeklab/conf@4.0.1
+- pkg:composer/geeklab/conf@4.1.0
