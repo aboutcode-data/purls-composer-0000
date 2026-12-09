@@ -42,3 +42,5 @@
 - pkg:composer/fusio/cli@v4.4.2
 - pkg:composer/fusio/cli@v4.5.0
 - pkg:composer/fusio/cli@v4.5.1
+- pkg:composer/fusio/cli@v5.0.0
+- pkg:composer/fusio/cli@v5.0.1
