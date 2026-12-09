@@ -32,6 +32,7 @@
 - pkg:composer/evoweb/sf-register@13.2.3
 - pkg:composer/evoweb/sf-register@13.2.4
 - pkg:composer/evoweb/sf-register@13.2.5
+- pkg:composer/evoweb/sf-register@13.3.0
 - pkg:composer/evoweb/sf-register@14.0.0
 - pkg:composer/evoweb/sf-register@14.0.1
 - pkg:composer/evoweb/sf-register@14.0.2
