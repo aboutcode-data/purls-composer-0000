@@ -2,3 +2,5 @@
 - pkg:composer/hipay/hipay-payments-sylius@v1.0.1
 - pkg:composer/hipay/hipay-payments-sylius@v1.1.0
 - pkg:composer/hipay/hipay-payments-sylius@v1.1.1
+- pkg:composer/hipay/hipay-payments-sylius@v1.2.0
+- pkg:composer/hipay/hipay-payments-sylius@v1.3.0
