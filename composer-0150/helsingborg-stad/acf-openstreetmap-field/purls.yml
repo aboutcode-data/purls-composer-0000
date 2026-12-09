@@ -84,4 +84,5 @@
 - pkg:composer/helsingborg-stad/acf-openstreetmap-field@0.8.0
 - pkg:composer/helsingborg-stad/acf-openstreetmap-field@0.80.0
 - pkg:composer/helsingborg-stad/acf-openstreetmap-field@0.81.0
+- pkg:composer/helsingborg-stad/acf-openstreetmap-field@0.81.2
 - pkg:composer/helsingborg-stad/acf-openstreetmap-field@0.9.0
