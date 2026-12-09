@@ -27,3 +27,5 @@
 - pkg:composer/infocyph/webrick@6.0.2
 - pkg:composer/infocyph/webrick@6.0.3
 - pkg:composer/infocyph/webrick@6.0.4
+- pkg:composer/infocyph/webrick@6.1
+- pkg:composer/infocyph/webrick@6.2
