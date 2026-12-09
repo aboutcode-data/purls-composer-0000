@@ -14,3 +14,4 @@
 - pkg:composer/equipc/laravel-email-validator@5.4.0
 - pkg:composer/equipc/laravel-email-validator@5.5.0
 - pkg:composer/equipc/laravel-email-validator@5.6.0
+- pkg:composer/equipc/laravel-email-validator@5.7.0
