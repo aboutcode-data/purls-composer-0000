@@ -3,3 +3,5 @@
 - pkg:composer/initphp/parameterbag@1.1.1
 - pkg:composer/initphp/parameterbag@1.1.2
 - pkg:composer/initphp/parameterbag@2.0.0
+- pkg:composer/initphp/parameterbag@3.0.0
+- pkg:composer/initphp/parameterbag@3.0.1
