@@ -129,3 +129,4 @@
 - pkg:composer/eicc/staticforge@3.3.7
 - pkg:composer/eicc/staticforge@3.4.0
 - pkg:composer/eicc/staticforge@3.4.1
+- pkg:composer/eicc/staticforge@3.4.2
