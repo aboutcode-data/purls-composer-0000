@@ -47,3 +47,5 @@
 - pkg:composer/hizzle/store@0.2.9
 - pkg:composer/hizzle/store@0.3.0
 - pkg:composer/hizzle/store@0.3.1
+- pkg:composer/hizzle/store@0.3.2
+- pkg:composer/hizzle/store@0.3.3
