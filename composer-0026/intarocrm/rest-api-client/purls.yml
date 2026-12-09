@@ -3,6 +3,7 @@
 - pkg:composer/intarocrm/rest-api-client@6.12.2
 - pkg:composer/intarocrm/rest-api-client@6.12.5
 - pkg:composer/intarocrm/rest-api-client@6.15.17
+- pkg:composer/intarocrm/rest-api-client@6.16.2
 - pkg:composer/intarocrm/rest-api-client@v1.0.0
 - pkg:composer/intarocrm/rest-api-client@v1.1.0
 - pkg:composer/intarocrm/rest-api-client@v1.2.0
