@@ -1,6 +1,9 @@
 - pkg:composer/getstream/getstream-php@12.1.1
 - pkg:composer/getstream/getstream-php@13.0.0
 - pkg:composer/getstream/getstream-php@13.0.1
+- pkg:composer/getstream/getstream-php@13.0.2
+- pkg:composer/getstream/getstream-php@13.1.0
+- pkg:composer/getstream/getstream-php@13.2.0
 - pkg:composer/getstream/getstream-php@v0.0.1
 - pkg:composer/getstream/getstream-php@v0.0.2
 - pkg:composer/getstream/getstream-php@v0.0.3

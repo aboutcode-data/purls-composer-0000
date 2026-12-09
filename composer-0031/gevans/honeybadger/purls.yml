@@ -63,6 +63,7 @@
 - pkg:composer/gevans/honeybadger@v2.25.4
 - pkg:composer/gevans/honeybadger@v2.25.5
 - pkg:composer/gevans/honeybadger@v2.26.0
+- pkg:composer/gevans/honeybadger@v2.26.1
 - pkg:composer/gevans/honeybadger@v2.3.0
 - pkg:composer/gevans/honeybadger@v2.4.0
 - pkg:composer/gevans/honeybadger@v2.4.1
