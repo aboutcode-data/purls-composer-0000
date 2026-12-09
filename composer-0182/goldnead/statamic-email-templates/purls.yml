@@ -15,6 +15,7 @@
 - pkg:composer/goldnead/statamic-email-templates@v2.1.0
 - pkg:composer/goldnead/statamic-email-templates@v2.1.1
 - pkg:composer/goldnead/statamic-email-templates@v2.1.2
+- pkg:composer/goldnead/statamic-email-templates@v2.10.0
 - pkg:composer/goldnead/statamic-email-templates@v2.2.0
 - pkg:composer/goldnead/statamic-email-templates@v2.3.0
 - pkg:composer/goldnead/statamic-email-templates@v2.4.0
