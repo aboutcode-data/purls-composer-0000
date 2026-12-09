@@ -6,6 +6,8 @@
 - pkg:composer/horde/components@v1.0.0RC13
 - pkg:composer/horde/components@v1.0.0RC14
 - pkg:composer/horde/components@v1.0.0RC15
+- pkg:composer/horde/components@v1.0.0RC16
+- pkg:composer/horde/components@v1.0.0RC17
 - pkg:composer/horde/components@v1.0.0RC2
 - pkg:composer/horde/components@v1.0.0RC3
 - pkg:composer/horde/components@v1.0.0RC4
