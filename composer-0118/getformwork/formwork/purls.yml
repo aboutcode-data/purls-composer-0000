@@ -90,6 +90,7 @@
 - pkg:composer/getformwork/formwork@2.3.16
 - pkg:composer/getformwork/formwork@2.3.17
 - pkg:composer/getformwork/formwork@2.3.18
+- pkg:composer/getformwork/formwork@2.3.19
 - pkg:composer/getformwork/formwork@2.3.2
 - pkg:composer/getformwork/formwork@2.3.3
 - pkg:composer/getformwork/formwork@2.3.4
@@ -98,3 +99,7 @@
 - pkg:composer/getformwork/formwork@2.3.7
 - pkg:composer/getformwork/formwork@2.3.8
 - pkg:composer/getformwork/formwork@2.3.9
+- pkg:composer/getformwork/formwork@2.4.0
+- pkg:composer/getformwork/formwork@2.4.1
+- pkg:composer/getformwork/formwork@2.4.2
+- pkg:composer/getformwork/formwork@2.4.3
