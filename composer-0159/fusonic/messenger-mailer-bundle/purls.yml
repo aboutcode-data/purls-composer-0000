@@ -16,3 +16,4 @@
 - pkg:composer/fusonic/messenger-mailer-bundle@2.4.0
 - pkg:composer/fusonic/messenger-mailer-bundle@2.5.0
 - pkg:composer/fusonic/messenger-mailer-bundle@2.5.1
+- pkg:composer/fusonic/messenger-mailer-bundle@2.5.2
