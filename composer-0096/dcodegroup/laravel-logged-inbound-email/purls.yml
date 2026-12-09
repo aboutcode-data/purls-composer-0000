@@ -2,3 +2,4 @@
 - pkg:composer/dcodegroup/laravel-logged-inbound-email@0.0.2
 - pkg:composer/dcodegroup/laravel-logged-inbound-email@0.0.3
 - pkg:composer/dcodegroup/laravel-logged-inbound-email@0.0.4
+- pkg:composer/dcodegroup/laravel-logged-inbound-email@0.0.5
