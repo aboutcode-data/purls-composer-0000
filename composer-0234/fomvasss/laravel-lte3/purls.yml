@@ -60,6 +60,9 @@
 - pkg:composer/fomvasss/laravel-lte3@1.126.0
 - pkg:composer/fomvasss/laravel-lte3@1.127.0
 - pkg:composer/fomvasss/laravel-lte3@1.128.0
+- pkg:composer/fomvasss/laravel-lte3@1.128.1
+- pkg:composer/fomvasss/laravel-lte3@1.128.2
+- pkg:composer/fomvasss/laravel-lte3@1.128.3
 - pkg:composer/fomvasss/laravel-lte3@1.13.0
 - pkg:composer/fomvasss/laravel-lte3@1.14.0
 - pkg:composer/fomvasss/laravel-lte3@1.15.0
