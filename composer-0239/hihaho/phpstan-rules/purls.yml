@@ -38,3 +38,5 @@
 - pkg:composer/hihaho/phpstan-rules@v3.8.0
 - pkg:composer/hihaho/phpstan-rules@v4.0.0
 - pkg:composer/hihaho/phpstan-rules@v4.0.1
+- pkg:composer/hihaho/phpstan-rules@v4.1.0
+- pkg:composer/hihaho/phpstan-rules@v4.1.1
