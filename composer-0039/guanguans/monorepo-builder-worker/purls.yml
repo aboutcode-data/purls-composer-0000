@@ -49,4 +49,6 @@
 - pkg:composer/guanguans/monorepo-builder-worker@3.3.0
 - pkg:composer/guanguans/monorepo-builder-worker@3.3.1
 - pkg:composer/guanguans/monorepo-builder-worker@3.4.0
+- pkg:composer/guanguans/monorepo-builder-worker@3.4.1
+- pkg:composer/guanguans/monorepo-builder-worker@3.4.2
 - pkg:composer/guanguans/monorepo-builder-worker@v0.1.0
