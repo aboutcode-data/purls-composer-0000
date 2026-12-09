@@ -11,3 +11,4 @@
 - pkg:composer/ingenerator/oidc-token-verifier@v1.5.1
 - pkg:composer/ingenerator/oidc-token-verifier@v1.6.0
 - pkg:composer/ingenerator/oidc-token-verifier@v1.7.0
+- pkg:composer/ingenerator/oidc-token-verifier@v2.0.0
