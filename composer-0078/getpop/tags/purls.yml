@@ -141,6 +141,8 @@
 - pkg:composer/getpop/tags@20.0.0
 - pkg:composer/getpop/tags@20.0.1
 - pkg:composer/getpop/tags@20.0.2
+- pkg:composer/getpop/tags@21.0.0
+- pkg:composer/getpop/tags@21.1.0
 - pkg:composer/getpop/tags@3.0.0
 - pkg:composer/getpop/tags@4.0.0
 - pkg:composer/getpop/tags@4.0.1

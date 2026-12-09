@@ -141,6 +141,8 @@
 - pkg:composer/getpop/pages@20.0.0
 - pkg:composer/getpop/pages@20.0.1
 - pkg:composer/getpop/pages@20.0.2
+- pkg:composer/getpop/pages@21.0.0
+- pkg:composer/getpop/pages@21.1.0
 - pkg:composer/getpop/pages@3.0.0
 - pkg:composer/getpop/pages@4.0.0
 - pkg:composer/getpop/pages@4.0.1

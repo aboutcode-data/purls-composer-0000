@@ -141,6 +141,8 @@
 - pkg:composer/getpop/users@20.0.0
 - pkg:composer/getpop/users@20.0.1
 - pkg:composer/getpop/users@20.0.2
+- pkg:composer/getpop/users@21.0.0
+- pkg:composer/getpop/users@21.1.0
 - pkg:composer/getpop/users@3.0.0
 - pkg:composer/getpop/users@4.0.0
 - pkg:composer/getpop/users@4.0.1
