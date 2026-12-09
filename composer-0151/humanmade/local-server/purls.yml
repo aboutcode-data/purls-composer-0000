@@ -277,6 +277,7 @@
 - pkg:composer/humanmade/local-server@28.0.6
 - pkg:composer/humanmade/local-server@28.0.7
 - pkg:composer/humanmade/local-server@28.0.8
+- pkg:composer/humanmade/local-server@29.0.0
 - pkg:composer/humanmade/local-server@29.0.0-beta.1
 - pkg:composer/humanmade/local-server@3.0.0
 - pkg:composer/humanmade/local-server@3.0.0-beta1
