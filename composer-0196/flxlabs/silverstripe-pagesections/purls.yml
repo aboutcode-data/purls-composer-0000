@@ -22,3 +22,4 @@
 - pkg:composer/flxlabs/silverstripe-pagesections@2.0.8-beta
 - pkg:composer/flxlabs/silverstripe-pagesections@2.0.9-beta
 - pkg:composer/flxlabs/silverstripe-pagesections@2.1.0
+- pkg:composer/flxlabs/silverstripe-pagesections@2.1.2
