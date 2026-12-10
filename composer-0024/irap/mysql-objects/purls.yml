@@ -43,3 +43,4 @@
 - pkg:composer/irap/mysql-objects@5.1.1
 - pkg:composer/irap/mysql-objects@5.2.0
 - pkg:composer/irap/mysql-objects@5.2.1
+- pkg:composer/irap/mysql-objects@5.2.2
