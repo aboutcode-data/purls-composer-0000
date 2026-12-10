@@ -137,3 +137,8 @@
 - pkg:composer/internetguru/laravel-model-browser@v9.1.0
 - pkg:composer/internetguru/laravel-model-browser@v9.1.1
 - pkg:composer/internetguru/laravel-model-browser@v9.2.0
+- pkg:composer/internetguru/laravel-model-browser@v9.3.0
+- pkg:composer/internetguru/laravel-model-browser@v9.3.1
+- pkg:composer/internetguru/laravel-model-browser@v9.4.0
+- pkg:composer/internetguru/laravel-model-browser@v9.5.0
+- pkg:composer/internetguru/laravel-model-browser@v9.6.0
