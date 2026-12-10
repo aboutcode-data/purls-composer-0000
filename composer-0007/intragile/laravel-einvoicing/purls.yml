@@ -1,1 +1,4 @@
 - pkg:composer/intragile/laravel-einvoicing@v1.0.0
+- pkg:composer/intragile/laravel-einvoicing@v1.2.0
+- pkg:composer/intragile/laravel-einvoicing@v1.3.0
+- pkg:composer/intragile/laravel-einvoicing@v1.4.0
