@@ -6,3 +6,4 @@
 - pkg:composer/internal-services/service-sdk@v0.4.0
 - pkg:composer/internal-services/service-sdk@v0.4.1
 - pkg:composer/internal-services/service-sdk@v0.4.2
+- pkg:composer/internal-services/service-sdk@v0.5.0
