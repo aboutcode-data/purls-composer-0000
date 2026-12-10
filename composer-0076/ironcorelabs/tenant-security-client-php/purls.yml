@@ -8,3 +8,4 @@
 - pkg:composer/ironcorelabs/tenant-security-client-php@0.2.4
 - pkg:composer/ironcorelabs/tenant-security-client-php@0.3.0
 - pkg:composer/ironcorelabs/tenant-security-client-php@0.4.0
+- pkg:composer/ironcorelabs/tenant-security-client-php@0.4.1
