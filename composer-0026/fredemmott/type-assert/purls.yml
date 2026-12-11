@@ -19,3 +19,11 @@
 - pkg:composer/fredemmott/type-assert@v3.2.6
 - pkg:composer/fredemmott/type-assert@v3.3.0
 - pkg:composer/fredemmott/type-assert@v3.3.1
+- pkg:composer/fredemmott/type-assert@v3.3.2
+- pkg:composer/fredemmott/type-assert@v3.4.0
+- pkg:composer/fredemmott/type-assert@v3.4.1
+- pkg:composer/fredemmott/type-assert@v3.4.2
+- pkg:composer/fredemmott/type-assert@v3.5.0
+- pkg:composer/fredemmott/type-assert@v3.5.1
+- pkg:composer/fredemmott/type-assert@v3.6.0
+- pkg:composer/fredemmott/type-assert@v3.6.1
