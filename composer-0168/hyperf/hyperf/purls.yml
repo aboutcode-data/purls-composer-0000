@@ -239,6 +239,7 @@
 - pkg:composer/hyperf/hyperf@v3.0.49
 - pkg:composer/hyperf/hyperf@v3.0.5
 - pkg:composer/hyperf/hyperf@v3.0.50
+- pkg:composer/hyperf/hyperf@v3.0.51
 - pkg:composer/hyperf/hyperf@v3.0.6
 - pkg:composer/hyperf/hyperf@v3.0.7
 - pkg:composer/hyperf/hyperf@v3.0.8
@@ -347,6 +348,7 @@
 - pkg:composer/hyperf/hyperf@v3.1.71
 - pkg:composer/hyperf/hyperf@v3.1.72
 - pkg:composer/hyperf/hyperf@v3.1.73
+- pkg:composer/hyperf/hyperf@v3.1.74
 - pkg:composer/hyperf/hyperf@v3.1.8
 - pkg:composer/hyperf/hyperf@v3.1.9
 - pkg:composer/hyperf/hyperf@v3.2.0
@@ -368,3 +370,4 @@
 - pkg:composer/hyperf/hyperf@v3.2.5
 - pkg:composer/hyperf/hyperf@v3.2.6
 - pkg:composer/hyperf/hyperf@v3.2.7
+- pkg:composer/hyperf/hyperf@v3.2.8
