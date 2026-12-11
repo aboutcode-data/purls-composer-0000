@@ -26,3 +26,7 @@
 - pkg:composer/hypejunction/hypeprofile@1.4.7
 - pkg:composer/hypejunction/hypeprofile@1.4.8
 - pkg:composer/hypejunction/hypeprofile@1.4.9
+- pkg:composer/hypejunction/hypeprofile@3.0.0
+- pkg:composer/hypejunction/hypeprofile@4.0.0
+- pkg:composer/hypejunction/hypeprofile@5.0.0
+- pkg:composer/hypejunction/hypeprofile@6.0.0

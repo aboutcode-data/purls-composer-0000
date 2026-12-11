@@ -1,3 +1,4 @@
+- pkg:composer/hypejunction/hypeinteractions@3.0.0
 - pkg:composer/hypejunction/hypeinteractions@3.0.1
 - pkg:composer/hypejunction/hypeinteractions@3.1.0
 - pkg:composer/hypejunction/hypeinteractions@3.1.1
@@ -37,3 +38,12 @@
 - pkg:composer/hypejunction/hypeinteractions@6.1.1
 - pkg:composer/hypejunction/hypeinteractions@6.2.0
 - pkg:composer/hypejunction/hypeinteractions@6.2.1
+- pkg:composer/hypejunction/hypeinteractions@6.2.2
+- pkg:composer/hypejunction/hypeinteractions@6.2.3
+- pkg:composer/hypejunction/hypeinteractions@7.0.0
+- pkg:composer/hypejunction/hypeinteractions@7.0.1
+- pkg:composer/hypejunction/hypeinteractions@7.0.2
+- pkg:composer/hypejunction/hypeinteractions@7.0.3
+- pkg:composer/hypejunction/hypeinteractions@7.0.4
+- pkg:composer/hypejunction/hypeinteractions@7.0.5
+- pkg:composer/hypejunction/hypeinteractions@7.0.6
