@@ -337,6 +337,7 @@
 - pkg:composer/illuminate/translation@v12.74.0
 - pkg:composer/illuminate/translation@v12.75.0
 - pkg:composer/illuminate/translation@v12.76.0
+- pkg:composer/illuminate/translation@v12.77.0
 - pkg:composer/illuminate/translation@v12.8.0
 - pkg:composer/illuminate/translation@v12.8.1
 - pkg:composer/illuminate/translation@v12.9.0

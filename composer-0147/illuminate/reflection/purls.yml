@@ -46,6 +46,7 @@
 - pkg:composer/illuminate/reflection@v12.74.0
 - pkg:composer/illuminate/reflection@v12.75.0
 - pkg:composer/illuminate/reflection@v12.76.0
+- pkg:composer/illuminate/reflection@v12.77.0
 - pkg:composer/illuminate/reflection@v13.0.0
 - pkg:composer/illuminate/reflection@v13.1.0
 - pkg:composer/illuminate/reflection@v13.1.1
