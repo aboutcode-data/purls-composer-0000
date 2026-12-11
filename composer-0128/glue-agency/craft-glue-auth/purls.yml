@@ -41,3 +41,4 @@
 - pkg:composer/glue-agency/craft-glue-auth@5.2.1
 - pkg:composer/glue-agency/craft-glue-auth@5.3.0
 - pkg:composer/glue-agency/craft-glue-auth@5.3.1
+- pkg:composer/glue-agency/craft-glue-auth@5.3.2
