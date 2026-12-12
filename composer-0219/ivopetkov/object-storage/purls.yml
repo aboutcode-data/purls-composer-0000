@@ -23,6 +23,7 @@
 - pkg:composer/ivopetkov/object-storage@v1.0.0
 - pkg:composer/ivopetkov/object-storage@v1.0.1
 - pkg:composer/ivopetkov/object-storage@v1.1.0
+- pkg:composer/ivopetkov/object-storage@v1.10.0
 - pkg:composer/ivopetkov/object-storage@v1.2.0
 - pkg:composer/ivopetkov/object-storage@v1.2.1
 - pkg:composer/ivopetkov/object-storage@v1.2.2
