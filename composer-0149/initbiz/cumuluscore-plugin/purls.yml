@@ -40,6 +40,7 @@
 - pkg:composer/initbiz/cumuluscore-plugin@3.23.5
 - pkg:composer/initbiz/cumuluscore-plugin@3.23.6
 - pkg:composer/initbiz/cumuluscore-plugin@3.23.7
+- pkg:composer/initbiz/cumuluscore-plugin@3.24.0
 - pkg:composer/initbiz/cumuluscore-plugin@3.4.0
 - pkg:composer/initbiz/cumuluscore-plugin@3.4.1
 - pkg:composer/initbiz/cumuluscore-plugin@3.4.2
