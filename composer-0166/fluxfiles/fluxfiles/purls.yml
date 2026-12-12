@@ -138,6 +138,9 @@
 - pkg:composer/fluxfiles/fluxfiles@v1.1.8
 - pkg:composer/fluxfiles/fluxfiles@v1.1.9
 - pkg:composer/fluxfiles/fluxfiles@v1.10.0
+- pkg:composer/fluxfiles/fluxfiles@v1.11.0
+- pkg:composer/fluxfiles/fluxfiles@v1.12.0
+- pkg:composer/fluxfiles/fluxfiles@v1.13.0
 - pkg:composer/fluxfiles/fluxfiles@v1.2.0
 - pkg:composer/fluxfiles/fluxfiles@v1.2.1
 - pkg:composer/fluxfiles/fluxfiles@v1.2.2
