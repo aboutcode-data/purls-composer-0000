@@ -56,3 +56,4 @@
 - pkg:composer/jms/serializer-bundle@5.5.0
 - pkg:composer/jms/serializer-bundle@5.5.1
 - pkg:composer/jms/serializer-bundle@5.5.2
+- pkg:composer/jms/serializer-bundle@5.5.3

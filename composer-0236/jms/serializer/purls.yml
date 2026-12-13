@@ -81,6 +81,7 @@
 - pkg:composer/jms/serializer@3.31.0
 - pkg:composer/jms/serializer@3.31.1
 - pkg:composer/jms/serializer@3.32.1
+- pkg:composer/jms/serializer@3.32.10
 - pkg:composer/jms/serializer@3.32.2
 - pkg:composer/jms/serializer@3.32.3
 - pkg:composer/jms/serializer@3.32.4
