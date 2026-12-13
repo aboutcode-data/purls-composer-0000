@@ -19,6 +19,8 @@
 - pkg:composer/logcomex/php-utils@0.12.2
 - pkg:composer/logcomex/php-utils@0.12.3
 - pkg:composer/logcomex/php-utils@0.12.4
+- pkg:composer/logcomex/php-utils@0.12.5
+- pkg:composer/logcomex/php-utils@0.12.6
 - pkg:composer/logcomex/php-utils@0.2.0
 - pkg:composer/logcomex/php-utils@0.3.0
 - pkg:composer/logcomex/php-utils@0.4.0
@@ -50,6 +52,12 @@
 - pkg:composer/logcomex/php-utils@1.5.6
 - pkg:composer/logcomex/php-utils@1.5.7
 - pkg:composer/logcomex/php-utils@1.5.8
+- pkg:composer/logcomex/php-utils@1.5.9
+- pkg:composer/logcomex/php-utils@1.6.0
 - pkg:composer/logcomex/php-utils@2.0.0
 - pkg:composer/logcomex/php-utils@2.0.1
+- pkg:composer/logcomex/php-utils@2.0.2
+- pkg:composer/logcomex/php-utils@2.0.3
 - pkg:composer/logcomex/php-utils@3.0.0
+- pkg:composer/logcomex/php-utils@3.0.1
+- pkg:composer/logcomex/php-utils@3.0.2
