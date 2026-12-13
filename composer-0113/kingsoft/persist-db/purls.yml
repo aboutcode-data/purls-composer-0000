@@ -30,6 +30,7 @@
 - pkg:composer/kingsoft/persist-db@2.14.0
 - pkg:composer/kingsoft/persist-db@2.14.1
 - pkg:composer/kingsoft/persist-db@2.14.2
+- pkg:composer/kingsoft/persist-db@2.15.0
 - pkg:composer/kingsoft/persist-db@2.5.0
 - pkg:composer/kingsoft/persist-db@2.6.1
 - pkg:composer/kingsoft/persist-db@2.6.2
