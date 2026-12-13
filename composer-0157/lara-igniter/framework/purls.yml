@@ -248,6 +248,16 @@
 - pkg:composer/lara-igniter/framework@v1.72.0
 - pkg:composer/lara-igniter/framework@v1.72.1
 - pkg:composer/lara-igniter/framework@v1.72.2
+- pkg:composer/lara-igniter/framework@v1.73.0
+- pkg:composer/lara-igniter/framework@v1.74.0
+- pkg:composer/lara-igniter/framework@v1.74.1
+- pkg:composer/lara-igniter/framework@v1.75.0
+- pkg:composer/lara-igniter/framework@v1.76.0
+- pkg:composer/lara-igniter/framework@v1.76.1
+- pkg:composer/lara-igniter/framework@v1.76.2
+- pkg:composer/lara-igniter/framework@v1.76.3
+- pkg:composer/lara-igniter/framework@v1.76.4
+- pkg:composer/lara-igniter/framework@v1.77.0
 - pkg:composer/lara-igniter/framework@v1.8.0
 - pkg:composer/lara-igniter/framework@v1.9.0
 - pkg:composer/lara-igniter/framework@v1.9.1
