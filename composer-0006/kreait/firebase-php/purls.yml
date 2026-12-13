@@ -248,3 +248,4 @@
 - pkg:composer/kreait/firebase-php@8.5.0
 - pkg:composer/kreait/firebase-php@8.6.0
 - pkg:composer/kreait/firebase-php@8.7.0
+- pkg:composer/kreait/firebase-php@8.8.0
