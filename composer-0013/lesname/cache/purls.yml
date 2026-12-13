@@ -9,3 +9,5 @@
 - pkg:composer/lesname/cache@0.4.1
 - pkg:composer/lesname/cache@0.4.2
 - pkg:composer/lesname/cache@0.4.3
+- pkg:composer/lesname/cache@1.0.0
+- pkg:composer/lesname/cache@1.0.1
