@@ -9,3 +9,7 @@
 - pkg:composer/jgamboa/laravel-aurora-dsql@v0.4.1
 - pkg:composer/jgamboa/laravel-aurora-dsql@v0.4.2
 - pkg:composer/jgamboa/laravel-aurora-dsql@v0.5.0
+- pkg:composer/jgamboa/laravel-aurora-dsql@v0.6.0
+- pkg:composer/jgamboa/laravel-aurora-dsql@v0.6.1
+- pkg:composer/jgamboa/laravel-aurora-dsql@v0.7.0
+- pkg:composer/jgamboa/laravel-aurora-dsql@v0.7.1
