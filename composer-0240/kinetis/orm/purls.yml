@@ -9,6 +9,17 @@
 - pkg:composer/kinetis/orm@v1.13.2
 - pkg:composer/kinetis/orm@v1.13.3
 - pkg:composer/kinetis/orm@v1.13.4
+- pkg:composer/kinetis/orm@v1.14.0
+- pkg:composer/kinetis/orm@v1.15.0
+- pkg:composer/kinetis/orm@v1.16.0
+- pkg:composer/kinetis/orm@v1.16.1
+- pkg:composer/kinetis/orm@v1.17.0
+- pkg:composer/kinetis/orm@v1.17.1
+- pkg:composer/kinetis/orm@v1.17.2
+- pkg:composer/kinetis/orm@v1.18.0
+- pkg:composer/kinetis/orm@v1.18.1
+- pkg:composer/kinetis/orm@v1.18.2
+- pkg:composer/kinetis/orm@v1.18.3
 - pkg:composer/kinetis/orm@v1.2.0
 - pkg:composer/kinetis/orm@v1.3.0
 - pkg:composer/kinetis/orm@v1.4.0
