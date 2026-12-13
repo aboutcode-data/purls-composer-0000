@@ -2,3 +2,4 @@
 - pkg:composer/larafony/clock-carbon@1.1.0
 - pkg:composer/larafony/clock-carbon@1.1.1
 - pkg:composer/larafony/clock-carbon@1.1.2
+- pkg:composer/larafony/clock-carbon@3.0.0
