@@ -47,6 +47,8 @@
 - pkg:composer/internetguru/laravel-user@v10.1.0
 - pkg:composer/internetguru/laravel-user@v10.2.0
 - pkg:composer/internetguru/laravel-user@v10.2.1
+- pkg:composer/internetguru/laravel-user@v10.3.0
+- pkg:composer/internetguru/laravel-user@v10.4.0
 - pkg:composer/internetguru/laravel-user@v2.0.0
 - pkg:composer/internetguru/laravel-user@v2.0.1
 - pkg:composer/internetguru/laravel-user@v2.0.2
