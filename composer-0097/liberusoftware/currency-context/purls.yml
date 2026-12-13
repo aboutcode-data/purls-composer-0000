@@ -28,3 +28,5 @@
 - pkg:composer/liberusoftware/currency-context@1.6.3
 - pkg:composer/liberusoftware/currency-context@1.6.4
 - pkg:composer/liberusoftware/currency-context@1.6.5
+- pkg:composer/liberusoftware/currency-context@1.7.0
+- pkg:composer/liberusoftware/currency-context@1.7.1
