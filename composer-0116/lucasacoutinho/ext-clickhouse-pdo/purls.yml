@@ -14,3 +14,4 @@
 - pkg:composer/lucasacoutinho/ext-clickhouse-pdo@v1.6.0
 - pkg:composer/lucasacoutinho/ext-clickhouse-pdo@v1.6.1
 - pkg:composer/lucasacoutinho/ext-clickhouse-pdo@v1.6.2
+- pkg:composer/lucasacoutinho/ext-clickhouse-pdo@v1.6.3
