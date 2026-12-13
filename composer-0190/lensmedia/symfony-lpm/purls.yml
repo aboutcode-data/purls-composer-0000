@@ -1,2 +1,4 @@
 - pkg:composer/lensmedia/symfony-lpm@0.1
 - pkg:composer/lensmedia/symfony-lpm@0.2
+- pkg:composer/lensmedia/symfony-lpm@1.0
+- pkg:composer/lensmedia/symfony-lpm@1.1
