@@ -13,3 +13,4 @@
 - pkg:composer/laravel-tipi/localization@v0.1.192
 - pkg:composer/laravel-tipi/localization@v0.2.0
 - pkg:composer/laravel-tipi/localization@v0.2.1
+- pkg:composer/laravel-tipi/localization@v0.3.0
