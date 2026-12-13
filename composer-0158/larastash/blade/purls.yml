@@ -46,3 +46,5 @@
 - pkg:composer/larastash/blade@13.5.0
 - pkg:composer/larastash/blade@13.5.2
 - pkg:composer/larastash/blade@13.5.3
+- pkg:composer/larastash/blade@13.6.0
+- pkg:composer/larastash/blade@13.6.1
