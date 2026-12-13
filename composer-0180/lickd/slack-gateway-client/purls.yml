@@ -1,3 +1,6 @@
+- pkg:composer/lickd/slack-gateway-client@2026-12-07
+- pkg:composer/lickd/slack-gateway-client@2026-12-07.1
 - pkg:composer/lickd/slack-gateway-client@v1.0.0
 - pkg:composer/lickd/slack-gateway-client@v2.0.0
 - pkg:composer/lickd/slack-gateway-client@v2.1.0
+- pkg:composer/lickd/slack-gateway-client@v2.2.0
