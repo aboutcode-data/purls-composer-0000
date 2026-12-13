@@ -42,6 +42,7 @@
 - pkg:composer/laravel/cloud-cli@v0.6.7
 - pkg:composer/laravel/cloud-cli@v0.7.0
 - pkg:composer/laravel/cloud-cli@v0.7.1
+- pkg:composer/laravel/cloud-cli@v0.7.10
 - pkg:composer/laravel/cloud-cli@v0.7.2
 - pkg:composer/laravel/cloud-cli@v0.7.3
 - pkg:composer/laravel/cloud-cli@v0.7.4
@@ -49,3 +50,4 @@
 - pkg:composer/laravel/cloud-cli@v0.7.6
 - pkg:composer/laravel/cloud-cli@v0.7.7
 - pkg:composer/laravel/cloud-cli@v0.7.8
+- pkg:composer/laravel/cloud-cli@v0.7.9
