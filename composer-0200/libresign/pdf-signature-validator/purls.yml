@@ -9,3 +9,5 @@
 - pkg:composer/libresign/pdf-signature-validator@v0.5.2
 - pkg:composer/libresign/pdf-signature-validator@v0.6.0
 - pkg:composer/libresign/pdf-signature-validator@v0.6.1
+- pkg:composer/libresign/pdf-signature-validator@v0.6.2
+- pkg:composer/libresign/pdf-signature-validator@v0.7.0
