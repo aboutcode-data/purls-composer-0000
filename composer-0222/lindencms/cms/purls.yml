@@ -25,6 +25,8 @@
 - pkg:composer/lindencms/cms@v0.5.5.7
 - pkg:composer/lindencms/cms@v0.5.6
 - pkg:composer/lindencms/cms@v0.5.6.1
+- pkg:composer/lindencms/cms@v0.5.6.10
+- pkg:composer/lindencms/cms@v0.5.6.11
 - pkg:composer/lindencms/cms@v0.5.6.2
 - pkg:composer/lindencms/cms@v0.5.6.3
 - pkg:composer/lindencms/cms@v0.5.6.4
@@ -32,3 +34,8 @@
 - pkg:composer/lindencms/cms@v0.5.6.6
 - pkg:composer/lindencms/cms@v0.5.6.7
 - pkg:composer/lindencms/cms@v0.5.6.8
+- pkg:composer/lindencms/cms@v0.5.6.9
+- pkg:composer/lindencms/cms@v0.5.7
+- pkg:composer/lindencms/cms@v0.5.7.1
+- pkg:composer/lindencms/cms@v0.5.7.2
+- pkg:composer/lindencms/cms@v0.5.7.3
