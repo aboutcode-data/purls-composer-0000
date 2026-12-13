@@ -1,1 +1,2 @@
 - pkg:composer/lm/wkhtmltopdf@v0.1
+- pkg:composer/lm/wkhtmltopdf@v0.2
