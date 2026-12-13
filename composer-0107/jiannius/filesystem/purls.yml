@@ -9,3 +9,8 @@
 - pkg:composer/jiannius/filesystem@1.0.2
 - pkg:composer/jiannius/filesystem@1.0.3
 - pkg:composer/jiannius/filesystem@1.1.0
+- pkg:composer/jiannius/filesystem@1.1.1
+- pkg:composer/jiannius/filesystem@2.0.0
+- pkg:composer/jiannius/filesystem@2.1.0
+- pkg:composer/jiannius/filesystem@2.2.0
+- pkg:composer/jiannius/filesystem@2.2.1
