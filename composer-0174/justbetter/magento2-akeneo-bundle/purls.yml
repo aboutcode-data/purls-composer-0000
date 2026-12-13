@@ -48,3 +48,5 @@
 - pkg:composer/justbetter/magento2-akeneo-bundle@2.1.1
 - pkg:composer/justbetter/magento2-akeneo-bundle@2.1.2
 - pkg:composer/justbetter/magento2-akeneo-bundle@2.2.0
+- pkg:composer/justbetter/magento2-akeneo-bundle@2.2.1
+- pkg:composer/justbetter/magento2-akeneo-bundle@2.3.0
