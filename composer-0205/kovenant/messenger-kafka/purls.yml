@@ -1,2 +1,3 @@
 - pkg:composer/kovenant/messenger-kafka@v1.0.0
 - pkg:composer/kovenant/messenger-kafka@v1.0.1
+- pkg:composer/kovenant/messenger-kafka@v1.1.1
