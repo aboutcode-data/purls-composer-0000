@@ -112,6 +112,7 @@
 - pkg:composer/latte/latte@v3.1.0
 - pkg:composer/latte/latte@v3.1.1
 - pkg:composer/latte/latte@v3.1.10
+- pkg:composer/latte/latte@v3.1.11
 - pkg:composer/latte/latte@v3.1.2
 - pkg:composer/latte/latte@v3.1.3
 - pkg:composer/latte/latte@v3.1.4
