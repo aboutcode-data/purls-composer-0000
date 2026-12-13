@@ -35,6 +35,12 @@
 - pkg:composer/kipchak/middleware-subashi@1.4
 - pkg:composer/kipchak/middleware-subashi@1.40
 - pkg:composer/kipchak/middleware-subashi@1.41
+- pkg:composer/kipchak/middleware-subashi@1.42
+- pkg:composer/kipchak/middleware-subashi@1.43
+- pkg:composer/kipchak/middleware-subashi@1.44
+- pkg:composer/kipchak/middleware-subashi@1.45
+- pkg:composer/kipchak/middleware-subashi@1.46
+- pkg:composer/kipchak/middleware-subashi@1.47
 - pkg:composer/kipchak/middleware-subashi@1.5
 - pkg:composer/kipchak/middleware-subashi@1.6
 - pkg:composer/kipchak/middleware-subashi@1.7

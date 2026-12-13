@@ -25,6 +25,9 @@
 - pkg:composer/kipchak/driver-cloudflare-dns@1.30
 - pkg:composer/kipchak/driver-cloudflare-dns@1.31
 - pkg:composer/kipchak/driver-cloudflare-dns@1.32
+- pkg:composer/kipchak/driver-cloudflare-dns@1.33
+- pkg:composer/kipchak/driver-cloudflare-dns@1.34
+- pkg:composer/kipchak/driver-cloudflare-dns@1.35
 - pkg:composer/kipchak/driver-cloudflare-dns@1.4
 - pkg:composer/kipchak/driver-cloudflare-dns@1.5
 - pkg:composer/kipchak/driver-cloudflare-dns@1.6
