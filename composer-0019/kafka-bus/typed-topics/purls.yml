@@ -4,3 +4,4 @@
 - pkg:composer/kafka-bus/typed-topics@v2.3.0
 - pkg:composer/kafka-bus/typed-topics@v2.3.1
 - pkg:composer/kafka-bus/typed-topics@v2.3.2
+- pkg:composer/kafka-bus/typed-topics@v2.4.0
