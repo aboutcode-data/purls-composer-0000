@@ -5,3 +5,4 @@
 - pkg:composer/koh/crowdsec-bridge@v0.10.5
 - pkg:composer/koh/crowdsec-bridge@v0.10.6
 - pkg:composer/koh/crowdsec-bridge@v0.10.7
+- pkg:composer/koh/crowdsec-bridge@v0.10.8

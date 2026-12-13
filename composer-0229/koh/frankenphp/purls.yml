@@ -10,6 +10,7 @@
 - pkg:composer/koh/frankenphp@v5.14.2
 - pkg:composer/koh/frankenphp@v5.15.0
 - pkg:composer/koh/frankenphp@v5.15.1
+- pkg:composer/koh/frankenphp@v5.16.0
 - pkg:composer/koh/frankenphp@v5.4.0
 - pkg:composer/koh/frankenphp@v5.4.1
 - pkg:composer/koh/frankenphp@v5.4.2
