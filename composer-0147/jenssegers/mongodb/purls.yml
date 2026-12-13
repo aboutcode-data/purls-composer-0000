@@ -33,6 +33,9 @@
 - pkg:composer/jenssegers/mongodb@5.11.0
 - pkg:composer/jenssegers/mongodb@5.12.0
 - pkg:composer/jenssegers/mongodb@5.12.1
+- pkg:composer/jenssegers/mongodb@5.12.2
+- pkg:composer/jenssegers/mongodb@5.13.0
+- pkg:composer/jenssegers/mongodb@5.13.1
 - pkg:composer/jenssegers/mongodb@5.2.0
 - pkg:composer/jenssegers/mongodb@5.2.1
 - pkg:composer/jenssegers/mongodb@5.2.2
