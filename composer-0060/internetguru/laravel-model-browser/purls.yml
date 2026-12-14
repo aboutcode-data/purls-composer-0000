@@ -50,6 +50,7 @@
 - pkg:composer/internetguru/laravel-model-browser@v1.3.0
 - pkg:composer/internetguru/laravel-model-browser@v1.4.0
 - pkg:composer/internetguru/laravel-model-browser@v1.4.1
+- pkg:composer/internetguru/laravel-model-browser@v10.0.0
 - pkg:composer/internetguru/laravel-model-browser@v2.0.0
 - pkg:composer/internetguru/laravel-model-browser@v2.0.1
 - pkg:composer/internetguru/laravel-model-browser@v2.0.2
