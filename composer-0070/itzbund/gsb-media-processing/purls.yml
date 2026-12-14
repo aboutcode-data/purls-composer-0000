@@ -26,6 +26,7 @@
 - pkg:composer/itzbund/gsb-media-processing@v1.0.2-rc.1
 - pkg:composer/itzbund/gsb-media-processing@v1.0.2-rc.2
 - pkg:composer/itzbund/gsb-media-processing@v1.0.2-rc.3
+- pkg:composer/itzbund/gsb-media-processing@v1.0.2-rc.4
 - pkg:composer/itzbund/gsb-media-processing@v1.1.0-beta.1
 - pkg:composer/itzbund/gsb-media-processing@v1.1.0-beta.2
 - pkg:composer/itzbund/gsb-media-processing@v1.1.0-beta.3
@@ -34,3 +35,4 @@
 - pkg:composer/itzbund/gsb-media-processing@v1.1.0-beta.6
 - pkg:composer/itzbund/gsb-media-processing@v1.1.0-beta.7
 - pkg:composer/itzbund/gsb-media-processing@v1.1.0-beta.8
+- pkg:composer/itzbund/gsb-media-processing@v1.1.0-beta.9
