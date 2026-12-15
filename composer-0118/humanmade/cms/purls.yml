@@ -253,6 +253,7 @@
 - pkg:composer/humanmade/cms@26.0.2
 - pkg:composer/humanmade/cms@26.0.20
 - pkg:composer/humanmade/cms@26.0.21
+- pkg:composer/humanmade/cms@26.0.22
 - pkg:composer/humanmade/cms@26.0.3
 - pkg:composer/humanmade/cms@26.0.4
 - pkg:composer/humanmade/cms@26.0.5
@@ -267,6 +268,7 @@
 - pkg:composer/humanmade/cms@27.0.11
 - pkg:composer/humanmade/cms@27.0.12
 - pkg:composer/humanmade/cms@27.0.13
+- pkg:composer/humanmade/cms@27.0.14
 - pkg:composer/humanmade/cms@27.0.2
 - pkg:composer/humanmade/cms@27.0.3
 - pkg:composer/humanmade/cms@27.0.4
@@ -284,9 +286,11 @@
 - pkg:composer/humanmade/cms@28.0.5
 - pkg:composer/humanmade/cms@28.0.6
 - pkg:composer/humanmade/cms@28.0.7
+- pkg:composer/humanmade/cms@28.0.8
 - pkg:composer/humanmade/cms@29.0.0
 - pkg:composer/humanmade/cms@29.0.0-beta.1
 - pkg:composer/humanmade/cms@29.0.1
+- pkg:composer/humanmade/cms@29.0.2
 - pkg:composer/humanmade/cms@3.0.0
 - pkg:composer/humanmade/cms@3.0.0-beta1
 - pkg:composer/humanmade/cms@3.0.0-beta2

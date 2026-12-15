@@ -243,6 +243,7 @@
 - pkg:composer/humanmade/local-server@26.0.26
 - pkg:composer/humanmade/local-server@26.0.27
 - pkg:composer/humanmade/local-server@26.0.28
+- pkg:composer/humanmade/local-server@26.0.29
 - pkg:composer/humanmade/local-server@26.0.3
 - pkg:composer/humanmade/local-server@26.0.4
 - pkg:composer/humanmade/local-server@26.0.5
@@ -259,6 +260,7 @@
 - pkg:composer/humanmade/local-server@27.0.13
 - pkg:composer/humanmade/local-server@27.0.14
 - pkg:composer/humanmade/local-server@27.0.15
+- pkg:composer/humanmade/local-server@27.0.16
 - pkg:composer/humanmade/local-server@27.0.2
 - pkg:composer/humanmade/local-server@27.0.3
 - pkg:composer/humanmade/local-server@27.0.4
@@ -277,8 +279,10 @@
 - pkg:composer/humanmade/local-server@28.0.6
 - pkg:composer/humanmade/local-server@28.0.7
 - pkg:composer/humanmade/local-server@28.0.8
+- pkg:composer/humanmade/local-server@28.0.9
 - pkg:composer/humanmade/local-server@29.0.0
 - pkg:composer/humanmade/local-server@29.0.0-beta.1
+- pkg:composer/humanmade/local-server@29.0.1
 - pkg:composer/humanmade/local-server@3.0.0
 - pkg:composer/humanmade/local-server@3.0.0-beta1
 - pkg:composer/humanmade/local-server@3.0.0-beta2
