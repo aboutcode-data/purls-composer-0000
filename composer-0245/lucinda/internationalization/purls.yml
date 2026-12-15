@@ -23,3 +23,5 @@
 - pkg:composer/lucinda/internationalization@v4.1.1
 - pkg:composer/lucinda/internationalization@v4.1.2
 - pkg:composer/lucinda/internationalization@v5.0.1
+- pkg:composer/lucinda/internationalization@v5.0.2
+- pkg:composer/lucinda/internationalization@v5.0.3

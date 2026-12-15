@@ -31,7 +31,13 @@
 - pkg:composer/lucinda/abstract_mvc@v3.0.16
 - pkg:composer/lucinda/abstract_mvc@v3.0.17
 - pkg:composer/lucinda/abstract_mvc@v3.0.18
+- pkg:composer/lucinda/abstract_mvc@v3.0.19
 - pkg:composer/lucinda/abstract_mvc@v3.0.2
+- pkg:composer/lucinda/abstract_mvc@v3.0.20
+- pkg:composer/lucinda/abstract_mvc@v3.0.21
+- pkg:composer/lucinda/abstract_mvc@v3.0.22
+- pkg:composer/lucinda/abstract_mvc@v3.0.23
+- pkg:composer/lucinda/abstract_mvc@v3.0.24
 - pkg:composer/lucinda/abstract_mvc@v3.0.3
 - pkg:composer/lucinda/abstract_mvc@v3.0.4
 - pkg:composer/lucinda/abstract_mvc@v3.0.5
