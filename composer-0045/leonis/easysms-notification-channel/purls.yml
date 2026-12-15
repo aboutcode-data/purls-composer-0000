@@ -4,3 +4,4 @@
 - pkg:composer/leonis/easysms-notification-channel@1.0.3
 - pkg:composer/leonis/easysms-notification-channel@2.0.0
 - pkg:composer/leonis/easysms-notification-channel@3.0.0
+- pkg:composer/leonis/easysms-notification-channel@3.5.0
