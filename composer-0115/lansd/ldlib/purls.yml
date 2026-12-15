@@ -40,6 +40,9 @@
 - pkg:composer/lansd/ldlib@0.31.0
 - pkg:composer/lansd/ldlib@0.32.0
 - pkg:composer/lansd/ldlib@0.32.1
+- pkg:composer/lansd/ldlib@0.33.0
+- pkg:composer/lansd/ldlib@0.34.0
+- pkg:composer/lansd/ldlib@0.34.1
 - pkg:composer/lansd/ldlib@0.4.0
 - pkg:composer/lansd/ldlib@0.4.0-RC1
 - pkg:composer/lansd/ldlib@0.4.0-RC2
