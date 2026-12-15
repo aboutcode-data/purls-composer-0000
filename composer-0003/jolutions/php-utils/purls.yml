@@ -12,3 +12,4 @@
 - pkg:composer/jolutions/php-utils@2.2.0
 - pkg:composer/jolutions/php-utils@2.3.0
 - pkg:composer/jolutions/php-utils@2.4.0
+- pkg:composer/jolutions/php-utils@2.4.1
