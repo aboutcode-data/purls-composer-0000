@@ -21,3 +21,5 @@
 - pkg:composer/kinetis/database-bridge@v1.5.2
 - pkg:composer/kinetis/database-bridge@v1.6.0
 - pkg:composer/kinetis/database-bridge@v1.6.1
+- pkg:composer/kinetis/database-bridge@v1.6.2
+- pkg:composer/kinetis/database-bridge@v1.7.0

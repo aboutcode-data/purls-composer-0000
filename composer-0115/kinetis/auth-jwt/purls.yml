@@ -10,6 +10,7 @@
 - pkg:composer/kinetis/auth-jwt@v1.5.0
 - pkg:composer/kinetis/auth-jwt@v1.5.1
 - pkg:composer/kinetis/auth-jwt@v1.5.10
+- pkg:composer/kinetis/auth-jwt@v1.5.11
 - pkg:composer/kinetis/auth-jwt@v1.5.2
 - pkg:composer/kinetis/auth-jwt@v1.5.3
 - pkg:composer/kinetis/auth-jwt@v1.5.4
@@ -18,3 +19,4 @@
 - pkg:composer/kinetis/auth-jwt@v1.5.7
 - pkg:composer/kinetis/auth-jwt@v1.5.8
 - pkg:composer/kinetis/auth-jwt@v1.5.9
+- pkg:composer/kinetis/auth-jwt@v1.6.0
