@@ -12,3 +12,4 @@
 - pkg:composer/lagdo/dbadmin-app-slim@v0.15.1
 - pkg:composer/lagdo/dbadmin-app-slim@v0.16.0
 - pkg:composer/lagdo/dbadmin-app-slim@v0.16.1
+- pkg:composer/lagdo/dbadmin-app-slim@v0.16.2
