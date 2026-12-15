@@ -48,3 +48,4 @@
 - pkg:composer/helhum/typo3-config-handling@v2.0.0-BETA5
 - pkg:composer/helhum/typo3-config-handling@v2.1.0
 - pkg:composer/helhum/typo3-config-handling@v3.0.0
+- pkg:composer/helhum/typo3-config-handling@v3.0.1
