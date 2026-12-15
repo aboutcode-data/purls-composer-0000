@@ -1,7 +1,9 @@
 - pkg:composer/jvmtech/ai-toolkit@1.0.0
 - pkg:composer/jvmtech/ai-toolkit@1.1.0
 - pkg:composer/jvmtech/ai-toolkit@1.1.1
+- pkg:composer/jvmtech/ai-toolkit@1.2.0
 - pkg:composer/jvmtech/ai-toolkit@2.0.0
 - pkg:composer/jvmtech/ai-toolkit@2.0.1
 - pkg:composer/jvmtech/ai-toolkit@2.0.2
 - pkg:composer/jvmtech/ai-toolkit@2.0.3
+- pkg:composer/jvmtech/ai-toolkit@2.0.4
