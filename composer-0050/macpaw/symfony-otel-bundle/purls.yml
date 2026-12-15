@@ -1,1 +1,2 @@
 - pkg:composer/macpaw/symfony-otel-bundle@1.0
+- pkg:composer/macpaw/symfony-otel-bundle@1.0.1
