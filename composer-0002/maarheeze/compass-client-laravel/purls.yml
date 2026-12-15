@@ -7,3 +7,8 @@
 - pkg:composer/maarheeze/compass-client-laravel@2.0.0
 - pkg:composer/maarheeze/compass-client-laravel@3.0.0
 - pkg:composer/maarheeze/compass-client-laravel@3.1.0
+- pkg:composer/maarheeze/compass-client-laravel@3.1.1
+- pkg:composer/maarheeze/compass-client-laravel@4.0.0
+- pkg:composer/maarheeze/compass-client-laravel@4.1.0
+- pkg:composer/maarheeze/compass-client-laravel@4.2.0
+- pkg:composer/maarheeze/compass-client-laravel@5.0.0
