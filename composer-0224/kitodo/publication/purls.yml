@@ -67,3 +67,5 @@
 - pkg:composer/kitodo/publication@v5.4.0
 - pkg:composer/kitodo/publication@v5.4.1
 - pkg:composer/kitodo/publication@v5.4.2
+- pkg:composer/kitodo/publication@v5.5.0
+- pkg:composer/kitodo/publication@v5.5.1
