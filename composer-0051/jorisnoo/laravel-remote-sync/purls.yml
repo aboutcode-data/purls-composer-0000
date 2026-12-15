@@ -20,3 +20,4 @@
 - pkg:composer/jorisnoo/laravel-remote-sync@0.7.0
 - pkg:composer/jorisnoo/laravel-remote-sync@0.7.1
 - pkg:composer/jorisnoo/laravel-remote-sync@0.8.0
+- pkg:composer/jorisnoo/laravel-remote-sync@0.9.0
