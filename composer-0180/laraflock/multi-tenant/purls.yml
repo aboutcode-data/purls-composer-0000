@@ -122,3 +122,8 @@
 - pkg:composer/laraflock/multi-tenant@5.7.1
 - pkg:composer/laraflock/multi-tenant@5.7.2
 - pkg:composer/laraflock/multi-tenant@5.7.3
+- pkg:composer/laraflock/multi-tenant@5.8.0
+- pkg:composer/laraflock/multi-tenant@5.8.1
+- pkg:composer/laraflock/multi-tenant@5.8.2
+- pkg:composer/laraflock/multi-tenant@5.9.0
+- pkg:composer/laraflock/multi-tenant@5.9.1
