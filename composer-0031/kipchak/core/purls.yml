@@ -91,6 +91,7 @@
 - pkg:composer/kipchak/core@3.24.0
 - pkg:composer/kipchak/core@3.25
 - pkg:composer/kipchak/core@3.26
+- pkg:composer/kipchak/core@3.27
 - pkg:composer/kipchak/core@3.3
 - pkg:composer/kipchak/core@3.4
 - pkg:composer/kipchak/core@3.5
