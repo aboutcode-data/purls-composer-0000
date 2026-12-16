@@ -16,3 +16,8 @@
 - pkg:composer/hyn/flarum-analytics@0.9.0
 - pkg:composer/hyn/flarum-analytics@0.9.1
 - pkg:composer/hyn/flarum-analytics@1.0.0
+- pkg:composer/hyn/flarum-analytics@1.1.0
+- pkg:composer/hyn/flarum-analytics@2.0.0
+- pkg:composer/hyn/flarum-analytics@2.0.0-beta.1
+- pkg:composer/hyn/flarum-analytics@2.0.0-beta.2
+- pkg:composer/hyn/flarum-analytics@2.0.1
