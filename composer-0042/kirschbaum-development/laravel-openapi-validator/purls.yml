@@ -15,3 +15,4 @@
 - pkg:composer/kirschbaum-development/laravel-openapi-validator@2.0.0
 - pkg:composer/kirschbaum-development/laravel-openapi-validator@2.0.1
 - pkg:composer/kirschbaum-development/laravel-openapi-validator@2.0.2
+- pkg:composer/kirschbaum-development/laravel-openapi-validator@3.0.0
