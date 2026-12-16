@@ -18,3 +18,4 @@
 - pkg:composer/laravel-tipi/translations@v0.6.0
 - pkg:composer/laravel-tipi/translations@v0.6.1
 - pkg:composer/laravel-tipi/translations@v0.6.11
+- pkg:composer/laravel-tipi/translations@v0.6.12
