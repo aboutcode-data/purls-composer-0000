@@ -7,3 +7,5 @@
 - pkg:composer/infernalmedia/laravel-cookie-consent@v1.0.6
 - pkg:composer/infernalmedia/laravel-cookie-consent@v1.0.8
 - pkg:composer/infernalmedia/laravel-cookie-consent@v1.0.9
+- pkg:composer/infernalmedia/laravel-cookie-consent@v2.0.0
+- pkg:composer/infernalmedia/laravel-cookie-consent@v2.0.1
