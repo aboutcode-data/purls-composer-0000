@@ -16,3 +16,4 @@
 - pkg:composer/keboola/sandboxes-service-api-client@2.0.0
 - pkg:composer/keboola/sandboxes-service-api-client@2.1.0
 - pkg:composer/keboola/sandboxes-service-api-client@2.1.1
+- pkg:composer/keboola/sandboxes-service-api-client@2.2.0
