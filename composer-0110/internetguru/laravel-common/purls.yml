@@ -79,6 +79,8 @@
 - pkg:composer/internetguru/laravel-common@v12.0.0
 - pkg:composer/internetguru/laravel-common@v12.1.0
 - pkg:composer/internetguru/laravel-common@v12.2.0
+- pkg:composer/internetguru/laravel-common@v12.2.1
+- pkg:composer/internetguru/laravel-common@v12.3.0
 - pkg:composer/internetguru/laravel-common@v2.0.0
 - pkg:composer/internetguru/laravel-common@v2.0.1
 - pkg:composer/internetguru/laravel-common@v2.0.2
