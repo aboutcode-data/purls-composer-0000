@@ -10,6 +10,8 @@
 - pkg:composer/janolaw/janolawservice@3.0.3
 - pkg:composer/janolaw/janolawservice@3.0.4
 - pkg:composer/janolaw/janolawservice@4.0.0
+- pkg:composer/janolaw/janolawservice@5.0
+- pkg:composer/janolaw/janolawservice@5.1.0
 - pkg:composer/janolaw/janolawservice@v1.0.3
 - pkg:composer/janolaw/janolawservice@v1.0.3.1
 - pkg:composer/janolaw/janolawservice@v1.0.3.2
