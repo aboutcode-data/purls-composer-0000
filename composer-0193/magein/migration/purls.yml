@@ -1,5 +1,11 @@
 - pkg:composer/magein/migration@v1.0.0
 - pkg:composer/magein/migration@v2.0.0
 - pkg:composer/magein/migration@v2.0.1
+- pkg:composer/magein/migration@v2.1.0
+- pkg:composer/magein/migration@v2.1.1
+- pkg:composer/magein/migration@v2.1.2
 - pkg:composer/magein/migration@v4.0.0
 - pkg:composer/magein/migration@v4.0.1
+- pkg:composer/magein/migration@v4.1.0
+- pkg:composer/magein/migration@v4.1.1
+- pkg:composer/magein/migration@v4.1.2
