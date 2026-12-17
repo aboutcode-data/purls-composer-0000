@@ -43,6 +43,7 @@
 - pkg:composer/markocupic/contao-bundle-creator-bundle@1.10.1
 - pkg:composer/markocupic/contao-bundle-creator-bundle@1.10.2
 - pkg:composer/markocupic/contao-bundle-creator-bundle@1.10.3
+- pkg:composer/markocupic/contao-bundle-creator-bundle@1.10.4
 - pkg:composer/markocupic/contao-bundle-creator-bundle@1.2.0
 - pkg:composer/markocupic/contao-bundle-creator-bundle@1.2.1
 - pkg:composer/markocupic/contao-bundle-creator-bundle@1.2.10
