@@ -2,4 +2,6 @@
 - pkg:composer/nativephp/mobile-media-player@1.0.1
 - pkg:composer/nativephp/mobile-media-player@1.0.2
 - pkg:composer/nativephp/mobile-media-player@1.1.0
+- pkg:composer/nativephp/mobile-media-player@1.2.0
+- pkg:composer/nativephp/mobile-media-player@1.2.1
 - pkg:composer/nativephp/mobile-media-player@v0.0.1
