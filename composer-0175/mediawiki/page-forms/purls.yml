@@ -70,3 +70,5 @@
 - pkg:composer/mediawiki/page-forms@6.0.7
 - pkg:composer/mediawiki/page-forms@6.0.8
 - pkg:composer/mediawiki/page-forms@6.0.9
+- pkg:composer/mediawiki/page-forms@6.1
+- pkg:composer/mediawiki/page-forms@6.2
