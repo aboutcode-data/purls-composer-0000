@@ -154,6 +154,7 @@
 - pkg:composer/librenms/librenms@26.10.2
 - pkg:composer/librenms/librenms@26.11.0
 - pkg:composer/librenms/librenms@26.12.0
+- pkg:composer/librenms/librenms@26.12.1
 - pkg:composer/librenms/librenms@26.2.0
 - pkg:composer/librenms/librenms@26.3.0
 - pkg:composer/librenms/librenms@26.3.1
