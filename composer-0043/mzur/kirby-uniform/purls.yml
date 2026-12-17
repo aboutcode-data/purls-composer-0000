@@ -50,3 +50,4 @@
 - pkg:composer/mzur/kirby-uniform@v5.6.3
 - pkg:composer/mzur/kirby-uniform@v5.6.4
 - pkg:composer/mzur/kirby-uniform@v5.7.0
+- pkg:composer/mzur/kirby-uniform@v6.0.0

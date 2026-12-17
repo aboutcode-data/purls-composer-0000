@@ -91,6 +91,7 @@
 - pkg:composer/n1ebieski/icore@v4.0.10
 - pkg:composer/n1ebieski/icore@v4.0.11
 - pkg:composer/n1ebieski/icore@v4.0.12
+- pkg:composer/n1ebieski/icore@v4.0.13
 - pkg:composer/n1ebieski/icore@v4.0.2
 - pkg:composer/n1ebieski/icore@v4.0.3
 - pkg:composer/n1ebieski/icore@v4.0.4
@@ -158,6 +159,7 @@
 - pkg:composer/n1ebieski/icore@v8.4.2
 - pkg:composer/n1ebieski/icore@v8.4.3
 - pkg:composer/n1ebieski/icore@v8.4.4
+- pkg:composer/n1ebieski/icore@v8.4.5
 - pkg:composer/n1ebieski/icore@v9.0.0
 - pkg:composer/n1ebieski/icore@v9.0.1
 - pkg:composer/n1ebieski/icore@v9.0.2
@@ -172,3 +174,4 @@
 - pkg:composer/n1ebieski/icore@v9.2.2
 - pkg:composer/n1ebieski/icore@v9.2.3
 - pkg:composer/n1ebieski/icore@v9.2.4
+- pkg:composer/n1ebieski/icore@v9.2.5
