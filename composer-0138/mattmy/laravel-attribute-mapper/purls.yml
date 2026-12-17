@@ -1,1 +1,3 @@
 - pkg:composer/mattmy/laravel-attribute-mapper@v0.1.0
+- pkg:composer/mattmy/laravel-attribute-mapper@v0.1.1
+- pkg:composer/mattmy/laravel-attribute-mapper@v0.1.2
