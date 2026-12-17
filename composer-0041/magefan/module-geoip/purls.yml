@@ -27,3 +27,4 @@
 - pkg:composer/magefan/module-geoip@2.3.6
 - pkg:composer/magefan/module-geoip@2.4.0
 - pkg:composer/magefan/module-geoip@2.4.1
+- pkg:composer/magefan/module-geoip@2.4.2
