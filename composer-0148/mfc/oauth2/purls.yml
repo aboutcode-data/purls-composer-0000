@@ -47,3 +47,5 @@
 - pkg:composer/mfc/oauth2@4.2.0
 - pkg:composer/mfc/oauth2@4.3.0
 - pkg:composer/mfc/oauth2@4.4.0
+- pkg:composer/mfc/oauth2@4.4.1
+- pkg:composer/mfc/oauth2@4.4.2
