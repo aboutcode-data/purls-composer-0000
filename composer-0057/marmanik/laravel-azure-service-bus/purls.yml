@@ -7,3 +7,4 @@
 - pkg:composer/marmanik/laravel-azure-service-bus@1.14
 - pkg:composer/marmanik/laravel-azure-service-bus@1.15
 - pkg:composer/marmanik/laravel-azure-service-bus@1.16
+- pkg:composer/marmanik/laravel-azure-service-bus@1.17
