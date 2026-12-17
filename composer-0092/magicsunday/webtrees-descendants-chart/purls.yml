@@ -34,3 +34,5 @@
 - pkg:composer/magicsunday/webtrees-descendants-chart@2.6.4
 - pkg:composer/magicsunday/webtrees-descendants-chart@2.7.0
 - pkg:composer/magicsunday/webtrees-descendants-chart@2.8.0
+- pkg:composer/magicsunday/webtrees-descendants-chart@2.8.1
+- pkg:composer/magicsunday/webtrees-descendants-chart@2.8.2

@@ -19,6 +19,8 @@
 - pkg:composer/magicsunday/coding-standard@3.11.0
 - pkg:composer/magicsunday/coding-standard@3.12.0
 - pkg:composer/magicsunday/coding-standard@3.13.0
+- pkg:composer/magicsunday/coding-standard@3.13.1
+- pkg:composer/magicsunday/coding-standard@3.14.0
 - pkg:composer/magicsunday/coding-standard@3.2.0
 - pkg:composer/magicsunday/coding-standard@3.3.0
 - pkg:composer/magicsunday/coding-standard@3.4.0
