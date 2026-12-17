@@ -119,3 +119,4 @@
 - pkg:composer/magento2/checkout.com@7.6.0
 - pkg:composer/magento2/checkout.com@7.6.1
 - pkg:composer/magento2/checkout.com@7.6.3
+- pkg:composer/magento2/checkout.com@7.6.4
