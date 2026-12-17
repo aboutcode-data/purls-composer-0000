@@ -3,3 +3,5 @@
 - pkg:composer/masterpuffin/sql@1.0.5
 - pkg:composer/masterpuffin/sql@1.0.6
 - pkg:composer/masterpuffin/sql@1.1.0
+- pkg:composer/masterpuffin/sql@2.0.0
+- pkg:composer/masterpuffin/sql@2.0.1
