@@ -35,7 +35,16 @@
 - pkg:composer/mj-zana/http@v2.34.0
 - pkg:composer/mj-zana/http@v2.35.0
 - pkg:composer/mj-zana/http@v2.36.0
+- pkg:composer/mj-zana/http@v2.37.0
+- pkg:composer/mj-zana/http@v2.38.0
+- pkg:composer/mj-zana/http@v2.39.0
 - pkg:composer/mj-zana/http@v2.4.0
+- pkg:composer/mj-zana/http@v2.40.0
+- pkg:composer/mj-zana/http@v2.41.0
+- pkg:composer/mj-zana/http@v2.42.0
+- pkg:composer/mj-zana/http@v2.43.0
+- pkg:composer/mj-zana/http@v2.44.0
+- pkg:composer/mj-zana/http@v2.45.0
 - pkg:composer/mj-zana/http@v2.5.0
 - pkg:composer/mj-zana/http@v2.6.0
 - pkg:composer/mj-zana/http@v2.7.0
