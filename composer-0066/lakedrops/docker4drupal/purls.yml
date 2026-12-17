@@ -137,6 +137,8 @@
 - pkg:composer/lakedrops/docker4drupal@v3.10.120
 - pkg:composer/lakedrops/docker4drupal@v3.10.121
 - pkg:composer/lakedrops/docker4drupal@v3.10.122
+- pkg:composer/lakedrops/docker4drupal@v3.10.123
+- pkg:composer/lakedrops/docker4drupal@v3.10.124
 - pkg:composer/lakedrops/docker4drupal@v3.10.13
 - pkg:composer/lakedrops/docker4drupal@v3.10.14
 - pkg:composer/lakedrops/docker4drupal@v3.10.15
