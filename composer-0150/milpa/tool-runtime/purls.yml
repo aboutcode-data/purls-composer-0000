@@ -14,6 +14,9 @@
 - pkg:composer/milpa/tool-runtime@v0.18.0
 - pkg:composer/milpa/tool-runtime@v0.19.0
 - pkg:composer/milpa/tool-runtime@v0.19.1
+- pkg:composer/milpa/tool-runtime@v0.19.2
+- pkg:composer/milpa/tool-runtime@v0.19.3
+- pkg:composer/milpa/tool-runtime@v0.19.4
 - pkg:composer/milpa/tool-runtime@v0.2.0
 - pkg:composer/milpa/tool-runtime@v0.2.1
 - pkg:composer/milpa/tool-runtime@v0.3.0
