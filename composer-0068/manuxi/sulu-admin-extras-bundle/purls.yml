@@ -1,6 +1,7 @@
 - pkg:composer/manuxi/sulu-admin-extras-bundle@v1.0.0
 - pkg:composer/manuxi/sulu-admin-extras-bundle@v1.0.1
 - pkg:composer/manuxi/sulu-admin-extras-bundle@v1.1.0
+- pkg:composer/manuxi/sulu-admin-extras-bundle@v1.10.0
 - pkg:composer/manuxi/sulu-admin-extras-bundle@v1.2.0
 - pkg:composer/manuxi/sulu-admin-extras-bundle@v1.3.0
 - pkg:composer/manuxi/sulu-admin-extras-bundle@v1.4.0
@@ -23,3 +24,4 @@
 - pkg:composer/manuxi/sulu-admin-extras-bundle@v1.8.5
 - pkg:composer/manuxi/sulu-admin-extras-bundle@v1.8.6
 - pkg:composer/manuxi/sulu-admin-extras-bundle@v1.8.7
+- pkg:composer/manuxi/sulu-admin-extras-bundle@v1.9.0
