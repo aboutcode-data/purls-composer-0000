@@ -11,6 +11,9 @@
 - pkg:composer/multek/laravel-whatsapp-cloud@v1.14.0
 - pkg:composer/multek/laravel-whatsapp-cloud@v1.15.0
 - pkg:composer/multek/laravel-whatsapp-cloud@v1.16.0
+- pkg:composer/multek/laravel-whatsapp-cloud@v1.17.0
+- pkg:composer/multek/laravel-whatsapp-cloud@v1.18.0
+- pkg:composer/multek/laravel-whatsapp-cloud@v1.19.0
 - pkg:composer/multek/laravel-whatsapp-cloud@v1.2.0
 - pkg:composer/multek/laravel-whatsapp-cloud@v1.3.0
 - pkg:composer/multek/laravel-whatsapp-cloud@v1.4.0
