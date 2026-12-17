@@ -114,3 +114,4 @@
 - pkg:composer/mateusjunges/laravel-kafka@v2.8.0
 - pkg:composer/mateusjunges/laravel-kafka@v2.8.1
 - pkg:composer/mateusjunges/laravel-kafka@v2.9.0
+- pkg:composer/mateusjunges/laravel-kafka@v3.0.0
