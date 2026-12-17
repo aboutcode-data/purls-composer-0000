@@ -73,6 +73,7 @@
 - pkg:composer/mapik/watcher-crm@5.16.1
 - pkg:composer/mapik/watcher-crm@5.16.2
 - pkg:composer/mapik/watcher-crm@5.17.0
+- pkg:composer/mapik/watcher-crm@5.18.0
 - pkg:composer/mapik/watcher-crm@5.2.0
 - pkg:composer/mapik/watcher-crm@5.2.1
 - pkg:composer/mapik/watcher-crm@5.3.0
