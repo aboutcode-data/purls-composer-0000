@@ -8,5 +8,7 @@
 - pkg:composer/marshmallow/advanced-nova-media-library@5.3.0
 - pkg:composer/marshmallow/advanced-nova-media-library@5.3.1
 - pkg:composer/marshmallow/advanced-nova-media-library@5.3.2
+- pkg:composer/marshmallow/advanced-nova-media-library@5.3.3
 - pkg:composer/marshmallow/advanced-nova-media-library@v4.7.0
 - pkg:composer/marshmallow/advanced-nova-media-library@v4.8.0
+- pkg:composer/marshmallow/advanced-nova-media-library@v4.8.1
