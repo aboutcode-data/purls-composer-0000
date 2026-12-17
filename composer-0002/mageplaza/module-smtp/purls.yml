@@ -89,7 +89,10 @@
 - pkg:composer/mageplaza/module-smtp@4.7.25
 - pkg:composer/mageplaza/module-smtp@4.7.26
 - pkg:composer/mageplaza/module-smtp@4.7.27
+- pkg:composer/mageplaza/module-smtp@4.7.28
 - pkg:composer/mageplaza/module-smtp@4.7.3
+- pkg:composer/mageplaza/module-smtp@4.7.30
+- pkg:composer/mageplaza/module-smtp@4.7.31
 - pkg:composer/mageplaza/module-smtp@4.7.4
 - pkg:composer/mageplaza/module-smtp@4.7.5
 - pkg:composer/mageplaza/module-smtp@4.7.6
