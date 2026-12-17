@@ -9,6 +9,10 @@
 - pkg:composer/marko/framework@0.12.0
 - pkg:composer/marko/framework@0.13.0
 - pkg:composer/marko/framework@0.14.0
+- pkg:composer/marko/framework@0.15.0
+- pkg:composer/marko/framework@0.16.0
+- pkg:composer/marko/framework@0.16.1
+- pkg:composer/marko/framework@0.17.0
 - pkg:composer/marko/framework@0.2.0
 - pkg:composer/marko/framework@0.3.0
 - pkg:composer/marko/framework@0.3.1
