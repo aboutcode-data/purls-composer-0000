@@ -16,3 +16,5 @@
 - pkg:composer/marekmiklusek/database-backup@v2.0.1
 - pkg:composer/marekmiklusek/database-backup@v2.0.2
 - pkg:composer/marekmiklusek/database-backup@v2.0.3
+- pkg:composer/marekmiklusek/database-backup@v2.1.0
+- pkg:composer/marekmiklusek/database-backup@v3.0.0
