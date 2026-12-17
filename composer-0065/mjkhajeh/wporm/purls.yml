@@ -120,3 +120,6 @@
 - pkg:composer/mjkhajeh/wporm@v4.4.1.0
 - pkg:composer/mjkhajeh/wporm@v4.5.0.0
 - pkg:composer/mjkhajeh/wporm@v4.6.0.0
+- pkg:composer/mjkhajeh/wporm@v4.7.0.0
+- pkg:composer/mjkhajeh/wporm@v4.8.0.0
+- pkg:composer/mjkhajeh/wporm@v4.8.1.0
