@@ -2,3 +2,5 @@
 - pkg:composer/mapsight/pulp-gtfs@v1.0.1
 - pkg:composer/mapsight/pulp-gtfs@v1.1.0
 - pkg:composer/mapsight/pulp-gtfs@v1.1.1
+- pkg:composer/mapsight/pulp-gtfs@v1.2.0
+- pkg:composer/mapsight/pulp-gtfs@v1.3.0
