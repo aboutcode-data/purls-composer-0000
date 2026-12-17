@@ -145,6 +145,7 @@
 - pkg:composer/laminas/laminas-validator@2.64.3
 - pkg:composer/laminas/laminas-validator@2.64.4
 - pkg:composer/laminas/laminas-validator@2.65.0
+- pkg:composer/laminas/laminas-validator@2.66.0
 - pkg:composer/laminas/laminas-validator@2.7.0
 - pkg:composer/laminas/laminas-validator@2.7.1
 - pkg:composer/laminas/laminas-validator@2.7.2

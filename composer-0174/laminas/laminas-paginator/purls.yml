@@ -45,6 +45,7 @@
 - pkg:composer/laminas/laminas-paginator@2.20.0
 - pkg:composer/laminas/laminas-paginator@2.21.0
 - pkg:composer/laminas/laminas-paginator@2.22.0
+- pkg:composer/laminas/laminas-paginator@2.23.0
 - pkg:composer/laminas/laminas-paginator@2.3.0
 - pkg:composer/laminas/laminas-paginator@2.3.1
 - pkg:composer/laminas/laminas-paginator@2.3.2
