@@ -5,3 +5,4 @@
 - pkg:composer/mixplat/mixplat-php-client@1.3.0
 - pkg:composer/mixplat/mixplat-php-client@1.4.0
 - pkg:composer/mixplat/mixplat-php-client@1.4.2
+- pkg:composer/mixplat/mixplat-php-client@1.5.0
