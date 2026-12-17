@@ -67,6 +67,8 @@
 - pkg:composer/mklkj/tinymce-i18n@26.10.19
 - pkg:composer/mklkj/tinymce-i18n@26.10.26
 - pkg:composer/mklkj/tinymce-i18n@26.11.2
+- pkg:composer/mklkj/tinymce-i18n@26.12.15
+- pkg:composer/mklkj/tinymce-i18n@26.12.7
 - pkg:composer/mklkj/tinymce-i18n@26.2.16
 - pkg:composer/mklkj/tinymce-i18n@26.2.9
 - pkg:composer/mklkj/tinymce-i18n@26.3.23
