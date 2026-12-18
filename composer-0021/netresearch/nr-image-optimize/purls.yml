@@ -1,4 +1,5 @@
 - pkg:composer/netresearch/nr-image-optimize@0.1.5
+- pkg:composer/netresearch/nr-image-optimize@0.1.6
 - pkg:composer/netresearch/nr-image-optimize@1.0.0
 - pkg:composer/netresearch/nr-image-optimize@1.0.1
 - pkg:composer/netresearch/nr-image-optimize@1.0.2
@@ -32,3 +33,4 @@
 - pkg:composer/netresearch/nr-image-optimize@v2.5.0
 - pkg:composer/netresearch/nr-image-optimize@v2.6.0
 - pkg:composer/netresearch/nr-image-optimize@v2.6.1
+- pkg:composer/netresearch/nr-image-optimize@v2.7.0

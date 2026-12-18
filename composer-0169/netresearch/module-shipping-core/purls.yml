@@ -24,3 +24,5 @@
 - pkg:composer/netresearch/module-shipping-core@4.1.1
 - pkg:composer/netresearch/module-shipping-core@5.0.0
 - pkg:composer/netresearch/module-shipping-core@5.0.1
+- pkg:composer/netresearch/module-shipping-core@5.1.0
+- pkg:composer/netresearch/module-shipping-core@5.2.0
