@@ -92,6 +92,7 @@
 - pkg:composer/owen-it/laravel-auditing@v13.7.3
 - pkg:composer/owen-it/laravel-auditing@v13.7.4
 - pkg:composer/owen-it/laravel-auditing@v13.7.5
+- pkg:composer/owen-it/laravel-auditing@v13.7.6
 - pkg:composer/owen-it/laravel-auditing@v14.0.0
 - pkg:composer/owen-it/laravel-auditing@v14.0.1
 - pkg:composer/owen-it/laravel-auditing@v14.0.2
@@ -100,6 +101,7 @@
 - pkg:composer/owen-it/laravel-auditing@v14.0.5
 - pkg:composer/owen-it/laravel-auditing@v14.0.6
 - pkg:composer/owen-it/laravel-auditing@v14.0.7
+- pkg:composer/owen-it/laravel-auditing@v14.0.8
 - pkg:composer/owen-it/laravel-auditing@v4.0.0
 - pkg:composer/owen-it/laravel-auditing@v4.0.1
 - pkg:composer/owen-it/laravel-auditing@v4.0.2
