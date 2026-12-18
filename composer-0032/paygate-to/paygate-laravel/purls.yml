@@ -2,3 +2,4 @@
 - pkg:composer/paygate-to/paygate-laravel@v1.0.1
 - pkg:composer/paygate-to/paygate-laravel@v1.0.2
 - pkg:composer/paygate-to/paygate-laravel@v1.1.0
+- pkg:composer/paygate-to/paygate-laravel@v2.0.0
