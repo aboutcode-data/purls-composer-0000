@@ -1,0 +1,4 @@
+- pkg:composer/pelso/openapi-validator-bundle@1.0.0
+- pkg:composer/pelso/openapi-validator-bundle@2.0.0
+- pkg:composer/pelso/openapi-validator-bundle@3.0.0
+- pkg:composer/pelso/openapi-validator-bundle@4.0.0
