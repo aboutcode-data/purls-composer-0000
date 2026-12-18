@@ -1,4 +1,5 @@
 - pkg:composer/marciopaiva/infinispan-stubs@0.10.0
+- pkg:composer/marciopaiva/infinispan-stubs@0.10.1
 - pkg:composer/marciopaiva/infinispan-stubs@0.5.4
 - pkg:composer/marciopaiva/infinispan-stubs@0.6.0
 - pkg:composer/marciopaiva/infinispan-stubs@0.6.1
