@@ -1,3 +1,5 @@
 - pkg:composer/pecl/mailparse@v3.1.8%2Bpie2
 - pkg:composer/pecl/mailparse@v3.1.9
 - pkg:composer/pecl/mailparse@v3.2.0
+- pkg:composer/pecl/mailparse@v3.2.1
+- pkg:composer/pecl/mailparse@v3.2.2
