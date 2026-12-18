@@ -69,3 +69,4 @@
 - pkg:composer/perimeterx/php-sdk@4.0.1
 - pkg:composer/perimeterx/php-sdk@4.1.0
 - pkg:composer/perimeterx/php-sdk@4.1.1
+- pkg:composer/perimeterx/php-sdk@4.2.0
