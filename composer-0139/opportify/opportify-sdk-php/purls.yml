@@ -22,3 +22,4 @@
 - pkg:composer/opportify/opportify-sdk-php@v0.8.1
 - pkg:composer/opportify/opportify-sdk-php@v1.0.1
 - pkg:composer/opportify/opportify-sdk-php@v1.0.2
+- pkg:composer/opportify/opportify-sdk-php@v1.0.3
