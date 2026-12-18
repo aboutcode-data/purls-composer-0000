@@ -42,6 +42,9 @@
 - pkg:composer/pbd-kn/contao-contaohab-bundle@2.0.49
 - pkg:composer/pbd-kn/contao-contaohab-bundle@2.0.5
 - pkg:composer/pbd-kn/contao-contaohab-bundle@2.0.50
+- pkg:composer/pbd-kn/contao-contaohab-bundle@2.0.51
+- pkg:composer/pbd-kn/contao-contaohab-bundle@2.0.52
+- pkg:composer/pbd-kn/contao-contaohab-bundle@2.0.53
 - pkg:composer/pbd-kn/contao-contaohab-bundle@2.0.6
 - pkg:composer/pbd-kn/contao-contaohab-bundle@2.0.7
 - pkg:composer/pbd-kn/contao-contaohab-bundle@2.0.8
