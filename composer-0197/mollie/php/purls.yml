@@ -16,3 +16,4 @@
 - pkg:composer/mollie/php@v1.3.2
 - pkg:composer/mollie/php@v1.3.3
 - pkg:composer/mollie/php@v1.3.4
+- pkg:composer/mollie/php@v1.3.5
