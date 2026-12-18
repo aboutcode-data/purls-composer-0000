@@ -36,3 +36,5 @@
 - pkg:composer/paper-leaf-tech/laravel-migration@2.1.1
 - pkg:composer/paper-leaf-tech/laravel-migration@2.2.0
 - pkg:composer/paper-leaf-tech/laravel-migration@2.3.0
+- pkg:composer/paper-leaf-tech/laravel-migration@3.0.0
+- pkg:composer/paper-leaf-tech/laravel-migration@4.0.0
