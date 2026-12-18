@@ -8,3 +8,5 @@
 - pkg:composer/packstub/session-replay@v1.2.0
 - pkg:composer/packstub/session-replay@v1.3.0
 - pkg:composer/packstub/session-replay@v1.3.1
+- pkg:composer/packstub/session-replay@v1.3.2
+- pkg:composer/packstub/session-replay@v1.4.0
