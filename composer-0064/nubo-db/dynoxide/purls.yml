@@ -1,3 +1,8 @@
 - pkg:composer/nubo-db/dynoxide@v1.7.0
 - pkg:composer/nubo-db/dynoxide@v1.7.0.1
 - pkg:composer/nubo-db/dynoxide@v1.8.0
+- pkg:composer/nubo-db/dynoxide@v1.8.1
+- pkg:composer/nubo-db/dynoxide@v1.8.2
+- pkg:composer/nubo-db/dynoxide@v1.9.0
+- pkg:composer/nubo-db/dynoxide@v1.9.0.1
+- pkg:composer/nubo-db/dynoxide@v1.9.1
