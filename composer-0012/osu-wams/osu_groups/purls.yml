@@ -35,7 +35,10 @@
 - pkg:composer/osu-wams/osu_groups@2.2.1
 - pkg:composer/osu-wams/osu_groups@2.2.2
 - pkg:composer/osu-wams/osu_groups@2.2.3
+- pkg:composer/osu-wams/osu_groups@2.2.4
 - pkg:composer/osu-wams/osu_groups@3.0.0
 - pkg:composer/osu-wams/osu_groups@3.0.1
 - pkg:composer/osu-wams/osu_groups@3.0.2
 - pkg:composer/osu-wams/osu_groups@3.0.3
+- pkg:composer/osu-wams/osu_groups@3.0.4
+- pkg:composer/osu-wams/osu_groups@3.0.5
