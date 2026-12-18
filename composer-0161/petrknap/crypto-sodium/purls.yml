@@ -8,3 +8,5 @@
 - pkg:composer/petrknap/crypto-sodium@v1.4.2
 - pkg:composer/petrknap/crypto-sodium@v1.5.0
 - pkg:composer/petrknap/crypto-sodium@v1.6.0
+- pkg:composer/petrknap/crypto-sodium@v1.7.0
+- pkg:composer/petrknap/crypto-sodium@v1.8.0
