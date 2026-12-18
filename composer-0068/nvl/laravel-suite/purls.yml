@@ -23,3 +23,6 @@
 - pkg:composer/nvl/laravel-suite@v7.0.1
 - pkg:composer/nvl/laravel-suite@v7.0.2
 - pkg:composer/nvl/laravel-suite@v7.1.0
+- pkg:composer/nvl/laravel-suite@v7.2.0
+- pkg:composer/nvl/laravel-suite@v8.0.0
+- pkg:composer/nvl/laravel-suite@v8.0.1
