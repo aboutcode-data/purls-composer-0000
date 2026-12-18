@@ -13,9 +13,11 @@
 - pkg:composer/oro/conversation@6.1.4
 - pkg:composer/oro/conversation@6.1.5
 - pkg:composer/oro/conversation@6.1.6
+- pkg:composer/oro/conversation@6.1.7
 - pkg:composer/oro/conversation@7.0.0
 - pkg:composer/oro/conversation@7.0.0-rc
 - pkg:composer/oro/conversation@7.0.1
 - pkg:composer/oro/conversation@7.0.2
 - pkg:composer/oro/conversation@7.0.3
 - pkg:composer/oro/conversation@7.0.4
+- pkg:composer/oro/conversation@7.0.5
