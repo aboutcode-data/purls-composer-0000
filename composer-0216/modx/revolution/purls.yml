@@ -4,6 +4,7 @@
 - pkg:composer/modx/revolution@v2.7.3-pl
 - pkg:composer/modx/revolution@v2.8.0-pl
 - pkg:composer/modx/revolution@v2.8.1-pl
+- pkg:composer/modx/revolution@v2.8.10-pl
 - pkg:composer/modx/revolution@v2.8.2-pl
 - pkg:composer/modx/revolution@v2.8.3-pl
 - pkg:composer/modx/revolution@v2.8.4-pl
@@ -34,3 +35,4 @@
 - pkg:composer/modx/revolution@v3.2.2-pl
 - pkg:composer/modx/revolution@v3.2.3-pl
 - pkg:composer/modx/revolution@v3.2.4-pl
+- pkg:composer/modx/revolution@v3.2.5-pl
