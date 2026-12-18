@@ -434,9 +434,11 @@
 - pkg:composer/oat-sa/tao-community@2026.11
 - pkg:composer/oat-sa/tao-community@2026.11.1
 - pkg:composer/oat-sa/tao-community@2026.11.2
+- pkg:composer/oat-sa/tao-community@2026.11.3
 - pkg:composer/oat-sa/tao-community@2026.12
 - pkg:composer/oat-sa/tao-community@2026.12.1
 - pkg:composer/oat-sa/tao-community@2026.12.2
+- pkg:composer/oat-sa/tao-community@2026.12.3
 - pkg:composer/oat-sa/tao-community@v0.100.0-alpha
 - pkg:composer/oat-sa/tao-community@v0.101.0-alpha
 - pkg:composer/oat-sa/tao-community@v0.101.1-alpha
