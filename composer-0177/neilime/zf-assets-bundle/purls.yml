@@ -5,3 +5,5 @@
 - pkg:composer/neilime/zf-assets-bundle@v1.1.0
 - pkg:composer/neilime/zf-assets-bundle@v2.0.0
 - pkg:composer/neilime/zf-assets-bundle@v2.0.1
+- pkg:composer/neilime/zf-assets-bundle@v2.0.2
+- pkg:composer/neilime/zf-assets-bundle@v2.0.3
