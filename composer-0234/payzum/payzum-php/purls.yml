@@ -1,1 +1,2 @@
 - pkg:composer/payzum/payzum-php@v0.1.0
+- pkg:composer/payzum/payzum-php@v0.1.1
