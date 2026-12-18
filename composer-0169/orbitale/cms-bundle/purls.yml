@@ -41,3 +41,4 @@
 - pkg:composer/orbitale/cms-bundle@v4.1.0
 - pkg:composer/orbitale/cms-bundle@v5.0.0
 - pkg:composer/orbitale/cms-bundle@v5.0.1
+- pkg:composer/orbitale/cms-bundle@v5.0.2
