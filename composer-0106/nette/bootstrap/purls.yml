@@ -39,3 +39,4 @@
 - pkg:composer/nette/bootstrap@v3.2.9
 - pkg:composer/nette/bootstrap@v3.3.0
 - pkg:composer/nette/bootstrap@v3.3.1
+- pkg:composer/nette/bootstrap@v3.3.2-RC1
