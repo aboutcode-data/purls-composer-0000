@@ -55,3 +55,4 @@
 - pkg:composer/open-southeners/laravel-dto@3.6.0
 - pkg:composer/open-southeners/laravel-dto@3.7.0
 - pkg:composer/open-southeners/laravel-dto@3.8.0
+- pkg:composer/open-southeners/laravel-dto@4.0.0
