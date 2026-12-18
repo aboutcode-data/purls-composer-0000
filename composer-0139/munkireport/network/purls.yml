@@ -20,6 +20,7 @@
 - pkg:composer/munkireport/network@v5.0b2
 - pkg:composer/munkireport/network@v5.0b3
 - pkg:composer/munkireport/network@v5.1
+- pkg:composer/munkireport/network@v5.10
 - pkg:composer/munkireport/network@v5.2
 - pkg:composer/munkireport/network@v5.3
 - pkg:composer/munkireport/network@v5.4
@@ -27,3 +28,4 @@
 - pkg:composer/munkireport/network@v5.6
 - pkg:composer/munkireport/network@v5.7
 - pkg:composer/munkireport/network@v5.8
+- pkg:composer/munkireport/network@v5.9
