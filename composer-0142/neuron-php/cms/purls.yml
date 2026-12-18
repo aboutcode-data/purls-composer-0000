@@ -29,7 +29,12 @@
 - pkg:composer/neuron-php/cms@0.8.116
 - pkg:composer/neuron-php/cms@0.8.117
 - pkg:composer/neuron-php/cms@0.8.118
+- pkg:composer/neuron-php/cms@0.8.119
 - pkg:composer/neuron-php/cms@0.8.12
+- pkg:composer/neuron-php/cms@0.8.120
+- pkg:composer/neuron-php/cms@0.8.121
+- pkg:composer/neuron-php/cms@0.8.122
+- pkg:composer/neuron-php/cms@0.8.123
 - pkg:composer/neuron-php/cms@0.8.13
 - pkg:composer/neuron-php/cms@0.8.14
 - pkg:composer/neuron-php/cms@0.8.15
