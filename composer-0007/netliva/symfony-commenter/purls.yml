@@ -44,3 +44,4 @@
 - pkg:composer/netliva/symfony-commenter@v2.2.8
 - pkg:composer/netliva/symfony-commenter@v2.2.9
 - pkg:composer/netliva/symfony-commenter@v2.3.0
+- pkg:composer/netliva/symfony-commenter@v2.4.0
