@@ -24,3 +24,4 @@
 - pkg:composer/paytrail/paytrail-php-sdk@2.8.0
 - pkg:composer/paytrail/paytrail-php-sdk@2.8.1
 - pkg:composer/paytrail/paytrail-php-sdk@2.9.0
+- pkg:composer/paytrail/paytrail-php-sdk@3.0.0

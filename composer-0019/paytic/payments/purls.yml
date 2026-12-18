@@ -229,6 +229,8 @@
 - pkg:composer/paytic/payments@2.0.43
 - pkg:composer/paytic/payments@2.0.44
 - pkg:composer/paytic/payments@2.0.45
+- pkg:composer/paytic/payments@2.0.46
+- pkg:composer/paytic/payments@2.0.47
 - pkg:composer/paytic/payments@2.0.5
 - pkg:composer/paytic/payments@2.0.6
 - pkg:composer/paytic/payments@2.0.7
