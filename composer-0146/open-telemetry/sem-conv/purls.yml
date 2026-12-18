@@ -35,3 +35,5 @@
 - pkg:composer/open-telemetry/sem-conv@1.38.0
 - pkg:composer/open-telemetry/sem-conv@1.44.0
 - pkg:composer/open-telemetry/sem-conv@1.45.0
+- pkg:composer/open-telemetry/sem-conv@1.45.1
+- pkg:composer/open-telemetry/sem-conv@1.46.0
