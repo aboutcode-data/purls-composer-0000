@@ -6,3 +6,4 @@
 - pkg:composer/norberttech/static-content-generator-bundle@0.6.0
 - pkg:composer/norberttech/static-content-generator-bundle@0.6.1
 - pkg:composer/norberttech/static-content-generator-bundle@0.6.2
+- pkg:composer/norberttech/static-content-generator-bundle@0.7.0
