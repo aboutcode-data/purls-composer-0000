@@ -16,8 +16,12 @@
 - pkg:composer/nowo-tech/milkdown-editor-bundle@v1.18.1
 - pkg:composer/nowo-tech/milkdown-editor-bundle@v1.18.2
 - pkg:composer/nowo-tech/milkdown-editor-bundle@v1.19.0
+- pkg:composer/nowo-tech/milkdown-editor-bundle@v1.19.1
+- pkg:composer/nowo-tech/milkdown-editor-bundle@v1.19.2
 - pkg:composer/nowo-tech/milkdown-editor-bundle@v1.2.0
 - pkg:composer/nowo-tech/milkdown-editor-bundle@v1.2.1
+- pkg:composer/nowo-tech/milkdown-editor-bundle@v1.20.0
+- pkg:composer/nowo-tech/milkdown-editor-bundle@v1.21.0
 - pkg:composer/nowo-tech/milkdown-editor-bundle@v1.3.0
 - pkg:composer/nowo-tech/milkdown-editor-bundle@v1.3.1
 - pkg:composer/nowo-tech/milkdown-editor-bundle@v1.4.0

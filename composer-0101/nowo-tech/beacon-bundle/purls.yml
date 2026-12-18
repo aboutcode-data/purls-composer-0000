@@ -40,6 +40,9 @@
 - pkg:composer/nowo-tech/beacon-bundle@v1.26.0
 - pkg:composer/nowo-tech/beacon-bundle@v1.27.0
 - pkg:composer/nowo-tech/beacon-bundle@v1.27.1
+- pkg:composer/nowo-tech/beacon-bundle@v1.27.2
+- pkg:composer/nowo-tech/beacon-bundle@v1.28.0
+- pkg:composer/nowo-tech/beacon-bundle@v1.29.0
 - pkg:composer/nowo-tech/beacon-bundle@v1.3.0
 - pkg:composer/nowo-tech/beacon-bundle@v1.3.1
 - pkg:composer/nowo-tech/beacon-bundle@v1.4.0
