@@ -64,3 +64,4 @@
 - pkg:composer/netresearch/agent-rules-skill@v3.9.0
 - pkg:composer/netresearch/agent-rules-skill@v3.9.1
 - pkg:composer/netresearch/agent-rules-skill@v4.0.0
+- pkg:composer/netresearch/agent-rules-skill@v4.0.1

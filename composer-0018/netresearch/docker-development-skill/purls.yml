@@ -24,6 +24,7 @@
 - pkg:composer/netresearch/docker-development-skill@v1.20.0
 - pkg:composer/netresearch/docker-development-skill@v1.21.0
 - pkg:composer/netresearch/docker-development-skill@v1.21.1
+- pkg:composer/netresearch/docker-development-skill@v1.21.2
 - pkg:composer/netresearch/docker-development-skill@v1.8.1
 - pkg:composer/netresearch/docker-development-skill@v1.9.0
 - pkg:composer/netresearch/docker-development-skill@v1.9.1

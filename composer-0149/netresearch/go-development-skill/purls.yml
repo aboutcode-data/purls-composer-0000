@@ -24,6 +24,7 @@
 - pkg:composer/netresearch/go-development-skill@v1.16.6
 - pkg:composer/netresearch/go-development-skill@v1.16.7
 - pkg:composer/netresearch/go-development-skill@v1.17.0
+- pkg:composer/netresearch/go-development-skill@v1.17.1
 - pkg:composer/netresearch/go-development-skill@v1.5.2
 - pkg:composer/netresearch/go-development-skill@v1.5.3
 - pkg:composer/netresearch/go-development-skill@v1.5.4
