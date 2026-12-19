@@ -1,6 +1,7 @@
 - pkg:composer/pollora/nectar@v1.0.0
 - pkg:composer/pollora/nectar@v1.1.0
 - pkg:composer/pollora/nectar@v1.1.1
+- pkg:composer/pollora/nectar@v1.10.0
 - pkg:composer/pollora/nectar@v1.2.0
 - pkg:composer/pollora/nectar@v1.3.0
 - pkg:composer/pollora/nectar@v1.3.1
@@ -14,3 +15,5 @@
 - pkg:composer/pollora/nectar@v1.8.0
 - pkg:composer/pollora/nectar@v1.9.0
 - pkg:composer/pollora/nectar@v1.9.1
+- pkg:composer/pollora/nectar@v1.9.2
+- pkg:composer/pollora/nectar@v1.9.3
