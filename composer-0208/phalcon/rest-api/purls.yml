@@ -4,3 +4,4 @@
 - pkg:composer/phalcon/rest-api@v2.0.0
 - pkg:composer/phalcon/rest-api@v5.0.0
 - pkg:composer/phalcon/rest-api@v5.1.0
+- pkg:composer/phalcon/rest-api@v5.1.1
