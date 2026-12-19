@@ -16,3 +16,4 @@
 - pkg:composer/phpmussel/cli@v3.5.0
 - pkg:composer/phpmussel/cli@v3.6.0
 - pkg:composer/phpmussel/cli@v3.6.1
+- pkg:composer/phpmussel/cli@v3.6.2
