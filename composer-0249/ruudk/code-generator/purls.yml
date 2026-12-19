@@ -16,3 +16,4 @@
 - pkg:composer/ruudk/code-generator@0.4.6
 - pkg:composer/ruudk/code-generator@0.4.7
 - pkg:composer/ruudk/code-generator@1.0.0
+- pkg:composer/ruudk/code-generator@1.0.1
