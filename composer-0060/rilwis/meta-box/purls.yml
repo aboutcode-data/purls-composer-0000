@@ -124,6 +124,8 @@
 - pkg:composer/rilwis/meta-box@5.15.3
 - pkg:composer/rilwis/meta-box@5.15.4
 - pkg:composer/rilwis/meta-box@5.15.5
+- pkg:composer/rilwis/meta-box@5.15.6
+- pkg:composer/rilwis/meta-box@5.15.7
 - pkg:composer/rilwis/meta-box@5.2.0
 - pkg:composer/rilwis/meta-box@5.2.1
 - pkg:composer/rilwis/meta-box@5.2.10
