@@ -14,4 +14,6 @@
 - pkg:composer/restruct/silverstripe-svg-images@3.2.1
 - pkg:composer/restruct/silverstripe-svg-images@3.2.2
 - pkg:composer/restruct/silverstripe-svg-images@3.2.3
+- pkg:composer/restruct/silverstripe-svg-images@3.2.4
+- pkg:composer/restruct/silverstripe-svg-images@3.3.0
 - pkg:composer/restruct/silverstripe-svg-images@v1.3.1
