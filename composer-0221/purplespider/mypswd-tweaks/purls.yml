@@ -11,6 +11,11 @@
 - pkg:composer/purplespider/mypswd-tweaks@6.0.0
 - pkg:composer/purplespider/mypswd-tweaks@6.1.0
 - pkg:composer/purplespider/mypswd-tweaks@6.10.0
+- pkg:composer/purplespider/mypswd-tweaks@6.10.1
+- pkg:composer/purplespider/mypswd-tweaks@6.10.2
+- pkg:composer/purplespider/mypswd-tweaks@6.10.3
+- pkg:composer/purplespider/mypswd-tweaks@6.11.0
+- pkg:composer/purplespider/mypswd-tweaks@6.11.1
 - pkg:composer/purplespider/mypswd-tweaks@6.2.0
 - pkg:composer/purplespider/mypswd-tweaks@6.2.1
 - pkg:composer/purplespider/mypswd-tweaks@6.3.0
