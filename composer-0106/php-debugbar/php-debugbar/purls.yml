@@ -164,3 +164,5 @@
 - pkg:composer/php-debugbar/php-debugbar@v3.7.6
 - pkg:composer/php-debugbar/php-debugbar@v3.8.0
 - pkg:composer/php-debugbar/php-debugbar@v3.8.1
+- pkg:composer/php-debugbar/php-debugbar@v3.8.2
+- pkg:composer/php-debugbar/php-debugbar@v3.8.3
