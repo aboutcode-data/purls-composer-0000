@@ -97,9 +97,12 @@
 - pkg:composer/plenta/contao-jobs-basic-bundle@3.1.39
 - pkg:composer/plenta/contao-jobs-basic-bundle@3.1.4
 - pkg:composer/plenta/contao-jobs-basic-bundle@3.1.40
+- pkg:composer/plenta/contao-jobs-basic-bundle@3.1.41
 - pkg:composer/plenta/contao-jobs-basic-bundle@3.1.5
 - pkg:composer/plenta/contao-jobs-basic-bundle@3.1.6
 - pkg:composer/plenta/contao-jobs-basic-bundle@3.1.7
 - pkg:composer/plenta/contao-jobs-basic-bundle@3.1.8
 - pkg:composer/plenta/contao-jobs-basic-bundle@3.1.9
+- pkg:composer/plenta/contao-jobs-basic-bundle@3.2.0
+- pkg:composer/plenta/contao-jobs-basic-bundle@3.2.1
 - pkg:composer/plenta/contao-jobs-basic-bundle@v3.0.2
