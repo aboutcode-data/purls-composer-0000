@@ -21,3 +21,5 @@
 - pkg:composer/route4me/route4me-php@v1.5.0
 - pkg:composer/route4me/route4me-php@v1.5.1
 - pkg:composer/route4me/route4me-php@v1.5.2
+- pkg:composer/route4me/route4me-php@v1.5.3
+- pkg:composer/route4me/route4me-php@v1.6.0
