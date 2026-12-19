@@ -30,3 +30,5 @@
 - pkg:composer/ruiadr/config@4.0.0
 - pkg:composer/ruiadr/config@4.0.1
 - pkg:composer/ruiadr/config@4.1.0
+- pkg:composer/ruiadr/config@5.0.0
+- pkg:composer/ruiadr/config@5.1.0
