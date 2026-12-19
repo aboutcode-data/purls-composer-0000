@@ -19,6 +19,11 @@
 - pkg:composer/ranetrace/ranetrace-laravel@v1.1.7
 - pkg:composer/ranetrace/ranetrace-laravel@v1.1.8
 - pkg:composer/ranetrace/ranetrace-laravel@v1.1.9
+- pkg:composer/ranetrace/ranetrace-laravel@v1.10.0
+- pkg:composer/ranetrace/ranetrace-laravel@v1.11.0
+- pkg:composer/ranetrace/ranetrace-laravel@v1.11.1
+- pkg:composer/ranetrace/ranetrace-laravel@v1.11.2
+- pkg:composer/ranetrace/ranetrace-laravel@v1.12.0
 - pkg:composer/ranetrace/ranetrace-laravel@v1.2.0
 - pkg:composer/ranetrace/ranetrace-laravel@v1.2.1
 - pkg:composer/ranetrace/ranetrace-laravel@v1.2.2
