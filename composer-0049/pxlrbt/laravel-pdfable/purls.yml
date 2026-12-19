@@ -5,3 +5,4 @@
 - pkg:composer/pxlrbt/laravel-pdfable@v0.1.4
 - pkg:composer/pxlrbt/laravel-pdfable@v0.1.5
 - pkg:composer/pxlrbt/laravel-pdfable@v1.0.0
+- pkg:composer/pxlrbt/laravel-pdfable@v1.0.1
