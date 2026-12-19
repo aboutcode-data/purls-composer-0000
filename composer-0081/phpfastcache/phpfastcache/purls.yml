@@ -192,3 +192,5 @@
 - pkg:composer/phpfastcache/phpfastcache@9.2.2
 - pkg:composer/phpfastcache/phpfastcache@9.2.3
 - pkg:composer/phpfastcache/phpfastcache@9.2.4
+- pkg:composer/phpfastcache/phpfastcache@9.3.0
+- pkg:composer/phpfastcache/phpfastcache@9.3.1
