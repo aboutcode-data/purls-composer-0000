@@ -6,7 +6,12 @@
 - pkg:composer/quantcdn/quant-php-client@4.35.0
 - pkg:composer/quantcdn/quant-php-client@4.36.0
 - pkg:composer/quantcdn/quant-php-client@4.38.0
+- pkg:composer/quantcdn/quant-php-client@4.39.0
 - pkg:composer/quantcdn/quant-php-client@4.4.0
+- pkg:composer/quantcdn/quant-php-client@4.40.0
+- pkg:composer/quantcdn/quant-php-client@4.40.1
+- pkg:composer/quantcdn/quant-php-client@4.41.0
+- pkg:composer/quantcdn/quant-php-client@4.41.1
 - pkg:composer/quantcdn/quant-php-client@4.6.0
 - pkg:composer/quantcdn/quant-php-client@4.8.0
 - pkg:composer/quantcdn/quant-php-client@4.9.0
