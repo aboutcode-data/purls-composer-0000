@@ -298,6 +298,9 @@
 - pkg:composer/milpa/app-runtime@v0.242.3
 - pkg:composer/milpa/app-runtime@v0.242.4
 - pkg:composer/milpa/app-runtime@v0.242.5
+- pkg:composer/milpa/app-runtime@v0.242.6
+- pkg:composer/milpa/app-runtime@v0.242.7
+- pkg:composer/milpa/app-runtime@v0.242.8
 - pkg:composer/milpa/app-runtime@v0.25.0
 - pkg:composer/milpa/app-runtime@v0.26.0
 - pkg:composer/milpa/app-runtime@v0.27.0
