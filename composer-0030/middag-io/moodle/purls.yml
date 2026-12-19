@@ -67,6 +67,8 @@
 - pkg:composer/middag-io/moodle@v2.0.0-rc.24
 - pkg:composer/middag-io/moodle@v2.0.0-rc.25
 - pkg:composer/middag-io/moodle@v2.0.0-rc.26
+- pkg:composer/middag-io/moodle@v2.0.0-rc.27
+- pkg:composer/middag-io/moodle@v2.0.0-rc.28
 - pkg:composer/middag-io/moodle@v2.0.0-rc.3
 - pkg:composer/middag-io/moodle@v2.0.0-rc.4
 - pkg:composer/middag-io/moodle@v2.0.0-rc.5
