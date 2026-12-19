@@ -9,6 +9,7 @@
 - pkg:composer/paragonie/certainty@v2.0.0
 - pkg:composer/paragonie/certainty@v2.0.1
 - pkg:composer/paragonie/certainty@v2.1.0
+- pkg:composer/paragonie/certainty@v2.10.0
 - pkg:composer/paragonie/certainty@v2.2.0
 - pkg:composer/paragonie/certainty@v2.3.0
 - pkg:composer/paragonie/certainty@v2.3.1
@@ -32,3 +33,4 @@
 - pkg:composer/paragonie/certainty@v3.1.0
 - pkg:composer/paragonie/certainty@v3.2.0
 - pkg:composer/paragonie/certainty@v3.2.1
+- pkg:composer/paragonie/certainty@v3.3.0
