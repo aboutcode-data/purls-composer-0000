@@ -7,4 +7,6 @@
 - pkg:composer/radiusone/phpagi@v3.0.6
 - pkg:composer/radiusone/phpagi@v3.0.7
 - pkg:composer/radiusone/phpagi@v3.0.8
+- pkg:composer/radiusone/phpagi@v3.0.9
 - pkg:composer/radiusone/phpagi@v4.0.0-beta.1
+- pkg:composer/radiusone/phpagi@v4.0.0-rc.2
