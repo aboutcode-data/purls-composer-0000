@@ -73,4 +73,5 @@
 - pkg:composer/phraseanet/phraseanet@4.1.8-rc8
 - pkg:composer/phraseanet/phraseanet@4.1.8-rc9
 - pkg:composer/phraseanet/phraseanet@4.1.9
+- pkg:composer/phraseanet/phraseanet@4.2.0
 - pkg:composer/phraseanet/phraseanet@v3.8.3

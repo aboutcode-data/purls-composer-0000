@@ -1,3 +1,4 @@
 - pkg:composer/phrity/websocket-graphql@1.0.0
 - pkg:composer/phrity/websocket-graphql@1.0.1
 - pkg:composer/phrity/websocket-graphql@1.1.0
+- pkg:composer/phrity/websocket-graphql@1.2.0
