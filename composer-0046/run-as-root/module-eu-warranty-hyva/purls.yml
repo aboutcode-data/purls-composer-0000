@@ -1,1 +1,3 @@
 - pkg:composer/run-as-root/module-eu-warranty-hyva@0.10.0
+- pkg:composer/run-as-root/module-eu-warranty-hyva@0.10.1
+- pkg:composer/run-as-root/module-eu-warranty-hyva@0.10.2
