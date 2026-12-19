@@ -6,3 +6,8 @@
 - pkg:composer/phil/microsymfony@7.0.1
 - pkg:composer/phil/microsymfony@7.3.0
 - pkg:composer/phil/microsymfony@7.3.1
+- pkg:composer/phil/microsymfony@8.2.0
+- pkg:composer/phil/microsymfony@8.2.0-RC1
+- pkg:composer/phil/microsymfony@8.2.0-RC2
+- pkg:composer/phil/microsymfony@8.2.1
+- pkg:composer/phil/microsymfony@8.2.2
