@@ -57,3 +57,4 @@
 - pkg:composer/revolution/laravel-line-sdk@4.0.1
 - pkg:composer/revolution/laravel-line-sdk@4.1.0
 - pkg:composer/revolution/laravel-line-sdk@4.2.0
+- pkg:composer/revolution/laravel-line-sdk@4.3.0
