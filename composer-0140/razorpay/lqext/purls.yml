@@ -8,3 +8,4 @@
 - pkg:composer/razorpay/lqext@4.0.1
 - pkg:composer/razorpay/lqext@4.0.2
 - pkg:composer/razorpay/lqext@5.0.0
+- pkg:composer/razorpay/lqext@6.0.0
