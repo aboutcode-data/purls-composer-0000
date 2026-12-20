@@ -28,4 +28,5 @@
 - pkg:composer/spiral/interceptors@3.18.1
 - pkg:composer/spiral/interceptors@3.18.2
 - pkg:composer/spiral/interceptors@3.18.3
+- pkg:composer/spiral/interceptors@3.19.0
 - pkg:composer/spiral/interceptors@v3.14.0-RC
