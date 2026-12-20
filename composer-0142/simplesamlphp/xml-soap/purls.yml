@@ -30,3 +30,4 @@
 - pkg:composer/simplesamlphp/xml-soap@v2.2.0
 - pkg:composer/simplesamlphp/xml-soap@v2.3.0
 - pkg:composer/simplesamlphp/xml-soap@v3.0.0
+- pkg:composer/simplesamlphp/xml-soap@v3.1.0

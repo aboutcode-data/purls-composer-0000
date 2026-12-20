@@ -119,6 +119,7 @@
 - pkg:composer/simplesamlphp/xml-common@v1.27.0
 - pkg:composer/simplesamlphp/xml-common@v1.27.1
 - pkg:composer/simplesamlphp/xml-common@v1.27.2
+- pkg:composer/simplesamlphp/xml-common@v1.27.3
 - pkg:composer/simplesamlphp/xml-common@v1.3.0
 - pkg:composer/simplesamlphp/xml-common@v1.3.1
 - pkg:composer/simplesamlphp/xml-common@v1.4.0
@@ -173,6 +174,8 @@
 - pkg:composer/simplesamlphp/xml-common@v2.8.1
 - pkg:composer/simplesamlphp/xml-common@v2.8.2
 - pkg:composer/simplesamlphp/xml-common@v2.8.3
+- pkg:composer/simplesamlphp/xml-common@v2.8.4
+- pkg:composer/simplesamlphp/xml-common@v2.8.5
 - pkg:composer/simplesamlphp/xml-common@v3.0.0
 - pkg:composer/simplesamlphp/xml-common@v3.0.1
 - pkg:composer/simplesamlphp/xml-common@v3.0.10
@@ -184,3 +187,8 @@
 - pkg:composer/simplesamlphp/xml-common@v3.0.7
 - pkg:composer/simplesamlphp/xml-common@v3.0.8
 - pkg:composer/simplesamlphp/xml-common@v3.0.9
+- pkg:composer/simplesamlphp/xml-common@v3.1.0
+- pkg:composer/simplesamlphp/xml-common@v3.2.0
+- pkg:composer/simplesamlphp/xml-common@v3.2.1
+- pkg:composer/simplesamlphp/xml-common@v3.3.0
+- pkg:composer/simplesamlphp/xml-common@v3.3.1

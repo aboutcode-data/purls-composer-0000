@@ -117,6 +117,8 @@
 - pkg:composer/simplesamlphp/saml2-legacy@v4.19.0
 - pkg:composer/simplesamlphp/saml2-legacy@v4.19.1
 - pkg:composer/simplesamlphp/saml2-legacy@v4.19.10
+- pkg:composer/simplesamlphp/saml2-legacy@v4.19.11
+- pkg:composer/simplesamlphp/saml2-legacy@v4.19.13
 - pkg:composer/simplesamlphp/saml2-legacy@v4.19.2
 - pkg:composer/simplesamlphp/saml2-legacy@v4.19.3
 - pkg:composer/simplesamlphp/saml2-legacy@v4.19.4
@@ -137,6 +139,8 @@
 - pkg:composer/simplesamlphp/saml2-legacy@v4.20.0
 - pkg:composer/simplesamlphp/saml2-legacy@v4.20.1
 - pkg:composer/simplesamlphp/saml2-legacy@v4.20.10
+- pkg:composer/simplesamlphp/saml2-legacy@v4.20.11
+- pkg:composer/simplesamlphp/saml2-legacy@v4.20.12
 - pkg:composer/simplesamlphp/saml2-legacy@v4.20.2
 - pkg:composer/simplesamlphp/saml2-legacy@v4.20.3
 - pkg:composer/simplesamlphp/saml2-legacy@v4.20.4
@@ -148,6 +152,10 @@
 - pkg:composer/simplesamlphp/saml2-legacy@v4.21.0
 - pkg:composer/simplesamlphp/saml2-legacy@v4.21.1
 - pkg:composer/simplesamlphp/saml2-legacy@v4.21.2
+- pkg:composer/simplesamlphp/saml2-legacy@v4.21.3
+- pkg:composer/simplesamlphp/saml2-legacy@v4.21.4
+- pkg:composer/simplesamlphp/saml2-legacy@v4.21.5
+- pkg:composer/simplesamlphp/saml2-legacy@v4.21.6
 - pkg:composer/simplesamlphp/saml2-legacy@v4.3.0
 - pkg:composer/simplesamlphp/saml2-legacy@v4.3.1
 - pkg:composer/simplesamlphp/saml2-legacy@v4.4.0
