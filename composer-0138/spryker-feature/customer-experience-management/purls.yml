@@ -15,3 +15,7 @@
 - pkg:composer/spryker-feature/customer-experience-management@2.0.1
 - pkg:composer/spryker-feature/customer-experience-management@2.1.0
 - pkg:composer/spryker-feature/customer-experience-management@202610.0
+- pkg:composer/spryker-feature/customer-experience-management@202612.0
+- pkg:composer/spryker-feature/customer-experience-management@3.0.0
+- pkg:composer/spryker-feature/customer-experience-management@4.0.0
+- pkg:composer/spryker-feature/customer-experience-management@5.0.0
