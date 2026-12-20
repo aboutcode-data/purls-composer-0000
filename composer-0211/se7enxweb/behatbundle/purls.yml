@@ -40,6 +40,8 @@
 - pkg:composer/se7enxweb/behatbundle@v7.0.11
 - pkg:composer/se7enxweb/behatbundle@v7.0.12
 - pkg:composer/se7enxweb/behatbundle@v7.0.13
+- pkg:composer/se7enxweb/behatbundle@v7.0.13.1
+- pkg:composer/se7enxweb/behatbundle@v7.0.13.2
 - pkg:composer/se7enxweb/behatbundle@v7.0.2
 - pkg:composer/se7enxweb/behatbundle@v7.0.3
 - pkg:composer/se7enxweb/behatbundle@v7.0.4
