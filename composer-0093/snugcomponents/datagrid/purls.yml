@@ -42,3 +42,4 @@
 - pkg:composer/snugcomponents/datagrid@v6.1.0
 - pkg:composer/snugcomponents/datagrid@v7.0.0
 - pkg:composer/snugcomponents/datagrid@v7.0.1
+- pkg:composer/snugcomponents/datagrid@v8.0.0
