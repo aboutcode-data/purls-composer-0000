@@ -3,6 +3,7 @@
 - pkg:composer/shanmuga/laravel-entrust@v1.2
 - pkg:composer/shanmuga/laravel-entrust@v1.3
 - pkg:composer/shanmuga/laravel-entrust@v1.4
+- pkg:composer/shanmuga/laravel-entrust@v13.0.0
 - pkg:composer/shanmuga/laravel-entrust@v2.0
 - pkg:composer/shanmuga/laravel-entrust@v2.1
 - pkg:composer/shanmuga/laravel-entrust@v2.2
@@ -13,3 +14,6 @@
 - pkg:composer/shanmuga/laravel-entrust@v5.0
 - pkg:composer/shanmuga/laravel-entrust@v6.0
 - pkg:composer/shanmuga/laravel-entrust@v7.0
+- pkg:composer/shanmuga/laravel-entrust@v7.0.1
+- pkg:composer/shanmuga/laravel-entrust@v7.1.0
+- pkg:composer/shanmuga/laravel-entrust@v8.0.0
