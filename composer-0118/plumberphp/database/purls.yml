@@ -12,3 +12,4 @@
 - pkg:composer/plumberphp/database@v0.8.2
 - pkg:composer/plumberphp/database@v1.0.0
 - pkg:composer/plumberphp/database@v1.0.0-RC1
+- pkg:composer/plumberphp/database@v1.0.1
