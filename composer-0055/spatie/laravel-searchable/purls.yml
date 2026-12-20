@@ -13,6 +13,7 @@
 - pkg:composer/spatie/laravel-searchable@1.13.1
 - pkg:composer/spatie/laravel-searchable@1.13.2
 - pkg:composer/spatie/laravel-searchable@1.13.3
+- pkg:composer/spatie/laravel-searchable@1.13.4
 - pkg:composer/spatie/laravel-searchable@1.2.0
 - pkg:composer/spatie/laravel-searchable@1.2.1
 - pkg:composer/spatie/laravel-searchable@1.2.2
