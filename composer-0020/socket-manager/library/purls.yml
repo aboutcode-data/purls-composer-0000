@@ -98,7 +98,9 @@
 - pkg:composer/socket-manager/library@v1.26.15
 - pkg:composer/socket-manager/library@v1.26.16
 - pkg:composer/socket-manager/library@v1.26.18
+- pkg:composer/socket-manager/library@v1.26.19
 - pkg:composer/socket-manager/library@v1.26.2
+- pkg:composer/socket-manager/library@v1.26.20
 - pkg:composer/socket-manager/library@v1.26.3
 - pkg:composer/socket-manager/library@v1.26.4
 - pkg:composer/socket-manager/library@v1.26.5
