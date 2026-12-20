@@ -67,3 +67,6 @@
 - pkg:composer/serapha/framework@1.2.7
 - pkg:composer/serapha/framework@1.2.8
 - pkg:composer/serapha/framework@1.3.0
+- pkg:composer/serapha/framework@2.0.0
+- pkg:composer/serapha/framework@2.1.0
+- pkg:composer/serapha/framework@2.2.0
