@@ -6,3 +6,4 @@
 - pkg:composer/shipmonk/doctrine-entity-preloader@1.4.1
 - pkg:composer/shipmonk/doctrine-entity-preloader@1.4.2
 - pkg:composer/shipmonk/doctrine-entity-preloader@1.4.3
+- pkg:composer/shipmonk/doctrine-entity-preloader@1.4.4
