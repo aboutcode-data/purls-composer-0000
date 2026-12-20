@@ -100,3 +100,4 @@
 - pkg:composer/silverstripe/sharedraftcontent@4.2.0-rc1
 - pkg:composer/silverstripe/sharedraftcontent@4.2.1
 - pkg:composer/silverstripe/sharedraftcontent@4.2.2
+- pkg:composer/silverstripe/sharedraftcontent@4.2.3
