@@ -93,6 +93,9 @@
 - pkg:composer/spryker-feature/self-service-portal@20.2.1
 - pkg:composer/spryker-feature/self-service-portal@20.20.0
 - pkg:composer/spryker-feature/self-service-portal@20.21.0
+- pkg:composer/spryker-feature/self-service-portal@20.21.1
+- pkg:composer/spryker-feature/self-service-portal@20.21.2
+- pkg:composer/spryker-feature/self-service-portal@20.22.0
 - pkg:composer/spryker-feature/self-service-portal@20.3.0
 - pkg:composer/spryker-feature/self-service-portal@20.3.1
 - pkg:composer/spryker-feature/self-service-portal@20.4.0
@@ -110,6 +113,7 @@
 - pkg:composer/spryker-feature/self-service-portal@202606.0
 - pkg:composer/spryker-feature/self-service-portal@202608.0
 - pkg:composer/spryker-feature/self-service-portal@202610.0
+- pkg:composer/spryker-feature/self-service-portal@202612.0
 - pkg:composer/spryker-feature/self-service-portal@3.0.0
 - pkg:composer/spryker-feature/self-service-portal@3.0.1
 - pkg:composer/spryker-feature/self-service-portal@3.1.0
