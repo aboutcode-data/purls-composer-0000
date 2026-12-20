@@ -28,3 +28,4 @@
 - pkg:composer/shotstack/shotstack-sdk-php@v0.2.3
 - pkg:composer/shotstack/shotstack-sdk-php@v0.2.4
 - pkg:composer/shotstack/shotstack-sdk-php@v0.2.5
+- pkg:composer/shotstack/shotstack-sdk-php@v1.28.1
