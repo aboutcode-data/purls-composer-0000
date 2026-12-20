@@ -33,3 +33,5 @@
 - pkg:composer/short-pixel-optimizer/enable-media-replace@v4.2.1
 - pkg:composer/short-pixel-optimizer/enable-media-replace@v4.2.2
 - pkg:composer/short-pixel-optimizer/enable-media-replace@v4.2.3
+- pkg:composer/short-pixel-optimizer/enable-media-replace@v5.0.0
+- pkg:composer/short-pixel-optimizer/enable-media-replace@v5.0.1
