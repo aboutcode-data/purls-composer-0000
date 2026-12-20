@@ -78,4 +78,5 @@
 - pkg:composer/spotlibs/php-lib@v1.8.0
 - pkg:composer/spotlibs/php-lib@v1.8.1
 - pkg:composer/spotlibs/php-lib@v1.8.2
+- pkg:composer/spotlibs/php-lib@v1.8.3
 - pkg:composer/spotlibs/php-lib@v2.0.0
