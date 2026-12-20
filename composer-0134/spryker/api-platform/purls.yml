@@ -82,7 +82,13 @@
 - pkg:composer/spryker/api-platform@1.56.0
 - pkg:composer/spryker/api-platform@1.57.0
 - pkg:composer/spryker/api-platform@1.57.1
+- pkg:composer/spryker/api-platform@1.58.0
+- pkg:composer/spryker/api-platform@1.59.0
 - pkg:composer/spryker/api-platform@1.6.0
+- pkg:composer/spryker/api-platform@1.60.0
+- pkg:composer/spryker/api-platform@1.60.1
+- pkg:composer/spryker/api-platform@1.61.0
+- pkg:composer/spryker/api-platform@1.62.0
 - pkg:composer/spryker/api-platform@1.7.0
 - pkg:composer/spryker/api-platform@1.8.0
 - pkg:composer/spryker/api-platform@1.9.0

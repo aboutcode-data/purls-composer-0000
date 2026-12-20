@@ -11,3 +11,5 @@
 - pkg:composer/spryker-shop/traceable-event-widget@1.4.0
 - pkg:composer/spryker-shop/traceable-event-widget@1.4.1
 - pkg:composer/spryker-shop/traceable-event-widget@1.5.0
+- pkg:composer/spryker-shop/traceable-event-widget@1.5.1
+- pkg:composer/spryker-shop/traceable-event-widget@1.5.2
