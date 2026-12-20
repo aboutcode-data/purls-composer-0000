@@ -5,3 +5,5 @@
 - pkg:composer/sidalex/swoole-app@0.2.5
 - pkg:composer/sidalex/swoole-app@0.2.6
 - pkg:composer/sidalex/swoole-app@0.3.0
+- pkg:composer/sidalex/swoole-app@0.4.0
+- pkg:composer/sidalex/swoole-app@0.4.1
