@@ -23,3 +23,5 @@
 - pkg:composer/propz/release-parser@1.5.2
 - pkg:composer/propz/release-parser@1.5.3
 - pkg:composer/propz/release-parser@1.6.0
+- pkg:composer/propz/release-parser@1.6.1
+- pkg:composer/propz/release-parser@1.6.2
