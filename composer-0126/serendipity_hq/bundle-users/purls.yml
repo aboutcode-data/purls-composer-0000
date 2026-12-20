@@ -15,3 +15,5 @@
 - pkg:composer/serendipity_hq/bundle-users@0.2.7
 - pkg:composer/serendipity_hq/bundle-users@0.2.8
 - pkg:composer/serendipity_hq/bundle-users@0.2.9
+- pkg:composer/serendipity_hq/bundle-users@0.3.0
+- pkg:composer/serendipity_hq/bundle-users@0.3.1
