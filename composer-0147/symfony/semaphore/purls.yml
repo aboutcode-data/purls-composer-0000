@@ -108,7 +108,10 @@
 - pkg:composer/symfony/semaphore@v8.1.0-BETA3
 - pkg:composer/symfony/semaphore@v8.1.11
 - pkg:composer/symfony/semaphore@v8.1.12
+- pkg:composer/symfony/semaphore@v8.1.15
 - pkg:composer/symfony/semaphore@v8.1.6
+- pkg:composer/symfony/semaphore@v8.2.0
 - pkg:composer/symfony/semaphore@v8.2.0-BETA1
 - pkg:composer/symfony/semaphore@v8.2.0-BETA2
 - pkg:composer/symfony/semaphore@v8.2.0-RC1
+- pkg:composer/symfony/semaphore@v8.2.2
