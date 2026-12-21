@@ -1,3 +1,6 @@
 - pkg:composer/stevenpaw/silverstripe-cms-backend-theme@v1.0.0
 - pkg:composer/stevenpaw/silverstripe-cms-backend-theme@v1.1.0
 - pkg:composer/stevenpaw/silverstripe-cms-backend-theme@v6.2.0
+- pkg:composer/stevenpaw/silverstripe-cms-backend-theme@v6.2.1
+- pkg:composer/stevenpaw/silverstripe-cms-backend-theme@v6.2.2
+- pkg:composer/stevenpaw/silverstripe-cms-backend-theme@v6.2.3
