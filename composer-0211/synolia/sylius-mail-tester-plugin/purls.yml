@@ -14,3 +14,4 @@
 - pkg:composer/synolia/sylius-mail-tester-plugin@v2.7.0
 - pkg:composer/synolia/sylius-mail-tester-plugin@v3.0.0
 - pkg:composer/synolia/sylius-mail-tester-plugin@v3.1.0
+- pkg:composer/synolia/sylius-mail-tester-plugin@v3.2.0
