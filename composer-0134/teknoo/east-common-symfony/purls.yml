@@ -111,6 +111,13 @@
 - pkg:composer/teknoo/east-common-symfony@4.10.3
 - pkg:composer/teknoo/east-common-symfony@4.10.4
 - pkg:composer/teknoo/east-common-symfony@4.10.5
+- pkg:composer/teknoo/east-common-symfony@4.10.6
+- pkg:composer/teknoo/east-common-symfony@4.11.0
+- pkg:composer/teknoo/east-common-symfony@4.11.1
+- pkg:composer/teknoo/east-common-symfony@4.12.0
+- pkg:composer/teknoo/east-common-symfony@4.13.0
+- pkg:composer/teknoo/east-common-symfony@4.13.1
+- pkg:composer/teknoo/east-common-symfony@4.14.0
 - pkg:composer/teknoo/east-common-symfony@4.2.0
 - pkg:composer/teknoo/east-common-symfony@4.2.1
 - pkg:composer/teknoo/east-common-symfony@4.2.2
