@@ -35,3 +35,5 @@
 - pkg:composer/sympress/profiler@v1.4.2
 - pkg:composer/sympress/profiler@v1.4.3
 - pkg:composer/sympress/profiler@v1.4.4
+- pkg:composer/sympress/profiler@v1.4.5
+- pkg:composer/sympress/profiler@v1.4.6
