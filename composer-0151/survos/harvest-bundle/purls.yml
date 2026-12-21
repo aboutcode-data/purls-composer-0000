@@ -94,6 +94,7 @@
 - pkg:composer/survos/harvest-bundle@2.45.61
 - pkg:composer/survos/harvest-bundle@2.45.68
 - pkg:composer/survos/harvest-bundle@2.45.7
+- pkg:composer/survos/harvest-bundle@2.47.30
 - pkg:composer/survos/harvest-bundle@2.5.0
 - pkg:composer/survos/harvest-bundle@2.5.1
 - pkg:composer/survos/harvest-bundle@2.5.2

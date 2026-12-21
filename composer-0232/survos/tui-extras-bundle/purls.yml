@@ -23,6 +23,10 @@
 - pkg:composer/survos/tui-extras-bundle@2.4.4
 - pkg:composer/survos/tui-extras-bundle@2.41.9
 - pkg:composer/survos/tui-extras-bundle@2.45.57
+- pkg:composer/survos/tui-extras-bundle@2.47.31
+- pkg:composer/survos/tui-extras-bundle@2.47.32
+- pkg:composer/survos/tui-extras-bundle@2.47.33
+- pkg:composer/survos/tui-extras-bundle@2.47.35
 - pkg:composer/survos/tui-extras-bundle@2.5.0
 - pkg:composer/survos/tui-extras-bundle@2.5.1
 - pkg:composer/survos/tui-extras-bundle@2.5.2

@@ -3,6 +3,7 @@
 - pkg:composer/survos/panorama-bundle@2.45.35
 - pkg:composer/survos/panorama-bundle@2.45.40
 - pkg:composer/survos/panorama-bundle@2.45.53
+- pkg:composer/survos/panorama-bundle@2.47.17
 - pkg:composer/survos/panorama-bundle@v0.1.0
 - pkg:composer/survos/panorama-bundle@v0.1.1
 - pkg:composer/survos/panorama-bundle@v0.1.2
