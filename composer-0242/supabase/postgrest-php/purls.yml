@@ -2,3 +2,4 @@
 - pkg:composer/supabase/postgrest-php@v0.0.2
 - pkg:composer/supabase/postgrest-php@v0.0.3
 - pkg:composer/supabase/postgrest-php@v0.0.4
+- pkg:composer/supabase/postgrest-php@v0.1.0
