@@ -27,6 +27,7 @@
 - pkg:composer/stymiee/authnetjson@3.1.8
 - pkg:composer/stymiee/authnetjson@3.1.9
 - pkg:composer/stymiee/authnetjson@3.2.0
+- pkg:composer/stymiee/authnetjson@3.2.1
 - pkg:composer/stymiee/authnetjson@4.0.0
 - pkg:composer/stymiee/authnetjson@4.0.0-beta
 - pkg:composer/stymiee/authnetjson@4.1.0
@@ -36,3 +37,4 @@
 - pkg:composer/stymiee/authnetjson@4.1.4
 - pkg:composer/stymiee/authnetjson@4.2.0
 - pkg:composer/stymiee/authnetjson@4.3.0
+- pkg:composer/stymiee/authnetjson@4.3.1
