@@ -37,6 +37,8 @@
 - pkg:composer/swag/language-pack@4.12.0
 - pkg:composer/swag/language-pack@4.121.0
 - pkg:composer/swag/language-pack@4.122.0
+- pkg:composer/swag/language-pack@4.123.0
+- pkg:composer/swag/language-pack@4.125.0
 - pkg:composer/swag/language-pack@4.13.0
 - pkg:composer/swag/language-pack@4.14.0
 - pkg:composer/swag/language-pack@4.15.0
@@ -203,4 +205,7 @@
 - pkg:composer/swag/language-pack@5.8.0
 - pkg:composer/swag/language-pack@5.80.0
 - pkg:composer/swag/language-pack@5.81.0
+- pkg:composer/swag/language-pack@5.82.0
+- pkg:composer/swag/language-pack@5.83.0
+- pkg:composer/swag/language-pack@5.84.0
 - pkg:composer/swag/language-pack@5.9.0
