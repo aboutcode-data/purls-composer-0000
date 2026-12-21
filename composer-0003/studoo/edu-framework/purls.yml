@@ -25,8 +25,14 @@
 - pkg:composer/studoo/edu-framework@v2.14.0
 - pkg:composer/studoo/edu-framework@v2.15.0
 - pkg:composer/studoo/edu-framework@v2.16.0
+- pkg:composer/studoo/edu-framework@v2.17.0
+- pkg:composer/studoo/edu-framework@v2.18.0
+- pkg:composer/studoo/edu-framework@v2.19.0
 - pkg:composer/studoo/edu-framework@v2.2.0
 - pkg:composer/studoo/edu-framework@v2.2.1
+- pkg:composer/studoo/edu-framework@v2.20.0
+- pkg:composer/studoo/edu-framework@v2.20.1
+- pkg:composer/studoo/edu-framework@v2.21.0
 - pkg:composer/studoo/edu-framework@v2.3
 - pkg:composer/studoo/edu-framework@v2.3.1
 - pkg:composer/studoo/edu-framework@v2.3.2
