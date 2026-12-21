@@ -28,3 +28,5 @@
 - pkg:composer/robrichards/xmlseclibs@4.0.1
 - pkg:composer/robrichards/xmlseclibs@4.0.2
 - pkg:composer/robrichards/xmlseclibs@5.0.0
+- pkg:composer/robrichards/xmlseclibs@5.0.1
+- pkg:composer/robrichards/xmlseclibs@5.0.2
