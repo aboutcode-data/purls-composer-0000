@@ -6,6 +6,8 @@
 - pkg:composer/se7enxweb/exponential-platform-nexus@1.0.0.14
 - pkg:composer/se7enxweb/exponential-platform-nexus@1.0.0.15
 - pkg:composer/se7enxweb/exponential-platform-nexus@1.0.0.16
+- pkg:composer/se7enxweb/exponential-platform-nexus@1.0.0.17
+- pkg:composer/se7enxweb/exponential-platform-nexus@1.0.0.18
 - pkg:composer/se7enxweb/exponential-platform-nexus@1.0.0.4
 - pkg:composer/se7enxweb/exponential-platform-nexus@1.0.0.5
 - pkg:composer/se7enxweb/exponential-platform-nexus@1.0.0.6
@@ -135,6 +137,7 @@
 - pkg:composer/se7enxweb/exponential-platform-nexus@v1.1.0.14
 - pkg:composer/se7enxweb/exponential-platform-nexus@v1.1.0.15
 - pkg:composer/se7enxweb/exponential-platform-nexus@v1.1.0.16
+- pkg:composer/se7enxweb/exponential-platform-nexus@v1.1.0.17
 - pkg:composer/se7enxweb/exponential-platform-nexus@v1.1.0.2
 - pkg:composer/se7enxweb/exponential-platform-nexus@v1.1.0.3
 - pkg:composer/se7enxweb/exponential-platform-nexus@v1.1.0.4
@@ -161,6 +164,7 @@
 - pkg:composer/se7enxweb/exponential-platform-nexus@v2.5.0.11
 - pkg:composer/se7enxweb/exponential-platform-nexus@v2.5.0.12
 - pkg:composer/se7enxweb/exponential-platform-nexus@v2.5.0.13
+- pkg:composer/se7enxweb/exponential-platform-nexus@v2.5.0.14
 - pkg:composer/se7enxweb/exponential-platform-nexus@v2.5.0.2
 - pkg:composer/se7enxweb/exponential-platform-nexus@v2.5.0.3
 - pkg:composer/se7enxweb/exponential-platform-nexus@v2.5.0.4
