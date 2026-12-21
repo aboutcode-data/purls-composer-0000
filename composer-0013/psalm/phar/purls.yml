@@ -340,6 +340,7 @@
 - pkg:composer/psalm/phar@7.45.0
 - pkg:composer/psalm/phar@7.45.1
 - pkg:composer/psalm/phar@7.45.2
+- pkg:composer/psalm/phar@7.46.0
 - pkg:composer/psalm/phar@7.5.0
 - pkg:composer/psalm/phar@7.6.0
 - pkg:composer/psalm/phar@7.7.0
