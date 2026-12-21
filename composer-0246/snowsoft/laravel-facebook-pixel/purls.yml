@@ -1,1 +1,2 @@
 - pkg:composer/snowsoft/laravel-facebook-pixel@v0.01
+- pkg:composer/snowsoft/laravel-facebook-pixel@v0.2.0

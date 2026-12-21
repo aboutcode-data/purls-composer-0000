@@ -2,3 +2,4 @@
 - pkg:composer/snowsoft/laravel-cors@0.02
 - pkg:composer/snowsoft/laravel-cors@0.03
 - pkg:composer/snowsoft/laravel-cors@0.04
+- pkg:composer/snowsoft/laravel-cors@v0.5.0
