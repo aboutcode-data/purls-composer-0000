@@ -49,6 +49,8 @@
 - pkg:composer/spryker/glossary@3.22.1
 - pkg:composer/spryker/glossary@3.22.2
 - pkg:composer/spryker/glossary@3.22.3
+- pkg:composer/spryker/glossary@3.23.0
+- pkg:composer/spryker/glossary@3.24.0
 - pkg:composer/spryker/glossary@3.3.0
 - pkg:composer/spryker/glossary@3.3.1
 - pkg:composer/spryker/glossary@3.3.2
