@@ -9,3 +9,12 @@
 - pkg:composer/survos/duckdb-bundle@2.45.8
 - pkg:composer/survos/duckdb-bundle@2.45.86
 - pkg:composer/survos/duckdb-bundle@2.45.9
+- pkg:composer/survos/duckdb-bundle@2.45.95
+- pkg:composer/survos/duckdb-bundle@2.46.0
+- pkg:composer/survos/duckdb-bundle@2.46.1
+- pkg:composer/survos/duckdb-bundle@2.46.18
+- pkg:composer/survos/duckdb-bundle@2.46.2
+- pkg:composer/survos/duckdb-bundle@2.46.3
+- pkg:composer/survos/duckdb-bundle@2.46.5
+- pkg:composer/survos/duckdb-bundle@2.46.7
+- pkg:composer/survos/duckdb-bundle@2.47.3

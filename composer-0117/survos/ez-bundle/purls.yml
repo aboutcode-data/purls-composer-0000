@@ -247,6 +247,7 @@
 - pkg:composer/survos/ez-bundle@2.45.33
 - pkg:composer/survos/ez-bundle@2.45.37
 - pkg:composer/survos/ez-bundle@2.45.39
+- pkg:composer/survos/ez-bundle@2.47.22
 - pkg:composer/survos/ez-bundle@2.5.0
 - pkg:composer/survos/ez-bundle@2.5.1
 - pkg:composer/survos/ez-bundle@2.5.2

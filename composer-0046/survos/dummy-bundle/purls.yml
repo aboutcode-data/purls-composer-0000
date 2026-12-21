@@ -55,6 +55,7 @@
 - pkg:composer/survos/dummy-bundle@2.41.9
 - pkg:composer/survos/dummy-bundle@2.45.47
 - pkg:composer/survos/dummy-bundle@2.45.49
+- pkg:composer/survos/dummy-bundle@2.47.22
 - pkg:composer/survos/dummy-bundle@2.5.0
 - pkg:composer/survos/dummy-bundle@2.5.1
 - pkg:composer/survos/dummy-bundle@2.5.2

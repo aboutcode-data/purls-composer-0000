@@ -97,6 +97,7 @@
 - pkg:composer/survos/data-contracts@2.45.61
 - pkg:composer/survos/data-contracts@2.45.63
 - pkg:composer/survos/data-contracts@2.45.64
+- pkg:composer/survos/data-contracts@2.47.14
 - pkg:composer/survos/data-contracts@2.5.0
 - pkg:composer/survos/data-contracts@2.5.1
 - pkg:composer/survos/data-contracts@2.5.2

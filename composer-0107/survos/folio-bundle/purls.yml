@@ -252,6 +252,15 @@
 - pkg:composer/survos/folio-bundle@2.45.63
 - pkg:composer/survos/folio-bundle@2.45.7
 - pkg:composer/survos/folio-bundle@2.45.91
+- pkg:composer/survos/folio-bundle@2.46.11
+- pkg:composer/survos/folio-bundle@2.47.14
+- pkg:composer/survos/folio-bundle@2.47.15
+- pkg:composer/survos/folio-bundle@2.47.22
+- pkg:composer/survos/folio-bundle@2.47.30
+- pkg:composer/survos/folio-bundle@2.47.31
+- pkg:composer/survos/folio-bundle@2.47.5
+- pkg:composer/survos/folio-bundle@2.47.6
+- pkg:composer/survos/folio-bundle@2.47.7
 - pkg:composer/survos/folio-bundle@2.5.0
 - pkg:composer/survos/folio-bundle@2.5.1
 - pkg:composer/survos/folio-bundle@2.5.2
