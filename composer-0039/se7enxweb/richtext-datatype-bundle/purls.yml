@@ -11,6 +11,7 @@
 - pkg:composer/se7enxweb/richtext-datatype-bundle@v2.0.3
 - pkg:composer/se7enxweb/richtext-datatype-bundle@v2.1.0
 - pkg:composer/se7enxweb/richtext-datatype-bundle@v3.0.0
+- pkg:composer/se7enxweb/richtext-datatype-bundle@v3.0.1
 - pkg:composer/se7enxweb/richtext-datatype-bundle@v5.0.0
 - pkg:composer/se7enxweb/richtext-datatype-bundle@v5.0.1
 - pkg:composer/se7enxweb/richtext-datatype-bundle@v6.0.0
