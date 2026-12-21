@@ -6,3 +6,4 @@
 - pkg:composer/sugarcrm-developers/php-rest-client@1.1.1
 - pkg:composer/sugarcrm-developers/php-rest-client@1.1.2
 - pkg:composer/sugarcrm-developers/php-rest-client@1.2.0
+- pkg:composer/sugarcrm-developers/php-rest-client@1.3.0
