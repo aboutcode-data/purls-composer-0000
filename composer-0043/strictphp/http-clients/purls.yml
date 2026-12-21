@@ -14,3 +14,5 @@
 - pkg:composer/strictphp/http-clients@v0.3.4
 - pkg:composer/strictphp/http-clients@v0.3.5
 - pkg:composer/strictphp/http-clients@v0.3.7
+- pkg:composer/strictphp/http-clients@v0.3.8
+- pkg:composer/strictphp/http-clients@v0.3.9
