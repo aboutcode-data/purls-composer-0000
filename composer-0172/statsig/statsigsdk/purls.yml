@@ -16,6 +16,7 @@
 - pkg:composer/statsig/statsigsdk@3.7.0
 - pkg:composer/statsig/statsigsdk@3.7.1
 - pkg:composer/statsig/statsigsdk@3.7.2
+- pkg:composer/statsig/statsigsdk@3.7.3
 - pkg:composer/statsig/statsigsdk@v0.1.0
 - pkg:composer/statsig/statsigsdk@v0.2.0
 - pkg:composer/statsig/statsigsdk@v0.2.1
