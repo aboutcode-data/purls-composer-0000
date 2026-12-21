@@ -7,3 +7,4 @@
 - pkg:composer/sysvale/rocketchat-monolog-handler@v1.2.0
 - pkg:composer/sysvale/rocketchat-monolog-handler@v1.2.1
 - pkg:composer/sysvale/rocketchat-monolog-handler@v2.0.0
+- pkg:composer/sysvale/rocketchat-monolog-handler@v2.0.1
