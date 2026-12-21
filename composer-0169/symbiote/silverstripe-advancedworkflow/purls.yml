@@ -130,3 +130,6 @@
 - pkg:composer/symbiote/silverstripe-advancedworkflow@7.2.3
 - pkg:composer/symbiote/silverstripe-advancedworkflow@7.2.4
 - pkg:composer/symbiote/silverstripe-advancedworkflow@7.2.5
+- pkg:composer/symbiote/silverstripe-advancedworkflow@7.2.6
+- pkg:composer/symbiote/silverstripe-advancedworkflow@7.2.7
+- pkg:composer/symbiote/silverstripe-advancedworkflow@7.2.8
