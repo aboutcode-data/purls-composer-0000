@@ -106,3 +106,4 @@
 - pkg:composer/spryker/product-merchant-portal-gui@5.6.0
 - pkg:composer/spryker/product-merchant-portal-gui@5.7.0
 - pkg:composer/spryker/product-merchant-portal-gui@5.7.1
+- pkg:composer/spryker/product-merchant-portal-gui@5.8.0
