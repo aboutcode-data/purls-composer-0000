@@ -20,3 +20,4 @@
 - pkg:composer/shammaa/laravel-optimized-queries@v1.4.0
 - pkg:composer/shammaa/laravel-optimized-queries@v1.5.0
 - pkg:composer/shammaa/laravel-optimized-queries@v1.5.1
+- pkg:composer/shammaa/laravel-optimized-queries@v1.6.0
