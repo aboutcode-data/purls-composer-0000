@@ -7,3 +7,5 @@
 - pkg:composer/thn/mediawiki-phpstan-stubs@v1.45.6
 - pkg:composer/thn/mediawiki-phpstan-stubs@v1.45.7
 - pkg:composer/thn/mediawiki-phpstan-stubs@v1.45.8
+- pkg:composer/thn/mediawiki-phpstan-stubs@v1.47.0
+- pkg:composer/thn/mediawiki-phpstan-stubs@v1.47.1
