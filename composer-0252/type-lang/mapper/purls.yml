@@ -9,6 +9,8 @@
 - pkg:composer/type-lang/mapper@0.7.1
 - pkg:composer/type-lang/mapper@0.7.2
 - pkg:composer/type-lang/mapper@0.7.3
+- pkg:composer/type-lang/mapper@2.0.0
+- pkg:composer/type-lang/mapper@2.0.0-beta10
 - pkg:composer/type-lang/mapper@2.0.0-beta4
 - pkg:composer/type-lang/mapper@2.0.0-beta5
 - pkg:composer/type-lang/mapper@2.0.0-beta6
