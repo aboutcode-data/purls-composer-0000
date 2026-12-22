@@ -12,3 +12,5 @@
 - pkg:composer/tomphp/config-service-provider@v0.5.1
 - pkg:composer/tomphp/config-service-provider@v0.5.2
 - pkg:composer/tomphp/config-service-provider@v1.0.0
+- pkg:composer/tomphp/config-service-provider@v2.0.0
+- pkg:composer/tomphp/config-service-provider@v2.0.1
