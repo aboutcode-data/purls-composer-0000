@@ -4,3 +4,6 @@
 - pkg:composer/tmonier/sylius-b2b-mcp-plugin@v1.2.1
 - pkg:composer/tmonier/sylius-b2b-mcp-plugin@v1.2.2
 - pkg:composer/tmonier/sylius-b2b-mcp-plugin@v1.2.3
+- pkg:composer/tmonier/sylius-b2b-mcp-plugin@v2.0.0
+- pkg:composer/tmonier/sylius-b2b-mcp-plugin@v2.1.0
+- pkg:composer/tmonier/sylius-b2b-mcp-plugin@v2.1.1
