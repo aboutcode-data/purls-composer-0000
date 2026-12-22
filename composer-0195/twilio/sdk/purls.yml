@@ -324,6 +324,8 @@
 - pkg:composer/twilio/sdk@8.13.0
 - pkg:composer/twilio/sdk@8.14.0
 - pkg:composer/twilio/sdk@8.14.1
+- pkg:composer/twilio/sdk@8.15.0
+- pkg:composer/twilio/sdk@8.15.1
 - pkg:composer/twilio/sdk@8.2.0
 - pkg:composer/twilio/sdk@8.2.1
 - pkg:composer/twilio/sdk@8.2.2
