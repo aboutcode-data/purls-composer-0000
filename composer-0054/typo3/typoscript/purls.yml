@@ -488,6 +488,7 @@
 - pkg:composer/typo3/typoscript@8.3.34
 - pkg:composer/typo3/typoscript@8.3.35
 - pkg:composer/typo3/typoscript@8.3.36
+- pkg:composer/typo3/typoscript@8.3.37
 - pkg:composer/typo3/typoscript@8.3.4
 - pkg:composer/typo3/typoscript@8.3.5
 - pkg:composer/typo3/typoscript@8.3.6
@@ -496,6 +497,7 @@
 - pkg:composer/typo3/typoscript@8.3.9
 - pkg:composer/typo3/typoscript@8.4.0
 - pkg:composer/typo3/typoscript@8.4.1
+- pkg:composer/typo3/typoscript@8.4.10
 - pkg:composer/typo3/typoscript@8.4.2
 - pkg:composer/typo3/typoscript@8.4.3
 - pkg:composer/typo3/typoscript@8.4.4
@@ -536,6 +538,7 @@
 - pkg:composer/typo3/typoscript@9.0.17
 - pkg:composer/typo3/typoscript@9.0.19
 - pkg:composer/typo3/typoscript@9.0.2
+- pkg:composer/typo3/typoscript@9.0.20
 - pkg:composer/typo3/typoscript@9.0.3
 - pkg:composer/typo3/typoscript@9.0.4
 - pkg:composer/typo3/typoscript@9.0.5
@@ -547,6 +550,7 @@
 - pkg:composer/typo3/typoscript@9.1.1
 - pkg:composer/typo3/typoscript@9.1.10
 - pkg:composer/typo3/typoscript@9.1.11
+- pkg:composer/typo3/typoscript@9.1.12
 - pkg:composer/typo3/typoscript@9.1.2
 - pkg:composer/typo3/typoscript@9.1.3
 - pkg:composer/typo3/typoscript@9.1.4
@@ -561,3 +565,4 @@
 - pkg:composer/typo3/typoscript@9.2.0-beta3
 - pkg:composer/typo3/typoscript@9.2.0-beta4
 - pkg:composer/typo3/typoscript@9.2.1
+- pkg:composer/typo3/typoscript@9.2.2
