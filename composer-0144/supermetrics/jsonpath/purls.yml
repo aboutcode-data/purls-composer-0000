@@ -5,3 +5,4 @@
 - pkg:composer/supermetrics/jsonpath@v5.0.0
 - pkg:composer/supermetrics/jsonpath@v5.0.1
 - pkg:composer/supermetrics/jsonpath@v5.0.2
+- pkg:composer/supermetrics/jsonpath@v6.0.0
