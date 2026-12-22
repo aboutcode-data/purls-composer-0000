@@ -8,6 +8,7 @@
 - pkg:composer/saola/compiler@v3.1.2
 - pkg:composer/saola/compiler@v3.10.0
 - pkg:composer/saola/compiler@v3.11.0
+- pkg:composer/saola/compiler@v3.11.1
 - pkg:composer/saola/compiler@v3.2.0
 - pkg:composer/saola/compiler@v3.2.1
 - pkg:composer/saola/compiler@v3.2.2
