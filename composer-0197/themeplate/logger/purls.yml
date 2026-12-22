@@ -8,3 +8,4 @@
 - pkg:composer/themeplate/logger@v2.1.1
 - pkg:composer/themeplate/logger@v2.2.0
 - pkg:composer/themeplate/logger@v2.3.0
+- pkg:composer/themeplate/logger@v2.4.0
