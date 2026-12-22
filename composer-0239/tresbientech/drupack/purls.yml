@@ -10,6 +10,7 @@
 - pkg:composer/tresbientech/drupack@0.8.0
 - pkg:composer/tresbientech/drupack@0.8.1
 - pkg:composer/tresbientech/drupack@0.9.0
+- pkg:composer/tresbientech/drupack@1.0.0
 - pkg:composer/tresbientech/drupack@1.0.0-alpha1
 - pkg:composer/tresbientech/drupack@1.0.0-alpha10
 - pkg:composer/tresbientech/drupack@1.0.0-alpha11
@@ -51,7 +52,14 @@
 - pkg:composer/tresbientech/drupack@1.0.0-rc12
 - pkg:composer/tresbientech/drupack@1.0.0-rc13
 - pkg:composer/tresbientech/drupack@1.0.0-rc14
+- pkg:composer/tresbientech/drupack@1.0.0-rc15
+- pkg:composer/tresbientech/drupack@1.0.0-rc16
+- pkg:composer/tresbientech/drupack@1.0.0-rc17
+- pkg:composer/tresbientech/drupack@1.0.0-rc18
+- pkg:composer/tresbientech/drupack@1.0.0-rc19
 - pkg:composer/tresbientech/drupack@1.0.0-rc2
+- pkg:composer/tresbientech/drupack@1.0.0-rc20
+- pkg:composer/tresbientech/drupack@1.0.0-rc21
 - pkg:composer/tresbientech/drupack@1.0.0-rc3
 - pkg:composer/tresbientech/drupack@1.0.0-rc4
 - pkg:composer/tresbientech/drupack@1.0.0-rc5
@@ -59,3 +67,4 @@
 - pkg:composer/tresbientech/drupack@1.0.0-rc7
 - pkg:composer/tresbientech/drupack@1.0.0-rc8
 - pkg:composer/tresbientech/drupack@1.0.0-rc9
+- pkg:composer/tresbientech/drupack@1.0.1
