@@ -1,0 +1,4 @@
+- pkg:composer/tillo/reporting-api-client@4.0.10
+- pkg:composer/tillo/reporting-api-client@4.0.11
+- pkg:composer/tillo/reporting-api-client@99.0.0
+- pkg:composer/tillo/reporting-api-client@99.0.1
