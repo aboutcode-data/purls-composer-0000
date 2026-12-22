@@ -15,3 +15,5 @@
 - pkg:composer/trk/processwire-console@0.2.3
 - pkg:composer/trk/processwire-console@0.2.4
 - pkg:composer/trk/processwire-console@0.2.5
+- pkg:composer/trk/processwire-console@v0.2.6
+- pkg:composer/trk/processwire-console@v0.2.7
