@@ -1,2 +1,3 @@
 - pkg:composer/vattra/laravel-rbac@v0.2.0
 - pkg:composer/vattra/laravel-rbac@v1.0.0
+- pkg:composer/vattra/laravel-rbac@v1.2.1

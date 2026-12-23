@@ -43,7 +43,13 @@
 - pkg:composer/vatly/vatly-fluent-php@v0.8.0-alpha.35
 - pkg:composer/vatly/vatly-fluent-php@v0.8.0-alpha.36
 - pkg:composer/vatly/vatly-fluent-php@v0.8.0-alpha.37
+- pkg:composer/vatly/vatly-fluent-php@v0.8.0-alpha.38
+- pkg:composer/vatly/vatly-fluent-php@v0.8.0-alpha.39
 - pkg:composer/vatly/vatly-fluent-php@v0.8.0-alpha.4
+- pkg:composer/vatly/vatly-fluent-php@v0.8.0-alpha.40
+- pkg:composer/vatly/vatly-fluent-php@v0.8.0-alpha.41
+- pkg:composer/vatly/vatly-fluent-php@v0.8.0-alpha.42
+- pkg:composer/vatly/vatly-fluent-php@v0.8.0-alpha.43
 - pkg:composer/vatly/vatly-fluent-php@v0.8.0-alpha.5
 - pkg:composer/vatly/vatly-fluent-php@v0.8.0-alpha.6
 - pkg:composer/vatly/vatly-fluent-php@v0.8.0-alpha.7
