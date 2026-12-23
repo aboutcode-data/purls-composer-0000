@@ -1,1 +1,3 @@
 - pkg:composer/tobento/service-money@2.0
+- pkg:composer/tobento/service-money@2.0.1
+- pkg:composer/tobento/service-money@2.0.2
