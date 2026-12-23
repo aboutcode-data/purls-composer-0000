@@ -101,7 +101,9 @@
 - pkg:composer/windwalker/unicorn@1.2.16
 - pkg:composer/windwalker/unicorn@1.2.17
 - pkg:composer/windwalker/unicorn@1.2.18
+- pkg:composer/windwalker/unicorn@1.2.19
 - pkg:composer/windwalker/unicorn@1.2.2
+- pkg:composer/windwalker/unicorn@1.2.20
 - pkg:composer/windwalker/unicorn@1.2.3
 - pkg:composer/windwalker/unicorn@1.2.4
 - pkg:composer/windwalker/unicorn@1.2.5
