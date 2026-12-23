@@ -14,3 +14,4 @@
 - pkg:composer/thelia/custom-contact-module@1.0.7
 - pkg:composer/thelia/custom-contact-module@1.0.8
 - pkg:composer/thelia/custom-contact-module@1.0.9
+- pkg:composer/thelia/custom-contact-module@2.0.0
