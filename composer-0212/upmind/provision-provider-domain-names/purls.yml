@@ -103,6 +103,9 @@
 - pkg:composer/upmind/provision-provider-domain-names@v2.12.91
 - pkg:composer/upmind/provision-provider-domain-names@v2.12.92
 - pkg:composer/upmind/provision-provider-domain-names@v2.12.93
+- pkg:composer/upmind/provision-provider-domain-names@v2.12.94
+- pkg:composer/upmind/provision-provider-domain-names@v2.12.95
+- pkg:composer/upmind/provision-provider-domain-names@v2.12.96
 - pkg:composer/upmind/provision-provider-domain-names@v2.13.0
 - pkg:composer/upmind/provision-provider-domain-names@v2.13.1
 - pkg:composer/upmind/provision-provider-domain-names@v2.14.0
@@ -196,6 +199,9 @@
 - pkg:composer/upmind/provision-provider-domain-names@v2.33.6
 - pkg:composer/upmind/provision-provider-domain-names@v2.34.0
 - pkg:composer/upmind/provision-provider-domain-names@v2.34.1
+- pkg:composer/upmind/provision-provider-domain-names@v2.35.0
+- pkg:composer/upmind/provision-provider-domain-names@v2.36.0
+- pkg:composer/upmind/provision-provider-domain-names@v2.36.1
 - pkg:composer/upmind/provision-provider-domain-names@v2.4.0
 - pkg:composer/upmind/provision-provider-domain-names@v2.5.0
 - pkg:composer/upmind/provision-provider-domain-names@v2.5.1
