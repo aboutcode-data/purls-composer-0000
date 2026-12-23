@@ -145,6 +145,9 @@
 - pkg:composer/uxf/gen@3.9.0
 - pkg:composer/uxf/gen@3.9.1
 - pkg:composer/uxf/gen@3.91.1
+- pkg:composer/uxf/gen@3.93.0
+- pkg:composer/uxf/gen@3.94.2
+- pkg:composer/uxf/gen@3.94.3
 - pkg:composer/uxf/gen@v0.1.0
 - pkg:composer/uxf/gen@v0.1.1
 - pkg:composer/uxf/gen@v0.2.0
