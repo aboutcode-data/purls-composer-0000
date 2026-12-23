@@ -144,6 +144,9 @@
 - pkg:composer/wexample/symfony-translations@21.0.0
 - pkg:composer/wexample/symfony-translations@22.0.0
 - pkg:composer/wexample/symfony-translations@23.0.0
+- pkg:composer/wexample/symfony-translations@24.0.0
+- pkg:composer/wexample/symfony-translations@24.0.1
+- pkg:composer/wexample/symfony-translations@25.0.0
 - pkg:composer/wexample/symfony-translations@3.0.0
 - pkg:composer/wexample/symfony-translations@4.0.0
 - pkg:composer/wexample/symfony-translations@4.0.1

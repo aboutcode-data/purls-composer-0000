@@ -46,3 +46,4 @@
 - pkg:composer/wexample/symfony-template@2.1.4
 - pkg:composer/wexample/symfony-template@2.1.5
 - pkg:composer/wexample/symfony-template@2.2.0
+- pkg:composer/wexample/symfony-template@2.2.1

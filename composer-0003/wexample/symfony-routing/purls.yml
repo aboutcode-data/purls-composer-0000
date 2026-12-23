@@ -50,3 +50,4 @@
 - pkg:composer/wexample/symfony-routing@2.2.4
 - pkg:composer/wexample/symfony-routing@2.2.5
 - pkg:composer/wexample/symfony-routing@2.3.0
+- pkg:composer/wexample/symfony-routing@2.3.1
