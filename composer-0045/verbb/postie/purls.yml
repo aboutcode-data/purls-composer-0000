@@ -52,6 +52,7 @@
 - pkg:composer/verbb/postie@2.4.23
 - pkg:composer/verbb/postie@2.4.24
 - pkg:composer/verbb/postie@2.4.25
+- pkg:composer/verbb/postie@2.4.26
 - pkg:composer/verbb/postie@2.4.3
 - pkg:composer/verbb/postie@2.4.4
 - pkg:composer/verbb/postie@2.4.5
@@ -89,6 +90,9 @@
 - pkg:composer/verbb/postie@4.0.2
 - pkg:composer/verbb/postie@4.0.20
 - pkg:composer/verbb/postie@4.0.21
+- pkg:composer/verbb/postie@4.0.22
+- pkg:composer/verbb/postie@4.0.23
+- pkg:composer/verbb/postie@4.0.24
 - pkg:composer/verbb/postie@4.0.3
 - pkg:composer/verbb/postie@4.0.4
 - pkg:composer/verbb/postie@4.0.5
@@ -96,6 +100,7 @@
 - pkg:composer/verbb/postie@4.0.7
 - pkg:composer/verbb/postie@4.0.8
 - pkg:composer/verbb/postie@4.0.9
+- pkg:composer/verbb/postie@4.1.0
 - pkg:composer/verbb/postie@5.0.0
 - pkg:composer/verbb/postie@5.0.1
 - pkg:composer/verbb/postie@5.0.10
@@ -128,3 +133,8 @@
 - pkg:composer/verbb/postie@5.0.8
 - pkg:composer/verbb/postie@5.0.9
 - pkg:composer/verbb/postie@5.1.0
+- pkg:composer/verbb/postie@5.1.1
+- pkg:composer/verbb/postie@5.1.2
+- pkg:composer/verbb/postie@5.1.3
+- pkg:composer/verbb/postie@5.2.0
+- pkg:composer/verbb/postie@5.3.0

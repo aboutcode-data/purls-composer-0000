@@ -45,6 +45,7 @@
 - pkg:composer/verbb/events@1.4.26
 - pkg:composer/verbb/events@1.4.27
 - pkg:composer/verbb/events@1.4.28
+- pkg:composer/verbb/events@1.4.29
 - pkg:composer/verbb/events@1.4.3
 - pkg:composer/verbb/events@1.4.4
 - pkg:composer/verbb/events@1.4.5
@@ -71,6 +72,7 @@
 - pkg:composer/verbb/events@2.0.14
 - pkg:composer/verbb/events@2.0.15
 - pkg:composer/verbb/events@2.0.16
+- pkg:composer/verbb/events@2.0.17
 - pkg:composer/verbb/events@2.0.2
 - pkg:composer/verbb/events@2.0.3
 - pkg:composer/verbb/events@2.0.4
@@ -132,3 +134,6 @@
 - pkg:composer/verbb/events@3.1.9
 - pkg:composer/verbb/events@3.2.0
 - pkg:composer/verbb/events@3.3.0
+- pkg:composer/verbb/events@3.3.1
+- pkg:composer/verbb/events@3.4.0
+- pkg:composer/verbb/events@3.5.0
