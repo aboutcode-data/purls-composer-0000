@@ -10,3 +10,5 @@
 - pkg:composer/three_devs/quick_pdo@v4.0.0
 - pkg:composer/three_devs/quick_pdo@v5.0.0
 - pkg:composer/three_devs/quick_pdo@v5.1.0
+- pkg:composer/three_devs/quick_pdo@v5.2.0
+- pkg:composer/three_devs/quick_pdo@v5.2.1
