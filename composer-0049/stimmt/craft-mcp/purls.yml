@@ -39,3 +39,5 @@
 - pkg:composer/stimmt/craft-mcp@v2.3.1
 - pkg:composer/stimmt/craft-mcp@v2.3.2
 - pkg:composer/stimmt/craft-mcp@v2.4.0
+- pkg:composer/stimmt/craft-mcp@v2.5.0
+- pkg:composer/stimmt/craft-mcp@v2.5.1
