@@ -53,3 +53,4 @@
 - pkg:composer/tombroucke/otomaties-deployer@3.4.0
 - pkg:composer/tombroucke/otomaties-deployer@3.4.1
 - pkg:composer/tombroucke/otomaties-deployer@3.5.0
+- pkg:composer/tombroucke/otomaties-deployer@3.6.0
