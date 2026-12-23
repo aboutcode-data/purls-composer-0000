@@ -1,1 +1,4 @@
 - pkg:composer/westyx/nexus@v0.21.1
+- pkg:composer/westyx/nexus@v0.22.0
+- pkg:composer/westyx/nexus@v0.22.1
+- pkg:composer/westyx/nexus@v0.23.0

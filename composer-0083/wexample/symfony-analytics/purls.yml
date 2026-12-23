@@ -18,3 +18,8 @@
 - pkg:composer/wexample/symfony-analytics@6.0.2
 - pkg:composer/wexample/symfony-analytics@7.0.0
 - pkg:composer/wexample/symfony-analytics@7.0.1
+- pkg:composer/wexample/symfony-analytics@7.0.2
+- pkg:composer/wexample/symfony-analytics@8.0.0
+- pkg:composer/wexample/symfony-analytics@8.0.1
+- pkg:composer/wexample/symfony-analytics@8.0.2
+- pkg:composer/wexample/symfony-analytics@8.0.3

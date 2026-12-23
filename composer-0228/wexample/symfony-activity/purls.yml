@@ -13,3 +13,5 @@
 - pkg:composer/wexample/symfony-activity@5.0.0
 - pkg:composer/wexample/symfony-activity@5.0.1
 - pkg:composer/wexample/symfony-activity@5.0.2
+- pkg:composer/wexample/symfony-activity@5.0.3
+- pkg:composer/wexample/symfony-activity@6.0.0
