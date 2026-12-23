@@ -389,3 +389,5 @@
 - pkg:composer/typerocket/core@v7.0.0-rc.5
 - pkg:composer/typerocket/core@v7.0.1
 - pkg:composer/typerocket/core@v7.0.2
+- pkg:composer/typerocket/core@v7.0.3
+- pkg:composer/typerocket/core@v7.0.4
