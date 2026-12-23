@@ -92,3 +92,6 @@
 - pkg:composer/vouchsafe/vouchsafe-php@v0.1.91
 - pkg:composer/vouchsafe/vouchsafe-php@v0.1.92
 - pkg:composer/vouchsafe/vouchsafe-php@v0.1.93
+- pkg:composer/vouchsafe/vouchsafe-php@v0.1.94
+- pkg:composer/vouchsafe/vouchsafe-php@v0.1.95
+- pkg:composer/vouchsafe/vouchsafe-php@v0.1.96
