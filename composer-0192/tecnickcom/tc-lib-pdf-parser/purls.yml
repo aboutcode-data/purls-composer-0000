@@ -141,6 +141,8 @@
 - pkg:composer/tecnickcom/tc-lib-pdf-parser@3.16.7
 - pkg:composer/tecnickcom/tc-lib-pdf-parser@3.16.8
 - pkg:composer/tecnickcom/tc-lib-pdf-parser@3.17.0
+- pkg:composer/tecnickcom/tc-lib-pdf-parser@3.18.0
+- pkg:composer/tecnickcom/tc-lib-pdf-parser@3.18.1
 - pkg:composer/tecnickcom/tc-lib-pdf-parser@3.2.0
 - pkg:composer/tecnickcom/tc-lib-pdf-parser@3.3.0
 - pkg:composer/tecnickcom/tc-lib-pdf-parser@3.4.0
