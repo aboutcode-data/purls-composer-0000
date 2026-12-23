@@ -52,3 +52,5 @@
 - pkg:composer/vanta/esia-struct@0.5.7
 - pkg:composer/vanta/esia-struct@0.5.8
 - pkg:composer/vanta/esia-struct@0.5.9
+- pkg:composer/vanta/esia-struct@0.6.0
+- pkg:composer/vanta/esia-struct@0.6.1
