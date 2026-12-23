@@ -7,6 +7,7 @@
 - pkg:composer/wapplersystems/address@12.0.6
 - pkg:composer/wapplersystems/address@12.0.7
 - pkg:composer/wapplersystems/address@12.0.8
+- pkg:composer/wapplersystems/address@12.0.9
 - pkg:composer/wapplersystems/address@13.0.0
 - pkg:composer/wapplersystems/address@13.0.1
 - pkg:composer/wapplersystems/address@13.0.10
@@ -18,6 +19,7 @@
 - pkg:composer/wapplersystems/address@13.0.16
 - pkg:composer/wapplersystems/address@13.0.17
 - pkg:composer/wapplersystems/address@13.0.18
+- pkg:composer/wapplersystems/address@13.0.19
 - pkg:composer/wapplersystems/address@13.0.2
 - pkg:composer/wapplersystems/address@13.0.3
 - pkg:composer/wapplersystems/address@13.0.4
@@ -34,3 +36,5 @@
 - pkg:composer/wapplersystems/address@14.0.5
 - pkg:composer/wapplersystems/address@14.0.6
 - pkg:composer/wapplersystems/address@14.0.7
+- pkg:composer/wapplersystems/address@14.0.8
+- pkg:composer/wapplersystems/address@14.0.9
