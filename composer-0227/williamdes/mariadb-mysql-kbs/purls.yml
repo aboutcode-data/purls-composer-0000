@@ -16,3 +16,4 @@
 - pkg:composer/williamdes/mariadb-mysql-kbs@v1.2.13
 - pkg:composer/williamdes/mariadb-mysql-kbs@v1.2.14
 - pkg:composer/williamdes/mariadb-mysql-kbs@v1.3.0
+- pkg:composer/williamdes/mariadb-mysql-kbs@v1.4.0
