@@ -3,3 +3,4 @@
 - pkg:composer/sweetrdf/json-ld@1.4.1
 - pkg:composer/sweetrdf/json-ld@1.4.2
 - pkg:composer/sweetrdf/json-ld@1.4.3
+- pkg:composer/sweetrdf/json-ld@1.5.0
