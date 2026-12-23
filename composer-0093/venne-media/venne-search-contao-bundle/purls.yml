@@ -1,3 +1,8 @@
 - pkg:composer/venne-media/venne-search-contao-bundle@v1.0.0
 - pkg:composer/venne-media/venne-search-contao-bundle@v1.0.1
 - pkg:composer/venne-media/venne-search-contao-bundle@v1.0.2
+- pkg:composer/venne-media/venne-search-contao-bundle@v2.2.0
+- pkg:composer/venne-media/venne-search-contao-bundle@v2.2.1
+- pkg:composer/venne-media/venne-search-contao-bundle@v2.2.2
+- pkg:composer/venne-media/venne-search-contao-bundle@v2.2.3
+- pkg:composer/venne-media/venne-search-contao-bundle@v2.2.4
