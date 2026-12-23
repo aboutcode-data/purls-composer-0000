@@ -68,3 +68,5 @@
 - pkg:composer/webpatser/torque@v2.6.0
 - pkg:composer/webpatser/torque@v2.6.1
 - pkg:composer/webpatser/torque@v2.6.2
+- pkg:composer/webpatser/torque@v2.7.0
+- pkg:composer/webpatser/torque@v2.7.1
