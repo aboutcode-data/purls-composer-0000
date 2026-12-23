@@ -6,3 +6,4 @@
 - pkg:composer/voku/html-compress-twig@4.0.0
 - pkg:composer/voku/html-compress-twig@4.0.1
 - pkg:composer/voku/html-compress-twig@4.0.2
+- pkg:composer/voku/html-compress-twig@5.0.0

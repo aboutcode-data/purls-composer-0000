@@ -6,3 +6,6 @@
 - pkg:composer/voku/phonetic-algorithms@3.0.2
 - pkg:composer/voku/phonetic-algorithms@4.0.0
 - pkg:composer/voku/phonetic-algorithms@5.0.0
+- pkg:composer/voku/phonetic-algorithms@6.0.0
+- pkg:composer/voku/phonetic-algorithms@6.1.0
+- pkg:composer/voku/phonetic-algorithms@6.1.1
