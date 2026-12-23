@@ -28,3 +28,6 @@
 - pkg:composer/valkey-io/valkey-glide-php@v1.2.0-rc3
 - pkg:composer/valkey-io/valkey-glide-php@v1.2.0-rc4
 - pkg:composer/valkey-io/valkey-glide-php@v1.2.0-rc5
+- pkg:composer/valkey-io/valkey-glide-php@v1.3.0
+- pkg:composer/valkey-io/valkey-glide-php@v1.3.0-rc1
+- pkg:composer/valkey-io/valkey-glide-php@v1.3.0-rc2
