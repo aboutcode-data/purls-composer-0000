@@ -20,3 +20,4 @@
 - pkg:composer/visorcraft/mongreldb-php@v0.66.1
 - pkg:composer/visorcraft/mongreldb-php@v0.67.1
 - pkg:composer/visorcraft/mongreldb-php@v0.67.2
+- pkg:composer/visorcraft/mongreldb-php@v0.70.4
