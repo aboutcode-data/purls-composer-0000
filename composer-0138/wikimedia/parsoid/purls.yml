@@ -403,8 +403,11 @@
 - pkg:composer/wikimedia/parsoid@v0.24.0-a9
 - pkg:composer/wikimedia/parsoid@v0.24.1
 - pkg:composer/wikimedia/parsoid@v0.24.2
+- pkg:composer/wikimedia/parsoid@v0.24.3
 - pkg:composer/wikimedia/parsoid@v0.25.0-a1
 - pkg:composer/wikimedia/parsoid@v0.25.0-a2
 - pkg:composer/wikimedia/parsoid@v0.25.0-a3
 - pkg:composer/wikimedia/parsoid@v0.25.0-a4
 - pkg:composer/wikimedia/parsoid@v0.25.0-a5
+- pkg:composer/wikimedia/parsoid@v0.25.0-a6
+- pkg:composer/wikimedia/parsoid@v0.25.0-a7
