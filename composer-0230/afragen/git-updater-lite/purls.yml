@@ -45,3 +45,5 @@
 - pkg:composer/afragen/git-updater-lite@3.5.0
 - pkg:composer/afragen/git-updater-lite@3.5.1
 - pkg:composer/afragen/git-updater-lite@3.5.2
+- pkg:composer/afragen/git-updater-lite@3.5.3
+- pkg:composer/afragen/git-updater-lite@3.5.4
