@@ -47,6 +47,7 @@
 - pkg:composer/wexample/symfony-user-ds@15.0.7
 - pkg:composer/wexample/symfony-user-ds@16.0.0
 - pkg:composer/wexample/symfony-user-ds@16.0.1
+- pkg:composer/wexample/symfony-user-ds@16.0.2
 - pkg:composer/wexample/symfony-user-ds@2.0.0
 - pkg:composer/wexample/symfony-user-ds@3.0.0
 - pkg:composer/wexample/symfony-user-ds@3.0.1
