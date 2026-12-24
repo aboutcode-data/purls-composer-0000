@@ -109,3 +109,14 @@
 - pkg:composer/xprt64/cqrs-es@5.1.9
 - pkg:composer/xprt64/cqrs-es@6.0
 - pkg:composer/xprt64/cqrs-es@6.0.1
+- pkg:composer/xprt64/cqrs-es@6.0.2
+- pkg:composer/xprt64/cqrs-es@6.0.3
+- pkg:composer/xprt64/cqrs-es@6.0.4
+- pkg:composer/xprt64/cqrs-es@6.0.5
+- pkg:composer/xprt64/cqrs-es@6.1.0
+- pkg:composer/xprt64/cqrs-es@6.1.1
+- pkg:composer/xprt64/cqrs-es@6.2.0
+- pkg:composer/xprt64/cqrs-es@6.3.0
+- pkg:composer/xprt64/cqrs-es@6.4.0
+- pkg:composer/xprt64/cqrs-es@6.5.0
+- pkg:composer/xprt64/cqrs-es@6.5.1
