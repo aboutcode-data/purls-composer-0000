@@ -64,6 +64,7 @@
 - pkg:composer/webgriffe/psalm-dist@7.46.0
 - pkg:composer/webgriffe/psalm-dist@7.48.2
 - pkg:composer/webgriffe/psalm-dist@7.5.0
+- pkg:composer/webgriffe/psalm-dist@7.50.0
 - pkg:composer/webgriffe/psalm-dist@7.6.0
 - pkg:composer/webgriffe/psalm-dist@7.7.0
 - pkg:composer/webgriffe/psalm-dist@7.9.0
