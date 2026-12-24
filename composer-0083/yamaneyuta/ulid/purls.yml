@@ -1,3 +1,4 @@
 - pkg:composer/yamaneyuta/ulid@v0.2.1
 - pkg:composer/yamaneyuta/ulid@v1.0.0
 - pkg:composer/yamaneyuta/ulid@v1.1.0
+- pkg:composer/yamaneyuta/ulid@v2.0.0
