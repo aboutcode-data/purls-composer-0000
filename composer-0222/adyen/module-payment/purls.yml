@@ -22,6 +22,7 @@
 - pkg:composer/adyen/module-payment@10.11.0
 - pkg:composer/adyen/module-payment@10.11.1
 - pkg:composer/adyen/module-payment@10.11.2
+- pkg:composer/adyen/module-payment@10.11.3
 - pkg:composer/adyen/module-payment@10.2.0
 - pkg:composer/adyen/module-payment@10.3.0
 - pkg:composer/adyen/module-payment@10.4.0
@@ -46,6 +47,7 @@
 - pkg:composer/adyen/module-payment@11.3.1
 - pkg:composer/adyen/module-payment@11.3.2
 - pkg:composer/adyen/module-payment@11.4.0
+- pkg:composer/adyen/module-payment@11.5.0
 - pkg:composer/adyen/module-payment@2.0.0
 - pkg:composer/adyen/module-payment@2.0.1
 - pkg:composer/adyen/module-payment@2.0.2
@@ -227,6 +229,7 @@
 - pkg:composer/adyen/module-payment@9.20.15
 - pkg:composer/adyen/module-payment@9.20.16
 - pkg:composer/adyen/module-payment@9.20.17
+- pkg:composer/adyen/module-payment@9.20.18
 - pkg:composer/adyen/module-payment@9.20.2
 - pkg:composer/adyen/module-payment@9.20.3
 - pkg:composer/adyen/module-payment@9.20.4
