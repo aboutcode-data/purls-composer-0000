@@ -12,3 +12,5 @@
 - pkg:composer/up2dev/rivet@v3.0.1
 - pkg:composer/up2dev/rivet@v4.0.0
 - pkg:composer/up2dev/rivet@v4.0.1
+- pkg:composer/up2dev/rivet@v4.0.2
+- pkg:composer/up2dev/rivet@v4.1.0
