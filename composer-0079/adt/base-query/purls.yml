@@ -81,6 +81,9 @@
 - pkg:composer/adt/base-query@v3.14
 - pkg:composer/adt/base-query@v3.14.1
 - pkg:composer/adt/base-query@v3.15
+- pkg:composer/adt/base-query@v3.15.1
+- pkg:composer/adt/base-query@v3.15.2
+- pkg:composer/adt/base-query@v3.15.3
 - pkg:composer/adt/base-query@v3.2
 - pkg:composer/adt/base-query@v3.2.1
 - pkg:composer/adt/base-query@v3.2.2
@@ -104,3 +107,6 @@
 - pkg:composer/adt/base-query@v3.8
 - pkg:composer/adt/base-query@v3.8.1
 - pkg:composer/adt/base-query@v3.9
+- pkg:composer/adt/base-query@v4.0.0
+- pkg:composer/adt/base-query@v4.0.1
+- pkg:composer/adt/base-query@v4.1.0
