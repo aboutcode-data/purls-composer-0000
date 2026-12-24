@@ -20,3 +20,5 @@
 - pkg:composer/yohang/finite@1.3.5
 - pkg:composer/yohang/finite@1.3.6
 - pkg:composer/yohang/finite@2.0.0
+- pkg:composer/yohang/finite@2.0.1
+- pkg:composer/yohang/finite@2.0.2
