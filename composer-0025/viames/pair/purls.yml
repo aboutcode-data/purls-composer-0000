@@ -151,3 +151,5 @@
 - pkg:composer/viames/pair@4.4.7
 - pkg:composer/viames/pair@4.4.8
 - pkg:composer/viames/pair@4.4.9
+- pkg:composer/viames/pair@4.5.0
+- pkg:composer/viames/pair@4.5.1
