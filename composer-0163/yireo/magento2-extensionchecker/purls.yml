@@ -32,6 +32,9 @@
 - pkg:composer/yireo/magento2-extensionchecker@2.1.2
 - pkg:composer/yireo/magento2-extensionchecker@2.1.3
 - pkg:composer/yireo/magento2-extensionchecker@2.1.4
+- pkg:composer/yireo/magento2-extensionchecker@2.10.0
+- pkg:composer/yireo/magento2-extensionchecker@2.11.0
+- pkg:composer/yireo/magento2-extensionchecker@2.11.1
 - pkg:composer/yireo/magento2-extensionchecker@2.2.0
 - pkg:composer/yireo/magento2-extensionchecker@2.2.1
 - pkg:composer/yireo/magento2-extensionchecker@2.2.10
