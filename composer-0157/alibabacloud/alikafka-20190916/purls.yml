@@ -42,3 +42,4 @@
 - pkg:composer/alibabacloud/alikafka-20190916@2.9.0
 - pkg:composer/alibabacloud/alikafka-20190916@2.9.1
 - pkg:composer/alibabacloud/alikafka-20190916@2.9.2
+- pkg:composer/alibabacloud/alikafka-20190916@3.0.0
