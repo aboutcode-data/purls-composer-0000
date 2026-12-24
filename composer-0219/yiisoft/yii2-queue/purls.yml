@@ -40,3 +40,4 @@
 - pkg:composer/yiisoft/yii2-queue@2.3.9
 - pkg:composer/yiisoft/yii2-queue@3.0.0
 - pkg:composer/yiisoft/yii2-queue@3.0.1
+- pkg:composer/yiisoft/yii2-queue@3.0.2
