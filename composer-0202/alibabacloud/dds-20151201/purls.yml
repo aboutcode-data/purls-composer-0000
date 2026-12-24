@@ -61,3 +61,5 @@
 - pkg:composer/alibabacloud/dds-20151201@9.4.2
 - pkg:composer/alibabacloud/dds-20151201@9.5.0
 - pkg:composer/alibabacloud/dds-20151201@9.6.0
+- pkg:composer/alibabacloud/dds-20151201@9.7.0
+- pkg:composer/alibabacloud/dds-20151201@9.7.1
