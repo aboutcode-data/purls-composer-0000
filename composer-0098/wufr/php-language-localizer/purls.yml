@@ -10,3 +10,4 @@
 - pkg:composer/wufr/php-language-localizer@v1.5.2
 - pkg:composer/wufr/php-language-localizer@v1.6.0
 - pkg:composer/wufr/php-language-localizer@v2.0.0
+- pkg:composer/wufr/php-language-localizer@v2.0.1
