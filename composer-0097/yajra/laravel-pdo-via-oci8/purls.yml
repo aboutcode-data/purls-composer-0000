@@ -67,6 +67,7 @@
 - pkg:composer/yajra/laravel-pdo-via-oci8@v2.4.0
 - pkg:composer/yajra/laravel-pdo-via-oci8@v3.0.0
 - pkg:composer/yajra/laravel-pdo-via-oci8@v3.1.0
+- pkg:composer/yajra/laravel-pdo-via-oci8@v3.10.0
 - pkg:composer/yajra/laravel-pdo-via-oci8@v3.2.0
 - pkg:composer/yajra/laravel-pdo-via-oci8@v3.2.1
 - pkg:composer/yajra/laravel-pdo-via-oci8@v3.2.2

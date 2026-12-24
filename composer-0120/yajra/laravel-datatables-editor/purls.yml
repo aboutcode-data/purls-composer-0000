@@ -59,3 +59,4 @@
 - pkg:composer/yajra/laravel-datatables-editor@v12.3.0
 - pkg:composer/yajra/laravel-datatables-editor@v13.0.0
 - pkg:composer/yajra/laravel-datatables-editor@v13.0.1
+- pkg:composer/yajra/laravel-datatables-editor@v13.1.0
