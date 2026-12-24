@@ -70,3 +70,5 @@
 - pkg:composer/alibabacloud/green-20220302@3.6.8
 - pkg:composer/alibabacloud/green-20220302@3.6.9
 - pkg:composer/alibabacloud/green-20220302@3.7.0
+- pkg:composer/alibabacloud/green-20220302@3.7.1
+- pkg:composer/alibabacloud/green-20220302@3.7.2
