@@ -29,3 +29,4 @@
 - pkg:composer/zing/laravel-like@3.3.0
 - pkg:composer/zing/laravel-like@3.4.0
 - pkg:composer/zing/laravel-like@3.5.0
+- pkg:composer/zing/laravel-like@4.0.0
