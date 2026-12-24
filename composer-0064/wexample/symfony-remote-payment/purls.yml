@@ -16,3 +16,4 @@
 - pkg:composer/wexample/symfony-remote-payment@3.0.8
 - pkg:composer/wexample/symfony-remote-payment@3.0.9
 - pkg:composer/wexample/symfony-remote-payment@4.0.0
+- pkg:composer/wexample/symfony-remote-payment@4.0.1

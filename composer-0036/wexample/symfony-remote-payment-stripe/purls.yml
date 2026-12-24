@@ -17,3 +17,4 @@
 - pkg:composer/wexample/symfony-remote-payment-stripe@4.0.8
 - pkg:composer/wexample/symfony-remote-payment-stripe@4.0.9
 - pkg:composer/wexample/symfony-remote-payment-stripe@5.0.0
+- pkg:composer/wexample/symfony-remote-payment-stripe@5.0.1

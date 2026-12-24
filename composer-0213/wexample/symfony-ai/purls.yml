@@ -12,6 +12,7 @@
 - pkg:composer/wexample/symfony-ai@13.0.0
 - pkg:composer/wexample/symfony-ai@13.0.1
 - pkg:composer/wexample/symfony-ai@13.0.10
+- pkg:composer/wexample/symfony-ai@13.0.11
 - pkg:composer/wexample/symfony-ai@13.0.2
 - pkg:composer/wexample/symfony-ai@13.0.3
 - pkg:composer/wexample/symfony-ai@13.0.4

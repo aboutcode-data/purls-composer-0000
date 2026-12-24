@@ -22,3 +22,4 @@
 - pkg:composer/wexample/symfony-filestate@5.1.5
 - pkg:composer/wexample/symfony-filestate@5.2.0
 - pkg:composer/wexample/symfony-filestate@5.2.1
+- pkg:composer/wexample/symfony-filestate@5.2.2
