@@ -3,3 +3,4 @@
 - pkg:composer/yokai/doctrine-value-object@v0.0.3
 - pkg:composer/yokai/doctrine-value-object@v0.1.0
 - pkg:composer/yokai/doctrine-value-object@v0.2.0
+- pkg:composer/yokai/doctrine-value-object@v0.3.0
