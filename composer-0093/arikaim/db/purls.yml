@@ -150,7 +150,17 @@
 - pkg:composer/arikaim/db@1.6.53
 - pkg:composer/arikaim/db@1.6.54
 - pkg:composer/arikaim/db@1.6.55
+- pkg:composer/arikaim/db@1.6.56
+- pkg:composer/arikaim/db@1.6.57
+- pkg:composer/arikaim/db@1.6.58
+- pkg:composer/arikaim/db@1.6.59
 - pkg:composer/arikaim/db@1.6.6
 - pkg:composer/arikaim/db@1.6.7
+- pkg:composer/arikaim/db@1.6.70
+- pkg:composer/arikaim/db@1.6.71
+- pkg:composer/arikaim/db@1.6.72
+- pkg:composer/arikaim/db@1.6.73
+- pkg:composer/arikaim/db@1.6.74
+- pkg:composer/arikaim/db@1.6.75
 - pkg:composer/arikaim/db@1.6.8
 - pkg:composer/arikaim/db@1.6.9
