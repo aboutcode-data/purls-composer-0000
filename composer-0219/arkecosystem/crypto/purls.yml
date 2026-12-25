@@ -24,3 +24,4 @@
 - pkg:composer/arkecosystem/crypto@1.9.0
 - pkg:composer/arkecosystem/crypto@2.0.0
 - pkg:composer/arkecosystem/crypto@2.1.0
+- pkg:composer/arkecosystem/crypto@3.0.0
