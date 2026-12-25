@@ -8,3 +8,5 @@
 - pkg:composer/alma/magento2-graphql@0.2.6
 - pkg:composer/alma/magento2-graphql@0.3.0
 - pkg:composer/alma/magento2-graphql@0.3.1
+- pkg:composer/alma/magento2-graphql@0.3.2
+- pkg:composer/alma/magento2-graphql@0.3.3
