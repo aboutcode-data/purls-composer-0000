@@ -5,3 +5,4 @@
 - pkg:composer/albertwill/yii2-rabbitmq@v3.0.0
 - pkg:composer/albertwill/yii2-rabbitmq@v3.0.1
 - pkg:composer/albertwill/yii2-rabbitmq@v3.0.2
+- pkg:composer/albertwill/yii2-rabbitmq@v3.0.3
