@@ -396,3 +396,6 @@
 - pkg:composer/ayesh/geo-ip-database@v1.1.20261122
 - pkg:composer/ayesh/geo-ip-database@v1.1.20261129
 - pkg:composer/ayesh/geo-ip-database@v1.1.20261201
+- pkg:composer/ayesh/geo-ip-database@v1.1.20261208
+- pkg:composer/ayesh/geo-ip-database@v1.1.20261216
+- pkg:composer/ayesh/geo-ip-database@v1.1.20261222
