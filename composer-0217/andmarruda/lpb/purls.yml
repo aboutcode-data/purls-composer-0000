@@ -1,5 +1,10 @@
 - pkg:composer/andmarruda/lpb@0.0.1
+- pkg:composer/andmarruda/lpb@v0.1.1-beta.10
 - pkg:composer/andmarruda/lpb@v0.1.1-beta.2
 - pkg:composer/andmarruda/lpb@v0.1.1-beta.3
 - pkg:composer/andmarruda/lpb@v0.1.1-beta.4
 - pkg:composer/andmarruda/lpb@v0.1.1-beta.5
+- pkg:composer/andmarruda/lpb@v0.1.1-beta.6
+- pkg:composer/andmarruda/lpb@v0.1.1-beta.7
+- pkg:composer/andmarruda/lpb@v0.1.1-beta.8
+- pkg:composer/andmarruda/lpb@v0.1.1-beta.9

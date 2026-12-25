@@ -30,3 +30,7 @@
 - pkg:composer/andmemasin/yii2-emails-validator@2.4.1
 - pkg:composer/andmemasin/yii2-emails-validator@2.4.2
 - pkg:composer/andmemasin/yii2-emails-validator@2.5.0
+- pkg:composer/andmemasin/yii2-emails-validator@2.5.1
+- pkg:composer/andmemasin/yii2-emails-validator@3.0.0
+- pkg:composer/andmemasin/yii2-emails-validator@3.0.1
+- pkg:composer/andmemasin/yii2-emails-validator@3.1.0
