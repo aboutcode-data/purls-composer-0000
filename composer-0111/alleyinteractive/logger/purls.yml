@@ -25,3 +25,5 @@
 - pkg:composer/alleyinteractive/logger@v2.6.2
 - pkg:composer/alleyinteractive/logger@v2.6.3
 - pkg:composer/alleyinteractive/logger@v2.6.4
+- pkg:composer/alleyinteractive/logger@v2.7.0
+- pkg:composer/alleyinteractive/logger@v2.7.1
