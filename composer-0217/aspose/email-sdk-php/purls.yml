@@ -1,4 +1,12 @@
 - pkg:composer/aspose/email-sdk-php@19.11.0
 - pkg:composer/aspose/email-sdk-php@19.12.0
 - pkg:composer/aspose/email-sdk-php@20.1.0
+- pkg:composer/aspose/email-sdk-php@20.10.0
+- pkg:composer/aspose/email-sdk-php@20.12.0
 - pkg:composer/aspose/email-sdk-php@20.2.0
+- pkg:composer/aspose/email-sdk-php@20.3.0
+- pkg:composer/aspose/email-sdk-php@20.5.0
+- pkg:composer/aspose/email-sdk-php@20.7.0
+- pkg:composer/aspose/email-sdk-php@20.9.0
+- pkg:composer/aspose/email-sdk-php@21.4.0
+- pkg:composer/aspose/email-sdk-php@21.9.0
