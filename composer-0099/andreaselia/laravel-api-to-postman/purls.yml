@@ -42,3 +42,6 @@
 - pkg:composer/andreaselia/laravel-api-to-postman@v2.1.0
 - pkg:composer/andreaselia/laravel-api-to-postman@v2.2.0
 - pkg:composer/andreaselia/laravel-api-to-postman@v2.3.0
+- pkg:composer/andreaselia/laravel-api-to-postman@v3.0.0
+- pkg:composer/andreaselia/laravel-api-to-postman@v4.0.0
+- pkg:composer/andreaselia/laravel-api-to-postman@v4.0.1
