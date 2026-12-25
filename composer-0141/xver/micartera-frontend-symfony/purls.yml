@@ -30,3 +30,4 @@
 - pkg:composer/xver/micartera-frontend-symfony@5.1.4
 - pkg:composer/xver/micartera-frontend-symfony@5.1.6
 - pkg:composer/xver/micartera-frontend-symfony@5.1.7
+- pkg:composer/xver/micartera-frontend-symfony@5.1.8

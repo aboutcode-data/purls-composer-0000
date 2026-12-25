@@ -25,3 +25,4 @@
 - pkg:composer/xver/php-auth-core@3.0.6
 - pkg:composer/xver/php-auth-core@3.0.7
 - pkg:composer/xver/php-auth-core@3.0.8
+- pkg:composer/xver/php-auth-core@3.0.9
