@@ -18,3 +18,4 @@
 - pkg:composer/1tomany/storage-bundle@v3.1.1
 - pkg:composer/1tomany/storage-bundle@v3.1.2
 - pkg:composer/1tomany/storage-bundle@v4.0.0
+- pkg:composer/1tomany/storage-bundle@v5.0.0
