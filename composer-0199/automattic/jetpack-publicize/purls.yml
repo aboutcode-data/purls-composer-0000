@@ -274,3 +274,9 @@
 - pkg:composer/automattic/jetpack-publicize@v0.90.0
 - pkg:composer/automattic/jetpack-publicize@v0.90.1
 - pkg:composer/automattic/jetpack-publicize@v0.91.0
+- pkg:composer/automattic/jetpack-publicize@v0.91.1
+- pkg:composer/automattic/jetpack-publicize@v0.91.2
+- pkg:composer/automattic/jetpack-publicize@v0.91.3
+- pkg:composer/automattic/jetpack-publicize@v0.91.4
+- pkg:composer/automattic/jetpack-publicize@v0.91.5
+- pkg:composer/automattic/jetpack-publicize@v0.91.6
