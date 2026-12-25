@@ -36,6 +36,9 @@
 - pkg:composer/automattic/jetpack-newsletter@v0.19.1
 - pkg:composer/automattic/jetpack-newsletter@v0.19.2
 - pkg:composer/automattic/jetpack-newsletter@v0.2.0
+- pkg:composer/automattic/jetpack-newsletter@v0.20.0
+- pkg:composer/automattic/jetpack-newsletter@v0.21.0
+- pkg:composer/automattic/jetpack-newsletter@v0.21.1
 - pkg:composer/automattic/jetpack-newsletter@v0.3.0
 - pkg:composer/automattic/jetpack-newsletter@v0.3.1
 - pkg:composer/automattic/jetpack-newsletter@v0.3.2
