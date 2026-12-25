@@ -154,3 +154,6 @@
 - pkg:composer/appwrite/server-ce@2.7.3
 - pkg:composer/appwrite/server-ce@2.7.4
 - pkg:composer/appwrite/server-ce@2.7.5
+- pkg:composer/appwrite/server-ce@2.8.0
+- pkg:composer/appwrite/server-ce@2.8.1
+- pkg:composer/appwrite/server-ce@2.8.2
