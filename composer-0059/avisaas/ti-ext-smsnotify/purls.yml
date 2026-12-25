@@ -2,6 +2,8 @@
 - pkg:composer/avisaas/ti-ext-smsnotify@4.0.0-p1
 - pkg:composer/avisaas/ti-ext-smsnotify@v4.0.1
 - pkg:composer/avisaas/ti-ext-smsnotify@v4.0.1-p1
+- pkg:composer/avisaas/ti-ext-smsnotify@v4.0.10
+- pkg:composer/avisaas/ti-ext-smsnotify@v4.0.11
 - pkg:composer/avisaas/ti-ext-smsnotify@v4.0.2
 - pkg:composer/avisaas/ti-ext-smsnotify@v4.0.2-p1
 - pkg:composer/avisaas/ti-ext-smsnotify@v4.0.3
