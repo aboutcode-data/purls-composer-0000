@@ -28,3 +28,7 @@
 - pkg:composer/anzusystems/auth-bundle@5.2.1
 - pkg:composer/anzusystems/auth-bundle@6.0.0
 - pkg:composer/anzusystems/auth-bundle@6.1.0
+- pkg:composer/anzusystems/auth-bundle@7.0.0
+- pkg:composer/anzusystems/auth-bundle@7.1.0
+- pkg:composer/anzusystems/auth-bundle@7.1.1
+- pkg:composer/anzusystems/auth-bundle@8.0.0
