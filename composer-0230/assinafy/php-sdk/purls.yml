@@ -27,3 +27,9 @@
 - pkg:composer/assinafy/php-sdk@v2.9.2
 - pkg:composer/assinafy/php-sdk@v3.0.0
 - pkg:composer/assinafy/php-sdk@v3.0.1
+- pkg:composer/assinafy/php-sdk@v3.1.0
+- pkg:composer/assinafy/php-sdk@v3.2.0
+- pkg:composer/assinafy/php-sdk@v3.3.0
+- pkg:composer/assinafy/php-sdk@v3.4.0
+- pkg:composer/assinafy/php-sdk@v3.5.0
+- pkg:composer/assinafy/php-sdk@v3.6.0
