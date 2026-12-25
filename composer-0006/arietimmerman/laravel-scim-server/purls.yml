@@ -68,3 +68,5 @@
 - pkg:composer/arietimmerman/laravel-scim-server@v1.5.1
 - pkg:composer/arietimmerman/laravel-scim-server@v1.5.2
 - pkg:composer/arietimmerman/laravel-scim-server@v1.5.3
+- pkg:composer/arietimmerman/laravel-scim-server@v1.6.0
+- pkg:composer/arietimmerman/laravel-scim-server@v1.7.0
