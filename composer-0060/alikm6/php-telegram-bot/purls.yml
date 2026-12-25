@@ -5,3 +5,7 @@
 - pkg:composer/alikm6/php-telegram-bot@v1.3.72
 - pkg:composer/alikm6/php-telegram-bot@v1.4.101
 - pkg:composer/alikm6/php-telegram-bot@v1.4.74
+- pkg:composer/alikm6/php-telegram-bot@v1.5.105
+- pkg:composer/alikm6/php-telegram-bot@v1.6.105
+- pkg:composer/alikm6/php-telegram-bot@v2.0.0
+- pkg:composer/alikm6/php-telegram-bot@v2.1.0
