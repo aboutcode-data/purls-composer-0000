@@ -25,4 +25,6 @@
 - pkg:composer/devlab-studio/laravel-mailer@1.0.9
 - pkg:composer/devlab-studio/laravel-mailer@10.0.26
 - pkg:composer/devlab-studio/laravel-mailer@10.0.27
+- pkg:composer/devlab-studio/laravel-mailer@10.0.28
+- pkg:composer/devlab-studio/laravel-mailer@10.0.29
 - pkg:composer/devlab-studio/laravel-mailer@v1.0.17
