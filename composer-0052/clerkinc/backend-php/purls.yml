@@ -13,3 +13,4 @@
 - pkg:composer/clerkinc/backend-php@v2.0.0
 - pkg:composer/clerkinc/backend-php@v2.0.1
 - pkg:composer/clerkinc/backend-php@v3.0.0
+- pkg:composer/clerkinc/backend-php@v3.1.0
