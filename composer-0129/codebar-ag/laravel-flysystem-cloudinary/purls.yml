@@ -34,6 +34,11 @@
 - pkg:composer/codebar-ag/laravel-flysystem-cloudinary@v13.0.0
 - pkg:composer/codebar-ag/laravel-flysystem-cloudinary@v13.1.0
 - pkg:composer/codebar-ag/laravel-flysystem-cloudinary@v13.2.0
+- pkg:composer/codebar-ag/laravel-flysystem-cloudinary@v13.3.0
+- pkg:composer/codebar-ag/laravel-flysystem-cloudinary@v13.4.0
+- pkg:composer/codebar-ag/laravel-flysystem-cloudinary@v13.5.0
+- pkg:composer/codebar-ag/laravel-flysystem-cloudinary@v14.0.0
+- pkg:composer/codebar-ag/laravel-flysystem-cloudinary@v14.1.0
 - pkg:composer/codebar-ag/laravel-flysystem-cloudinary@v3.1.0
 - pkg:composer/codebar-ag/laravel-flysystem-cloudinary@v4.0
 - pkg:composer/codebar-ag/laravel-flysystem-cloudinary@v4.1

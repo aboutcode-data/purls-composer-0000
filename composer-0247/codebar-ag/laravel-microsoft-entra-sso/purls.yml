@@ -12,6 +12,7 @@
 - pkg:composer/codebar-ag/laravel-microsoft-entra-sso@v13.14.0
 - pkg:composer/codebar-ag/laravel-microsoft-entra-sso@v13.15.0
 - pkg:composer/codebar-ag/laravel-microsoft-entra-sso@v13.16.0
+- pkg:composer/codebar-ag/laravel-microsoft-entra-sso@v13.17.0
 - pkg:composer/codebar-ag/laravel-microsoft-entra-sso@v13.2.0
 - pkg:composer/codebar-ag/laravel-microsoft-entra-sso@v13.3.0
 - pkg:composer/codebar-ag/laravel-microsoft-entra-sso@v13.4.0
@@ -20,3 +21,9 @@
 - pkg:composer/codebar-ag/laravel-microsoft-entra-sso@v13.7.0
 - pkg:composer/codebar-ag/laravel-microsoft-entra-sso@v13.8.0
 - pkg:composer/codebar-ag/laravel-microsoft-entra-sso@v13.9.0
+- pkg:composer/codebar-ag/laravel-microsoft-entra-sso@v14.0.0
+- pkg:composer/codebar-ag/laravel-microsoft-entra-sso@v14.1.0
+- pkg:composer/codebar-ag/laravel-microsoft-entra-sso@v14.2.0
+- pkg:composer/codebar-ag/laravel-microsoft-entra-sso@v15.0.0
+- pkg:composer/codebar-ag/laravel-microsoft-entra-sso@v15.0.1
+- pkg:composer/codebar-ag/laravel-microsoft-entra-sso@v15.1.0
