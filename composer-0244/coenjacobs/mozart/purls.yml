@@ -35,7 +35,9 @@
 - pkg:composer/coenjacobs/mozart@1.1.4
 - pkg:composer/coenjacobs/mozart@1.1.5
 - pkg:composer/coenjacobs/mozart@1.1.6
+- pkg:composer/coenjacobs/mozart@1.1.7
 - pkg:composer/coenjacobs/mozart@1.2.0
 - pkg:composer/coenjacobs/mozart@1.2.1
 - pkg:composer/coenjacobs/mozart@1.2.2
 - pkg:composer/coenjacobs/mozart@1.2.3
+- pkg:composer/coenjacobs/mozart@1.2.4
