@@ -16,3 +16,11 @@
 - pkg:composer/browser-grpc/grpc-dc@v0.49.1
 - pkg:composer/browser-grpc/grpc-dc@v0.50.0
 - pkg:composer/browser-grpc/grpc-dc@v0.51.0
+- pkg:composer/browser-grpc/grpc-dc@v0.52.0
+- pkg:composer/browser-grpc/grpc-dc@v0.53.0
+- pkg:composer/browser-grpc/grpc-dc@v0.54.0
+- pkg:composer/browser-grpc/grpc-dc@v0.56.0
+- pkg:composer/browser-grpc/grpc-dc@v0.56.1
+- pkg:composer/browser-grpc/grpc-dc@v0.57.0
+- pkg:composer/browser-grpc/grpc-dc@v0.58.0
+- pkg:composer/browser-grpc/grpc-dc@v0.58.1
