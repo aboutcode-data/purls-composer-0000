@@ -11,3 +11,4 @@
 - pkg:composer/blitz-php/filesystem@1.2.5
 - pkg:composer/blitz-php/filesystem@1.2.6
 - pkg:composer/blitz-php/filesystem@1.2.7
+- pkg:composer/blitz-php/filesystem@1.2.8
