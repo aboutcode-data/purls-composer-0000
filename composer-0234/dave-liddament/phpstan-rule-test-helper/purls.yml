@@ -4,3 +4,4 @@
 - pkg:composer/dave-liddament/phpstan-rule-test-helper@0.4.0
 - pkg:composer/dave-liddament/phpstan-rule-test-helper@0.5.0
 - pkg:composer/dave-liddament/phpstan-rule-test-helper@0.6.0
+- pkg:composer/dave-liddament/phpstan-rule-test-helper@0.7.0
