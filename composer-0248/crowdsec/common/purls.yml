@@ -13,3 +13,4 @@
 - pkg:composer/crowdsec/common@v2.4.0
 - pkg:composer/crowdsec/common@v3.0.0
 - pkg:composer/crowdsec/common@v3.0.1
+- pkg:composer/crowdsec/common@v3.1.0
