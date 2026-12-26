@@ -15,6 +15,7 @@
 - pkg:composer/contextualcode/ezplatform-aws-s3-adapter@5.3.3
 - pkg:composer/contextualcode/ezplatform-aws-s3-adapter@5.3.4
 - pkg:composer/contextualcode/ezplatform-aws-s3-adapter@5.3.5
+- pkg:composer/contextualcode/ezplatform-aws-s3-adapter@5.3.6
 - pkg:composer/contextualcode/ezplatform-aws-s3-adapter@v1.0.0
 - pkg:composer/contextualcode/ezplatform-aws-s3-adapter@v1.0.1
 - pkg:composer/contextualcode/ezplatform-aws-s3-adapter@v1.0.2
