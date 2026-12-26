@@ -6,11 +6,7 @@
 - pkg:composer/directmailteam/direct-mail@5.2.2
 - pkg:composer/directmailteam/direct-mail@5.2.3
 - pkg:composer/directmailteam/direct-mail@5.2.4
-- pkg:composer/directmailteam/direct-mail@6.0.0
-- pkg:composer/directmailteam/direct-mail@6.0.1
-- pkg:composer/directmailteam/direct-mail@6.0.2
 - pkg:composer/directmailteam/direct-mail@6.0.4
-- pkg:composer/directmailteam/direct-mail@7.0.0
 - pkg:composer/directmailteam/direct-mail@9.0.0
 - pkg:composer/directmailteam/direct-mail@9.0.1
 - pkg:composer/directmailteam/direct-mail@9.0.2
@@ -26,7 +22,6 @@
 - pkg:composer/directmailteam/direct-mail@9.5.1
 - pkg:composer/directmailteam/direct-mail@9.5.2
 - pkg:composer/directmailteam/direct-mail@v5.1.1
-- pkg:composer/directmailteam/direct-mail@v7.0.1
 - pkg:composer/directmailteam/direct-mail@v7.0.2
 - pkg:composer/directmailteam/direct-mail@v7.0.3
 - pkg:composer/directmailteam/direct-mail@v8.0.0-alpha
