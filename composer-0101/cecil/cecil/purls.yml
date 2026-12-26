@@ -1214,6 +1214,15 @@
 - pkg:composer/cecil/cecil@9.33.0
 - pkg:composer/cecil/cecil@9.34.0
 - pkg:composer/cecil/cecil@9.35.0
+- pkg:composer/cecil/cecil@9.35.1
+- pkg:composer/cecil/cecil@9.36.0
+- pkg:composer/cecil/cecil@9.36.1
+- pkg:composer/cecil/cecil@9.36.2
+- pkg:composer/cecil/cecil@9.37.0
+- pkg:composer/cecil/cecil@9.38.0
+- pkg:composer/cecil/cecil@9.38.1
+- pkg:composer/cecil/cecil@9.38.2
+- pkg:composer/cecil/cecil@9.39.0
 - pkg:composer/cecil/cecil@9.4.0
 - pkg:composer/cecil/cecil@9.4.1
 - pkg:composer/cecil/cecil@9.4.2
