@@ -5,3 +5,4 @@
 - pkg:composer/cybex/laravel-transmorpher-client@v0.5.0
 - pkg:composer/cybex/laravel-transmorpher-client@v0.5.1
 - pkg:composer/cybex/laravel-transmorpher-client@v0.6.0
+- pkg:composer/cybex/laravel-transmorpher-client@v0.7.0

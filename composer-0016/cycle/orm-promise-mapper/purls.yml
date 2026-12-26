@@ -3,3 +3,4 @@
 - pkg:composer/cycle/orm-promise-mapper@1.0.2
 - pkg:composer/cycle/orm-promise-mapper@1.1.0
 - pkg:composer/cycle/orm-promise-mapper@2.0.0
+- pkg:composer/cycle/orm-promise-mapper@2.1.0
