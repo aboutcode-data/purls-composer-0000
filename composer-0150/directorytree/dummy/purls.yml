@@ -10,3 +10,4 @@
 - pkg:composer/directorytree/dummy@v1.6.1
 - pkg:composer/directorytree/dummy@v2.0.0
 - pkg:composer/directorytree/dummy@v2.0.1
+- pkg:composer/directorytree/dummy@v2.0.2
