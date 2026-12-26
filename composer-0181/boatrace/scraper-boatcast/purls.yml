@@ -1,3 +1,5 @@
 - pkg:composer/boatrace/scraper-boatcast@0.1.0
 - pkg:composer/boatrace/scraper-boatcast@0.2.0
 - pkg:composer/boatrace/scraper-boatcast@0.3.0
+- pkg:composer/boatrace/scraper-boatcast@0.4.0
+- pkg:composer/boatrace/scraper-boatcast@0.4.1
