@@ -21,3 +21,4 @@
 - pkg:composer/causal/cloudflare@2.6.3
 - pkg:composer/causal/cloudflare@2.6.4
 - pkg:composer/causal/cloudflare@2.7.0
+- pkg:composer/causal/cloudflare@2.8.0
