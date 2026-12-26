@@ -369,6 +369,8 @@
 - pkg:composer/civicrm/civicrm-packages@6.20.4
 - pkg:composer/civicrm/civicrm-packages@6.21.0
 - pkg:composer/civicrm/civicrm-packages@6.21.1
+- pkg:composer/civicrm/civicrm-packages@6.21.2
+- pkg:composer/civicrm/civicrm-packages@6.21.3
 - pkg:composer/civicrm/civicrm-packages@6.3.0
 - pkg:composer/civicrm/civicrm-packages@6.3.1
 - pkg:composer/civicrm/civicrm-packages@6.3.2
