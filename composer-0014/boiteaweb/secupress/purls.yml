@@ -24,11 +24,8 @@
 - pkg:composer/boiteaweb/secupress@v1.2.7
 - pkg:composer/boiteaweb/secupress@v1.3
 - pkg:composer/boiteaweb/secupress@v1.3.1
-- pkg:composer/boiteaweb/secupress@v1.3.2
-- pkg:composer/boiteaweb/secupress@v1.3.3
 - pkg:composer/boiteaweb/secupress@v1.4
 - pkg:composer/boiteaweb/secupress@v1.4.1
-- pkg:composer/boiteaweb/secupress@v1.4.11
 - pkg:composer/boiteaweb/secupress@v1.4.2
 - pkg:composer/boiteaweb/secupress@v1.4.3
 - pkg:composer/boiteaweb/secupress@v1.4.4
@@ -36,4 +33,3 @@
 - pkg:composer/boiteaweb/secupress@v1.4.5.1
 - pkg:composer/boiteaweb/secupress@v1.4.6
 - pkg:composer/boiteaweb/secupress@v1.4.8.1
-- pkg:composer/boiteaweb/secupress@v2.1.3
