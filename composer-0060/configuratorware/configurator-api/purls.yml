@@ -533,6 +533,9 @@
 - pkg:composer/configuratorware/configurator-api@1.58.0
 - pkg:composer/configuratorware/configurator-api@1.58.1
 - pkg:composer/configuratorware/configurator-api@1.58.10
+- pkg:composer/configuratorware/configurator-api@1.58.11
+- pkg:composer/configuratorware/configurator-api@1.58.12
+- pkg:composer/configuratorware/configurator-api@1.58.13
 - pkg:composer/configuratorware/configurator-api@1.58.2
 - pkg:composer/configuratorware/configurator-api@1.58.3
 - pkg:composer/configuratorware/configurator-api@1.58.4
