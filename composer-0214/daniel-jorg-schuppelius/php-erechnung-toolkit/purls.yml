@@ -45,6 +45,12 @@
 - pkg:composer/daniel-jorg-schuppelius/php-erechnung-toolkit@v0.24.0
 - pkg:composer/daniel-jorg-schuppelius/php-erechnung-toolkit@v0.24.1
 - pkg:composer/daniel-jorg-schuppelius/php-erechnung-toolkit@v0.24.1.1
+- pkg:composer/daniel-jorg-schuppelius/php-erechnung-toolkit@v0.25.0
+- pkg:composer/daniel-jorg-schuppelius/php-erechnung-toolkit@v0.25.1
+- pkg:composer/daniel-jorg-schuppelius/php-erechnung-toolkit@v0.26.0
+- pkg:composer/daniel-jorg-schuppelius/php-erechnung-toolkit@v0.26.1
+- pkg:composer/daniel-jorg-schuppelius/php-erechnung-toolkit@v0.27.0
+- pkg:composer/daniel-jorg-schuppelius/php-erechnung-toolkit@v0.28.0
 - pkg:composer/daniel-jorg-schuppelius/php-erechnung-toolkit@v0.3
 - pkg:composer/daniel-jorg-schuppelius/php-erechnung-toolkit@v0.3.1
 - pkg:composer/daniel-jorg-schuppelius/php-erechnung-toolkit@v0.4
