@@ -25,6 +25,8 @@
 - pkg:composer/byteplus_sdk/byteplus-sdk-php@v1.0.31
 - pkg:composer/byteplus_sdk/byteplus-sdk-php@v1.0.32
 - pkg:composer/byteplus_sdk/byteplus-sdk-php@v1.0.33
+- pkg:composer/byteplus_sdk/byteplus-sdk-php@v1.0.34
+- pkg:composer/byteplus_sdk/byteplus-sdk-php@v1.0.35
 - pkg:composer/byteplus_sdk/byteplus-sdk-php@v1.0.4
 - pkg:composer/byteplus_sdk/byteplus-sdk-php@v1.0.5
 - pkg:composer/byteplus_sdk/byteplus-sdk-php@v1.0.6
