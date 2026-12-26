@@ -77,3 +77,4 @@
 - pkg:composer/cakephp/authentication@4.1.1
 - pkg:composer/cakephp/authentication@4.2.0
 - pkg:composer/cakephp/authentication@4.2.1
+- pkg:composer/cakephp/authentication@4.2.2
