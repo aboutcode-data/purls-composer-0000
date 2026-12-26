@@ -4,3 +4,9 @@
 - pkg:composer/cytec/zend3-cache-predis@0.0.4
 - pkg:composer/cytec/zend3-cache-predis@0.0.5
 - pkg:composer/cytec/zend3-cache-predis@0.0.6
+- pkg:composer/cytec/zend3-cache-predis@0.1.0
+- pkg:composer/cytec/zend3-cache-predis@0.1.1
+- pkg:composer/cytec/zend3-cache-predis@0.1.2
+- pkg:composer/cytec/zend3-cache-predis@1.0.0
+- pkg:composer/cytec/zend3-cache-predis@1.0.1
+- pkg:composer/cytec/zend3-cache-predis@2.0.0
