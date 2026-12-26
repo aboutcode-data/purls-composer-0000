@@ -463,6 +463,8 @@
 - pkg:composer/c975l/site-bundle@v8.50.4
 - pkg:composer/c975l/site-bundle@v8.50.5
 - pkg:composer/c975l/site-bundle@v8.51.0
+- pkg:composer/c975l/site-bundle@v8.51.1
+- pkg:composer/c975l/site-bundle@v8.51.2
 - pkg:composer/c975l/site-bundle@v8.6.0
 - pkg:composer/c975l/site-bundle@v8.6.1
 - pkg:composer/c975l/site-bundle@v8.7.0
