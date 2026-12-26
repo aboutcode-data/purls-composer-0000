@@ -29,6 +29,9 @@
 - pkg:composer/bitandblack/contact-form@2.6.1
 - pkg:composer/bitandblack/contact-form@2.7.0
 - pkg:composer/bitandblack/contact-form@2.7.1
+- pkg:composer/bitandblack/contact-form@2.7.2
+- pkg:composer/bitandblack/contact-form@2.7.3
+- pkg:composer/bitandblack/contact-form@2.7.4
 - pkg:composer/bitandblack/contact-form@3.0.0
 - pkg:composer/bitandblack/contact-form@3.1.0
 - pkg:composer/bitandblack/contact-form@3.1.1
@@ -37,3 +40,5 @@
 - pkg:composer/bitandblack/contact-form@3.3.1
 - pkg:composer/bitandblack/contact-form@3.4.0
 - pkg:composer/bitandblack/contact-form@3.5.0
+- pkg:composer/bitandblack/contact-form@3.5.1
+- pkg:composer/bitandblack/contact-form@3.5.2
