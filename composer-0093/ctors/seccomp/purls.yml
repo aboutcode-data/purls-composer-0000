@@ -1,0 +1,3 @@
+- pkg:composer/ctors/seccomp@1.0.0
+- pkg:composer/ctors/seccomp@2.0.0
+- pkg:composer/ctors/seccomp@2.0.1
