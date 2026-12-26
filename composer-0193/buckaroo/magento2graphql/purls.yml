@@ -1,3 +1,4 @@
 - pkg:composer/buckaroo/magento2graphql@1.0.0
 - pkg:composer/buckaroo/magento2graphql@1.1.0
 - pkg:composer/buckaroo/magento2graphql@1.1.1
+- pkg:composer/buckaroo/magento2graphql@2.0.0
