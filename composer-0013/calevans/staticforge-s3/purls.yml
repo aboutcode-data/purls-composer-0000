@@ -3,3 +3,7 @@
 - pkg:composer/calevans/staticforge-s3@1.0.2
 - pkg:composer/calevans/staticforge-s3@1.0.3
 - pkg:composer/calevans/staticforge-s3@1.1.0
+- pkg:composer/calevans/staticforge-s3@3.4.0
+- pkg:composer/calevans/staticforge-s3@3.5.0
+- pkg:composer/calevans/staticforge-s3@3.5.1
+- pkg:composer/calevans/staticforge-s3@3.5.2
