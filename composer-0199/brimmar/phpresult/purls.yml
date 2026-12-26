@@ -19,3 +19,5 @@
 - pkg:composer/brimmar/phpresult@v3.0.8
 - pkg:composer/brimmar/phpresult@v3.0.9
 - pkg:composer/brimmar/phpresult@v4.0.0
+- pkg:composer/brimmar/phpresult@v4.0.1
+- pkg:composer/brimmar/phpresult@v4.0.2
