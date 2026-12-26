@@ -1,3 +1,4 @@
 - pkg:composer/componenta/auth-remember-me@v1.0.0
 - pkg:composer/componenta/auth-remember-me@v2.0.0
 - pkg:composer/componenta/auth-remember-me@v3.0.0
+- pkg:composer/componenta/auth-remember-me@v4.0.0

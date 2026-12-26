@@ -8,3 +8,4 @@
 - pkg:composer/componenta/auth@v2.1.0
 - pkg:composer/componenta/auth@v3.0.0
 - pkg:composer/componenta/auth@v4.0.0
+- pkg:composer/componenta/auth@v5.0.0
