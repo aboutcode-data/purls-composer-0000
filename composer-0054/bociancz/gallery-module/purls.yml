@@ -1,4 +1,5 @@
 - pkg:composer/bociancz/gallery-module@v13.0
+- pkg:composer/bociancz/gallery-module@v13.1
 - pkg:composer/bociancz/gallery-module@v3.0.0
 - pkg:composer/bociancz/gallery-module@v3.0.1
 - pkg:composer/bociancz/gallery-module@v9.0
