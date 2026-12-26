@@ -23,3 +23,5 @@
 - pkg:composer/attributes-php/strictify@v1.5.1
 - pkg:composer/attributes-php/strictify@v1.6.0
 - pkg:composer/attributes-php/strictify@v1.7.0
+- pkg:composer/attributes-php/strictify@v1.8.0
+- pkg:composer/attributes-php/strictify@v1.9.0
