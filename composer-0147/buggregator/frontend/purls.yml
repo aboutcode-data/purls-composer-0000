@@ -23,3 +23,8 @@
 - pkg:composer/buggregator/frontend@1.44.0
 - pkg:composer/buggregator/frontend@1.45.0
 - pkg:composer/buggregator/frontend@1.45.1
+- pkg:composer/buggregator/frontend@1.46.0
+- pkg:composer/buggregator/frontend@1.47.0
+- pkg:composer/buggregator/frontend@1.48.0
+- pkg:composer/buggregator/frontend@1.49.0
+- pkg:composer/buggregator/frontend@1.50.0
