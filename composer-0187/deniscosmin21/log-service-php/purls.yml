@@ -1,3 +1,4 @@
+- pkg:composer/deniscosmin21/log-service-php@V3.0.0
 - pkg:composer/deniscosmin21/log-service-php@v1.0.0
 - pkg:composer/deniscosmin21/log-service-php@v1.1.0
 - pkg:composer/deniscosmin21/log-service-php@v1.1.1
@@ -23,3 +24,7 @@
 - pkg:composer/deniscosmin21/log-service-php@v2.0.2
 - pkg:composer/deniscosmin21/log-service-php@v2.0.3
 - pkg:composer/deniscosmin21/log-service-php@v2.0.4
+- pkg:composer/deniscosmin21/log-service-php@v3.0.1
+- pkg:composer/deniscosmin21/log-service-php@v3.0.2
+- pkg:composer/deniscosmin21/log-service-php@v3.0.3
+- pkg:composer/deniscosmin21/log-service-php@v3.0.4
