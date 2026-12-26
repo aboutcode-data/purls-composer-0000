@@ -1,4 +1,5 @@
 - pkg:composer/booosta/db_authenticator@v1.0.0
 - pkg:composer/booosta/db_authenticator@v1.0.1
+- pkg:composer/booosta/db_authenticator@v1.0.2
 - pkg:composer/booosta/db_authenticator@v4.0.2
 - pkg:composer/booosta/db_authenticator@v4.0.3
