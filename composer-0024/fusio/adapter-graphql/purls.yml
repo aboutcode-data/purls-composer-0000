@@ -12,3 +12,4 @@
 - pkg:composer/fusio/adapter-graphql@v6.0.5
 - pkg:composer/fusio/adapter-graphql@v6.1.0
 - pkg:composer/fusio/adapter-graphql@v6.2.0
+- pkg:composer/fusio/adapter-graphql@v6.2.1

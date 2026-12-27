@@ -5,3 +5,4 @@
 - pkg:composer/fusio/adapter-ldap@v6.0.2
 - pkg:composer/fusio/adapter-ldap@v6.1.0
 - pkg:composer/fusio/adapter-ldap@v6.2.0
+- pkg:composer/fusio/adapter-ldap@v6.2.1

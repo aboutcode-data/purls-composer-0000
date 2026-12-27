@@ -16,3 +16,5 @@
 - pkg:composer/fusio/adapter-aws@v6.0.4
 - pkg:composer/fusio/adapter-aws@v6.1.0
 - pkg:composer/fusio/adapter-aws@v6.2.0
+- pkg:composer/fusio/adapter-aws@v6.2.1
+- pkg:composer/fusio/adapter-aws@v6.2.2
