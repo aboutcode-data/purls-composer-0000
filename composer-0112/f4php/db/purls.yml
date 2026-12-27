@@ -40,6 +40,7 @@
 - pkg:composer/f4php/db@v0.4.11
 - pkg:composer/f4php/db@v0.4.12
 - pkg:composer/f4php/db@v0.4.13
+- pkg:composer/f4php/db@v0.4.14
 - pkg:composer/f4php/db@v0.4.2
 - pkg:composer/f4php/db@v0.4.3
 - pkg:composer/f4php/db@v0.4.4
