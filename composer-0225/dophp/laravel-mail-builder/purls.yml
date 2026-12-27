@@ -11,3 +11,4 @@
 - pkg:composer/dophp/laravel-mail-builder@v2.5.2
 - pkg:composer/dophp/laravel-mail-builder@v2.5.3
 - pkg:composer/dophp/laravel-mail-builder@v3.0.0
+- pkg:composer/dophp/laravel-mail-builder@v3.1.0
