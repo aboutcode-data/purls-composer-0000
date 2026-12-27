@@ -139,3 +139,7 @@
 - pkg:composer/emaia/laravel-hotwire@0.93.0
 - pkg:composer/emaia/laravel-hotwire@0.93.1
 - pkg:composer/emaia/laravel-hotwire@0.94.0
+- pkg:composer/emaia/laravel-hotwire@0.95.0
+- pkg:composer/emaia/laravel-hotwire@0.96.0
+- pkg:composer/emaia/laravel-hotwire@0.97.0
+- pkg:composer/emaia/laravel-hotwire@0.98.0
