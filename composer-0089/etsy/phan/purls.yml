@@ -196,6 +196,8 @@
 - pkg:composer/etsy/phan@6.0.7
 - pkg:composer/etsy/phan@6.0.8
 - pkg:composer/etsy/phan@6.0.9
+- pkg:composer/etsy/phan@6.1.0
+- pkg:composer/etsy/phan@6.1.1
 - pkg:composer/etsy/phan@v0.0.1
 - pkg:composer/etsy/phan@v0.0.10
 - pkg:composer/etsy/phan@v0.0.11
