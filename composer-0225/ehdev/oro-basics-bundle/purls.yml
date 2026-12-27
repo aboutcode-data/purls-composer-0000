@@ -34,3 +34,4 @@
 - pkg:composer/ehdev/oro-basics-bundle@5.1.2
 - pkg:composer/ehdev/oro-basics-bundle@6.0.0
 - pkg:composer/ehdev/oro-basics-bundle@7.0.0
+- pkg:composer/ehdev/oro-basics-bundle@7.0.1
