@@ -116,6 +116,7 @@
 - pkg:composer/elasticsearch/elasticsearch@v8.17.1
 - pkg:composer/elasticsearch/elasticsearch@v8.18.0
 - pkg:composer/elasticsearch/elasticsearch@v8.19.0
+- pkg:composer/elasticsearch/elasticsearch@v8.19.1
 - pkg:composer/elasticsearch/elasticsearch@v8.2.0
 - pkg:composer/elasticsearch/elasticsearch@v8.2.1
 - pkg:composer/elasticsearch/elasticsearch@v8.2.2
@@ -148,3 +149,4 @@
 - pkg:composer/elasticsearch/elasticsearch@v9.4.0
 - pkg:composer/elasticsearch/elasticsearch@v9.5.0
 - pkg:composer/elasticsearch/elasticsearch@v9.6.0
+- pkg:composer/elasticsearch/elasticsearch@v9.6.1
