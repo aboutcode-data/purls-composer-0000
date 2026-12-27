@@ -190,6 +190,8 @@
 - pkg:composer/dskripchenko/laravel-admin@v1.76.0
 - pkg:composer/dskripchenko/laravel-admin@v1.77.0
 - pkg:composer/dskripchenko/laravel-admin@v1.77.1
+- pkg:composer/dskripchenko/laravel-admin@v1.78.0
+- pkg:composer/dskripchenko/laravel-admin@v1.79.0
 - pkg:composer/dskripchenko/laravel-admin@v1.8.0
 - pkg:composer/dskripchenko/laravel-admin@v1.8.1
 - pkg:composer/dskripchenko/laravel-admin@v1.8.2
@@ -200,6 +202,9 @@
 - pkg:composer/dskripchenko/laravel-admin@v1.8.7
 - pkg:composer/dskripchenko/laravel-admin@v1.8.8
 - pkg:composer/dskripchenko/laravel-admin@v1.8.9
+- pkg:composer/dskripchenko/laravel-admin@v1.80.0
+- pkg:composer/dskripchenko/laravel-admin@v1.81.0
+- pkg:composer/dskripchenko/laravel-admin@v1.81.1
 - pkg:composer/dskripchenko/laravel-admin@v1.9.0
 - pkg:composer/dskripchenko/laravel-admin@v1.9.1
 - pkg:composer/dskripchenko/laravel-admin@v1.9.2
