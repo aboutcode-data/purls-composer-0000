@@ -9,6 +9,10 @@
 - pkg:composer/emild/laravel-livewire-tables@1.21.0
 - pkg:composer/emild/laravel-livewire-tables@1.21.1
 - pkg:composer/emild/laravel-livewire-tables@1.21.3
+- pkg:composer/emild/laravel-livewire-tables@2.0.0
+- pkg:composer/emild/laravel-livewire-tables@3.0.0
+- pkg:composer/emild/laravel-livewire-tables@3.0.1
+- pkg:composer/emild/laravel-livewire-tables@3.0.2
 - pkg:composer/emild/laravel-livewire-tables@v0.1.0
 - pkg:composer/emild/laravel-livewire-tables@v0.1.1
 - pkg:composer/emild/laravel-livewire-tables@v0.1.2
