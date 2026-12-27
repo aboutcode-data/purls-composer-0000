@@ -45,6 +45,10 @@
 - pkg:composer/do1emu/module-zeiterfassung@v1.31.0
 - pkg:composer/do1emu/module-zeiterfassung@v1.31.1
 - pkg:composer/do1emu/module-zeiterfassung@v1.32.0
+- pkg:composer/do1emu/module-zeiterfassung@v1.33.0
+- pkg:composer/do1emu/module-zeiterfassung@v1.33.1
+- pkg:composer/do1emu/module-zeiterfassung@v1.33.2
+- pkg:composer/do1emu/module-zeiterfassung@v1.34.0
 - pkg:composer/do1emu/module-zeiterfassung@v1.4.0
 - pkg:composer/do1emu/module-zeiterfassung@v1.5.0
 - pkg:composer/do1emu/module-zeiterfassung@v1.5.1
