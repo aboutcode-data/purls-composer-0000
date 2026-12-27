@@ -17,3 +17,4 @@
 - pkg:composer/facile-it/php-openid-client@1.0.0
 - pkg:composer/facile-it/php-openid-client@1.1.0
 - pkg:composer/facile-it/php-openid-client@1.1.1
+- pkg:composer/facile-it/php-openid-client@1.2.0
