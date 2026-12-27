@@ -1,3 +1,4 @@
 - pkg:composer/duzhenlin/laravel-scout-for-elasticsearch@1.0.0
 - pkg:composer/duzhenlin/laravel-scout-for-elasticsearch@1.0.1
 - pkg:composer/duzhenlin/laravel-scout-for-elasticsearch@1.0.2
+- pkg:composer/duzhenlin/laravel-scout-for-elasticsearch@v2.0.0
