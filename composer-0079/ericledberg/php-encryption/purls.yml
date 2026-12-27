@@ -1,1 +1,2 @@
 - pkg:composer/ericledberg/php-encryption@v0.2alpha
+- pkg:composer/ericledberg/php-encryption@v0.4
