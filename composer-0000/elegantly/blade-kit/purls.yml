@@ -64,6 +64,12 @@
 - pkg:composer/elegantly/blade-kit@v3.14.0
 - pkg:composer/elegantly/blade-kit@v3.15.0
 - pkg:composer/elegantly/blade-kit@v3.15.1
+- pkg:composer/elegantly/blade-kit@v3.16.0
+- pkg:composer/elegantly/blade-kit@v3.16.1
+- pkg:composer/elegantly/blade-kit@v3.16.2
+- pkg:composer/elegantly/blade-kit@v3.17.0
+- pkg:composer/elegantly/blade-kit@v3.17.1
+- pkg:composer/elegantly/blade-kit@v3.18.0
 - pkg:composer/elegantly/blade-kit@v3.2.0
 - pkg:composer/elegantly/blade-kit@v3.2.1
 - pkg:composer/elegantly/blade-kit@v3.3.0
@@ -90,3 +96,7 @@
 - pkg:composer/elegantly/blade-kit@v3.9.7
 - pkg:composer/elegantly/blade-kit@v3.9.8
 - pkg:composer/elegantly/blade-kit@v3.9.9
+- pkg:composer/elegantly/blade-kit@v4.0.0
+- pkg:composer/elegantly/blade-kit@v4.1.0
+- pkg:composer/elegantly/blade-kit@v4.2.0
+- pkg:composer/elegantly/blade-kit@v4.3.0

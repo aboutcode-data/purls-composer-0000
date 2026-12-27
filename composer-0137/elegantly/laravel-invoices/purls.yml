@@ -105,3 +105,5 @@
 - pkg:composer/elegantly/laravel-invoices@v6.1.2
 - pkg:composer/elegantly/laravel-invoices@v6.2.0
 - pkg:composer/elegantly/laravel-invoices@v6.3.0
+- pkg:composer/elegantly/laravel-invoices@v6.4.0
+- pkg:composer/elegantly/laravel-invoices@v6.4.1
