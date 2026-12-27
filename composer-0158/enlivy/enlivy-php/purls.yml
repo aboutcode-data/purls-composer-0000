@@ -27,3 +27,4 @@
 - pkg:composer/enlivy/enlivy-php@4.0.0
 - pkg:composer/enlivy/enlivy-php@4.1.0
 - pkg:composer/enlivy/enlivy-php@4.2.0
+- pkg:composer/enlivy/enlivy-php@5.0.0
