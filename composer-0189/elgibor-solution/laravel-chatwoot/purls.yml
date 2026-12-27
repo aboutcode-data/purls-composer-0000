@@ -1,1 +1,5 @@
 - pkg:composer/elgibor-solution/laravel-chatwoot@1.0.0
+- pkg:composer/elgibor-solution/laravel-chatwoot@2.0.0
+- pkg:composer/elgibor-solution/laravel-chatwoot@2.0.1
+- pkg:composer/elgibor-solution/laravel-chatwoot@2.1.0
+- pkg:composer/elgibor-solution/laravel-chatwoot@3.0.0

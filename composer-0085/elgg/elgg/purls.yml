@@ -227,6 +227,7 @@
 - pkg:composer/elgg/elgg@6.3.1
 - pkg:composer/elgg/elgg@6.3.10
 - pkg:composer/elgg/elgg@6.3.11
+- pkg:composer/elgg/elgg@6.3.12
 - pkg:composer/elgg/elgg@6.3.2
 - pkg:composer/elgg/elgg@6.3.3
 - pkg:composer/elgg/elgg@6.3.4
@@ -247,3 +248,5 @@
 - pkg:composer/elgg/elgg@7.1.2
 - pkg:composer/elgg/elgg@7.1.3
 - pkg:composer/elgg/elgg@7.1.4
+- pkg:composer/elgg/elgg@7.1.5
+- pkg:composer/elgg/elgg@7.2.0
