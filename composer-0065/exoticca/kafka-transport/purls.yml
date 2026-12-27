@@ -20,3 +20,4 @@
 - pkg:composer/exoticca/kafka-transport@0.2.5
 - pkg:composer/exoticca/kafka-transport@0.2.6
 - pkg:composer/exoticca/kafka-transport@0.2.7
+- pkg:composer/exoticca/kafka-transport@0.3.0
