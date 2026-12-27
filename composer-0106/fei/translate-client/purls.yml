@@ -17,3 +17,4 @@
 - pkg:composer/fei/translate-client@v1.3.0
 - pkg:composer/fei/translate-client@v1.7.0
 - pkg:composer/fei/translate-client@v1.8.0
+- pkg:composer/fei/translate-client@v2.0.0

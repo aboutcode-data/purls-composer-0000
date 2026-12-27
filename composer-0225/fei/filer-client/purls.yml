@@ -18,3 +18,4 @@
 - pkg:composer/fei/filer-client@v2.0.2
 - pkg:composer/fei/filer-client@v3.0.0
 - pkg:composer/fei/filer-client@v3.0.1
+- pkg:composer/fei/filer-client@v4.0.0

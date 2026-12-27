@@ -9,3 +9,4 @@
 - pkg:composer/fei/payment-client@v1.1.1
 - pkg:composer/fei/payment-client@v1.1.2
 - pkg:composer/fei/payment-client@v1.2.0
+- pkg:composer/fei/payment-client@v2.0.0
