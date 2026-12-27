@@ -140,3 +140,5 @@
 - pkg:composer/gcgov/framework@v7.3.0
 - pkg:composer/gcgov/framework@v7.3.1
 - pkg:composer/gcgov/framework@v7.3.2
+- pkg:composer/gcgov/framework@v7.3.3
+- pkg:composer/gcgov/framework@v7.3.4
