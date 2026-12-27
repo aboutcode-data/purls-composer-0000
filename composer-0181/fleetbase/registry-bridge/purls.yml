@@ -40,3 +40,6 @@
 - pkg:composer/fleetbase/registry-bridge@0.4.3
 - pkg:composer/fleetbase/registry-bridge@0.4.4
 - pkg:composer/fleetbase/registry-bridge@0.5.0
+- pkg:composer/fleetbase/registry-bridge@0.5.1
+- pkg:composer/fleetbase/registry-bridge@0.5.2
+- pkg:composer/fleetbase/registry-bridge@0.6.0
