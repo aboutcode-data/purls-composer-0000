@@ -53,4 +53,5 @@
 - pkg:composer/friendsofsymfony/jsrouting-bundle@3.5.2
 - pkg:composer/friendsofsymfony/jsrouting-bundle@3.6.0
 - pkg:composer/friendsofsymfony/jsrouting-bundle@3.6.1
+- pkg:composer/friendsofsymfony/jsrouting-bundle@3.6.2
 - pkg:composer/friendsofsymfony/jsrouting-bundle@v2.5.2
