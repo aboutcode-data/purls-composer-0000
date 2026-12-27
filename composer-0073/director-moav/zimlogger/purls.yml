@@ -5,3 +5,4 @@
 - pkg:composer/director-moav/zimlogger@v1.2.1
 - pkg:composer/director-moav/zimlogger@v2.0.0
 - pkg:composer/director-moav/zimlogger@v2.0.1
+- pkg:composer/director-moav/zimlogger@v3.0.0
