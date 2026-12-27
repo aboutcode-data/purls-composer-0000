@@ -4,6 +4,15 @@
 - pkg:composer/fungku/hubspot-php@3.2.0
 - pkg:composer/fungku/hubspot-php@3.2.1
 - pkg:composer/fungku/hubspot-php@4.0.1
+- pkg:composer/fungku/hubspot-php@4.0.2
+- pkg:composer/fungku/hubspot-php@5.0.0
+- pkg:composer/fungku/hubspot-php@5.0.1
+- pkg:composer/fungku/hubspot-php@5.1.0
+- pkg:composer/fungku/hubspot-php@5.1.1
+- pkg:composer/fungku/hubspot-php@5.2.0
+- pkg:composer/fungku/hubspot-php@5.3.0
+- pkg:composer/fungku/hubspot-php@5.4.0
+- pkg:composer/fungku/hubspot-php@5.5.0
 - pkg:composer/fungku/hubspot-php@v0.1.0
 - pkg:composer/fungku/hubspot-php@v0.1.1
 - pkg:composer/fungku/hubspot-php@v0.2
