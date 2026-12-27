@@ -1,1 +1,3 @@
 - pkg:composer/cmspaca/rt-simpleosm@v5.0.0
+- pkg:composer/cmspaca/rt-simpleosm@v6.0.0
+- pkg:composer/cmspaca/rt-simpleosm@v7.0.0
