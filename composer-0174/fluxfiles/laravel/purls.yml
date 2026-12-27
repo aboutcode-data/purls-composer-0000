@@ -83,3 +83,12 @@
 - pkg:composer/fluxfiles/laravel@v1.1.8
 - pkg:composer/fluxfiles/laravel@v1.1.9
 - pkg:composer/fluxfiles/laravel@v1.2.0
+- pkg:composer/fluxfiles/laravel@v1.2.1
+- pkg:composer/fluxfiles/laravel@v1.3.0
+- pkg:composer/fluxfiles/laravel@v1.4.0
+- pkg:composer/fluxfiles/laravel@v1.5.0
+- pkg:composer/fluxfiles/laravel@v1.6.0
+- pkg:composer/fluxfiles/laravel@v1.6.1
+- pkg:composer/fluxfiles/laravel@v1.6.2
+- pkg:composer/fluxfiles/laravel@v2.0.0
+- pkg:composer/fluxfiles/laravel@v2.0.1
