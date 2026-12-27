@@ -7,6 +7,7 @@
 - pkg:composer/drupal/rightup@1.0.11
 - pkg:composer/drupal/rightup@1.0.12
 - pkg:composer/drupal/rightup@1.0.13
+- pkg:composer/drupal/rightup@1.0.14
 - pkg:composer/drupal/rightup@1.0.2
 - pkg:composer/drupal/rightup@1.0.3
 - pkg:composer/drupal/rightup@1.0.4
