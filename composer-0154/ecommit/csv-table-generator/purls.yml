@@ -7,3 +7,4 @@
 - pkg:composer/ecommit/csv-table-generator@v1.3.0
 - pkg:composer/ecommit/csv-table-generator@v2.0.0
 - pkg:composer/ecommit/csv-table-generator@v2.0.1
+- pkg:composer/ecommit/csv-table-generator@v2.1.0
