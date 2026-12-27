@@ -6,3 +6,4 @@
 - pkg:composer/foundry-co/laravel-snowflake@v0.3
 - pkg:composer/foundry-co/laravel-snowflake@v0.3.1
 - pkg:composer/foundry-co/laravel-snowflake@v0.3.2
+- pkg:composer/foundry-co/laravel-snowflake@v0.4
