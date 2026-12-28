@@ -27,3 +27,4 @@
 - pkg:composer/codebar-ag/laravel-microsoft-entra-sso@v15.0.0
 - pkg:composer/codebar-ag/laravel-microsoft-entra-sso@v15.0.1
 - pkg:composer/codebar-ag/laravel-microsoft-entra-sso@v15.1.0
+- pkg:composer/codebar-ag/laravel-microsoft-entra-sso@v15.2.0
