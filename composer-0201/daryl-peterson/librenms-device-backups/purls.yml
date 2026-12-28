@@ -8,3 +8,4 @@
 - pkg:composer/daryl-peterson/librenms-device-backups@v0.2.19-alpha
 - pkg:composer/daryl-peterson/librenms-device-backups@v0.2.20
 - pkg:composer/daryl-peterson/librenms-device-backups@v0.2.21
+- pkg:composer/daryl-peterson/librenms-device-backups@v0.2.22
