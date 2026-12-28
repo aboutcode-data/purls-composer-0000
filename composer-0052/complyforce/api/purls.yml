@@ -51,6 +51,7 @@
 - pkg:composer/complyforce/api@1.17.1-RC29571
 - pkg:composer/complyforce/api@1.17.2
 - pkg:composer/complyforce/api@1.17.2-RC29780
+- pkg:composer/complyforce/api@1.17.3-RC29912
 - pkg:composer/complyforce/api@1.5.0
 - pkg:composer/complyforce/api@1.5.0-RC20677
 - pkg:composer/complyforce/api@1.6.0-RC21065
