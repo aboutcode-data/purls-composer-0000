@@ -18,6 +18,7 @@
 - pkg:composer/fiedsch/datamanagement@1.5.1
 - pkg:composer/fiedsch/datamanagement@1.5.2
 - pkg:composer/fiedsch/datamanagement@1.6.0
+- pkg:composer/fiedsch/datamanagement@1.7.0
 - pkg:composer/fiedsch/datamanagement@v0.1.0
 - pkg:composer/fiedsch/datamanagement@v0.2.1
 - pkg:composer/fiedsch/datamanagement@v0.3.0
