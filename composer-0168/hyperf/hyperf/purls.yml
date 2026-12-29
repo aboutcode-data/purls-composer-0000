@@ -371,3 +371,4 @@
 - pkg:composer/hyperf/hyperf@v3.2.6
 - pkg:composer/hyperf/hyperf@v3.2.7
 - pkg:composer/hyperf/hyperf@v3.2.8
+- pkg:composer/hyperf/hyperf@v3.2.9
