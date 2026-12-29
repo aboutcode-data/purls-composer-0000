@@ -149,6 +149,7 @@
 - pkg:composer/getpop/filestore@20.0.2
 - pkg:composer/getpop/filestore@21.0.0
 - pkg:composer/getpop/filestore@21.1.0
+- pkg:composer/getpop/filestore@22.0.0
 - pkg:composer/getpop/filestore@3.0.0
 - pkg:composer/getpop/filestore@4.0.0
 - pkg:composer/getpop/filestore@4.0.1

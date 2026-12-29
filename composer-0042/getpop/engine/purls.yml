@@ -143,6 +143,7 @@
 - pkg:composer/getpop/engine@20.0.2
 - pkg:composer/getpop/engine@21.0.0
 - pkg:composer/getpop/engine@21.1.0
+- pkg:composer/getpop/engine@22.0.0
 - pkg:composer/getpop/engine@3.0.0
 - pkg:composer/getpop/engine@4.0.0
 - pkg:composer/getpop/engine@4.0.1

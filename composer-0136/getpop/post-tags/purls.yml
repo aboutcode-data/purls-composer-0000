@@ -143,6 +143,7 @@
 - pkg:composer/getpop/post-tags@20.0.2
 - pkg:composer/getpop/post-tags@21.0.0
 - pkg:composer/getpop/post-tags@21.1.0
+- pkg:composer/getpop/post-tags@22.0.0
 - pkg:composer/getpop/post-tags@3.0.0
 - pkg:composer/getpop/post-tags@4.0.0
 - pkg:composer/getpop/post-tags@4.0.1
