@@ -30,3 +30,4 @@
 - pkg:composer/google/cloud-gsuite-addons@v1.2.3
 - pkg:composer/google/cloud-gsuite-addons@v1.3.0
 - pkg:composer/google/cloud-gsuite-addons@v1.4.0
+- pkg:composer/google/cloud-gsuite-addons@v1.5.0
