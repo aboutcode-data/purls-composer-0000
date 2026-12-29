@@ -76,3 +76,4 @@
 - pkg:composer/digbly/cms@v3.4.2
 - pkg:composer/digbly/cms@v6.0.0
 - pkg:composer/digbly/cms@v6.0.1
+- pkg:composer/digbly/cms@v6.0.2
