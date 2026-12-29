@@ -143,6 +143,7 @@
 - pkg:composer/getpop/usermeta-wp@20.0.2
 - pkg:composer/getpop/usermeta-wp@21.0.0
 - pkg:composer/getpop/usermeta-wp@21.1.0
+- pkg:composer/getpop/usermeta-wp@22.0.0
 - pkg:composer/getpop/usermeta-wp@3.0.0
 - pkg:composer/getpop/usermeta-wp@4.0.0
 - pkg:composer/getpop/usermeta-wp@4.0.1
