@@ -135,6 +135,7 @@
 - pkg:composer/finaegis/core-banking-prototype-laravel@v7.20.8
 - pkg:composer/finaegis/core-banking-prototype-laravel@v7.20.9
 - pkg:composer/finaegis/core-banking-prototype-laravel@v7.21.1
+- pkg:composer/finaegis/core-banking-prototype-laravel@v7.22.0
 - pkg:composer/finaegis/core-banking-prototype-laravel@v7.8.0
 - pkg:composer/finaegis/core-banking-prototype-laravel@v7.8.1
 - pkg:composer/finaegis/core-banking-prototype-laravel@v7.8.2
