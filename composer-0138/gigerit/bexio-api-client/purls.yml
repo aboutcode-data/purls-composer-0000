@@ -33,6 +33,14 @@
 - pkg:composer/gigerit/bexio-api-client@v4.12.4
 - pkg:composer/gigerit/bexio-api-client@v4.12.5
 - pkg:composer/gigerit/bexio-api-client@v4.13.0
+- pkg:composer/gigerit/bexio-api-client@v4.14.0
+- pkg:composer/gigerit/bexio-api-client@v4.14.1
+- pkg:composer/gigerit/bexio-api-client@v4.14.2
+- pkg:composer/gigerit/bexio-api-client@v4.14.3
+- pkg:composer/gigerit/bexio-api-client@v4.14.4
+- pkg:composer/gigerit/bexio-api-client@v4.14.5
+- pkg:composer/gigerit/bexio-api-client@v4.14.6
+- pkg:composer/gigerit/bexio-api-client@v4.14.7
 - pkg:composer/gigerit/bexio-api-client@v4.2.0
 - pkg:composer/gigerit/bexio-api-client@v4.2.1
 - pkg:composer/gigerit/bexio-api-client@v4.3.0
