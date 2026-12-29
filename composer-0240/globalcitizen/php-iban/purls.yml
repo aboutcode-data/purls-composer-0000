@@ -82,3 +82,5 @@
 - pkg:composer/globalcitizen/php-iban@v5.03b
 - pkg:composer/globalcitizen/php-iban@v5.1.0
 - pkg:composer/globalcitizen/php-iban@v5.1.1
+- pkg:composer/globalcitizen/php-iban@v5.1.2
+- pkg:composer/globalcitizen/php-iban@v5.1.3
