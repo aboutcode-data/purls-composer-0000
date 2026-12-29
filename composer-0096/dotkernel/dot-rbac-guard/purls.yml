@@ -24,5 +24,6 @@
 - pkg:composer/dotkernel/dot-rbac-guard@4.1.0
 - pkg:composer/dotkernel/dot-rbac-guard@4.2.0
 - pkg:composer/dotkernel/dot-rbac-guard@4.2.1
+- pkg:composer/dotkernel/dot-rbac-guard@5.0.0
 - pkg:composer/dotkernel/dot-rbac-guard@v1.0.0
 - pkg:composer/dotkernel/dot-rbac-guard@v2.0.0
