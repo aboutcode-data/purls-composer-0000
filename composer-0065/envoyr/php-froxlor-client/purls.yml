@@ -2,3 +2,5 @@
 - pkg:composer/envoyr/php-froxlor-client@2.0.10-alpha%2B2
 - pkg:composer/envoyr/php-froxlor-client@3.0.0
 - pkg:composer/envoyr/php-froxlor-client@3.0.0-alpha%2B2
+- pkg:composer/envoyr/php-froxlor-client@4.0.0
+- pkg:composer/envoyr/php-froxlor-client@5.0.0
