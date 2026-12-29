@@ -11,7 +11,13 @@
 - pkg:composer/goldnead/statamic-products@v1.17.0
 - pkg:composer/goldnead/statamic-products@v1.17.1
 - pkg:composer/goldnead/statamic-products@v1.18.0
+- pkg:composer/goldnead/statamic-products@v1.19.0
 - pkg:composer/goldnead/statamic-products@v1.2.0
+- pkg:composer/goldnead/statamic-products@v1.20.0
+- pkg:composer/goldnead/statamic-products@v1.20.1
+- pkg:composer/goldnead/statamic-products@v1.20.2
+- pkg:composer/goldnead/statamic-products@v1.21.0
+- pkg:composer/goldnead/statamic-products@v1.21.1
 - pkg:composer/goldnead/statamic-products@v1.3.0
 - pkg:composer/goldnead/statamic-products@v1.4.0
 - pkg:composer/goldnead/statamic-products@v1.5.0

@@ -24,6 +24,10 @@
 - pkg:composer/goldnead/statamic-offers@v1.21.0
 - pkg:composer/goldnead/statamic-offers@v1.21.1
 - pkg:composer/goldnead/statamic-offers@v1.22.0
+- pkg:composer/goldnead/statamic-offers@v1.23.0
+- pkg:composer/goldnead/statamic-offers@v1.23.1
+- pkg:composer/goldnead/statamic-offers@v1.24.0
+- pkg:composer/goldnead/statamic-offers@v1.24.1
 - pkg:composer/goldnead/statamic-offers@v1.3.0
 - pkg:composer/goldnead/statamic-offers@v1.4.0
 - pkg:composer/goldnead/statamic-offers@v1.5.0
