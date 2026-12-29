@@ -66,3 +66,4 @@
 - pkg:composer/dmorenof/sdk-runtime@v2.1.0
 - pkg:composer/dmorenof/sdk-runtime@v3.0.0
 - pkg:composer/dmorenof/sdk-runtime@v4.0.0
+- pkg:composer/dmorenof/sdk-runtime@v5.0.0
