@@ -206,6 +206,8 @@
 - pkg:composer/dskripchenko/laravel-admin@v1.81.0
 - pkg:composer/dskripchenko/laravel-admin@v1.81.1
 - pkg:composer/dskripchenko/laravel-admin@v1.82.0
+- pkg:composer/dskripchenko/laravel-admin@v1.82.1
+- pkg:composer/dskripchenko/laravel-admin@v1.83.0
 - pkg:composer/dskripchenko/laravel-admin@v1.9.0
 - pkg:composer/dskripchenko/laravel-admin@v1.9.1
 - pkg:composer/dskripchenko/laravel-admin@v1.9.2
