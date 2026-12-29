@@ -27,3 +27,5 @@
 - pkg:composer/helsingborg-stad/modularity-timeline@5.1.0
 - pkg:composer/helsingborg-stad/modularity-timeline@5.1.2
 - pkg:composer/helsingborg-stad/modularity-timeline@5.1.4
+- pkg:composer/helsingborg-stad/modularity-timeline@5.1.6
+- pkg:composer/helsingborg-stad/modularity-timeline@5.1.8
