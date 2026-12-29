@@ -8,3 +8,4 @@
 - pkg:composer/ergebnis/rector-config@0.6.1
 - pkg:composer/ergebnis/rector-config@0.7.0
 - pkg:composer/ergebnis/rector-config@0.8.0
+- pkg:composer/ergebnis/rector-config@0.9.0
