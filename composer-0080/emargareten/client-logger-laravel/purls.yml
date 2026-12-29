@@ -6,3 +6,4 @@
 - pkg:composer/emargareten/client-logger-laravel@v0.0.6
 - pkg:composer/emargareten/client-logger-laravel@v0.0.7
 - pkg:composer/emargareten/client-logger-laravel@v0.0.8
+- pkg:composer/emargareten/client-logger-laravel@v0.1.0
