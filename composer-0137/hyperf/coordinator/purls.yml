@@ -30,3 +30,4 @@
 - pkg:composer/hyperf/coordinator@v3.2.0-alpha.4
 - pkg:composer/hyperf/coordinator@v3.2.1
 - pkg:composer/hyperf/coordinator@v3.2.1.1
+- pkg:composer/hyperf/coordinator@v3.2.9
