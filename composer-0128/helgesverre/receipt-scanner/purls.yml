@@ -6,3 +6,6 @@
 - pkg:composer/helgesverre/receipt-scanner@v2.0.1
 - pkg:composer/helgesverre/receipt-scanner@v3.0.0
 - pkg:composer/helgesverre/receipt-scanner@v3.1.0
+- pkg:composer/helgesverre/receipt-scanner@v3.2.0
+- pkg:composer/helgesverre/receipt-scanner@v4.0.0
+- pkg:composer/helgesverre/receipt-scanner@v4.1.0
