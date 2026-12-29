@@ -60,3 +60,4 @@
 - pkg:composer/hotspotbilling/phpnuxbill@2025.2.3
 - pkg:composer/hotspotbilling/phpnuxbill@2025.3.10
 - pkg:composer/hotspotbilling/phpnuxbill@2025.3.13
+- pkg:composer/hotspotbilling/phpnuxbill@2027.1.1
