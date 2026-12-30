@@ -33,6 +33,7 @@
 - pkg:composer/initbiz/seostorm-plugin@4.8.3
 - pkg:composer/initbiz/seostorm-plugin@4.8.4
 - pkg:composer/initbiz/seostorm-plugin@4.9.0
+- pkg:composer/initbiz/seostorm-plugin@5.10.0
 - pkg:composer/initbiz/seostorm-plugin@5.3.0
 - pkg:composer/initbiz/seostorm-plugin@5.3.1
 - pkg:composer/initbiz/seostorm-plugin@5.3.2
@@ -58,3 +59,7 @@
 - pkg:composer/initbiz/seostorm-plugin@5.7.1
 - pkg:composer/initbiz/seostorm-plugin@5.7.2
 - pkg:composer/initbiz/seostorm-plugin@5.7.3
+- pkg:composer/initbiz/seostorm-plugin@5.8.0
+- pkg:composer/initbiz/seostorm-plugin@5.8.1
+- pkg:composer/initbiz/seostorm-plugin@5.8.2
+- pkg:composer/initbiz/seostorm-plugin@5.9.0
