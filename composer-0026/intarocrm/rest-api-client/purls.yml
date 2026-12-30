@@ -124,6 +124,7 @@
 - pkg:composer/intarocrm/rest-api-client@v6.15.9
 - pkg:composer/intarocrm/rest-api-client@v6.16.0
 - pkg:composer/intarocrm/rest-api-client@v6.16.1
+- pkg:composer/intarocrm/rest-api-client@v6.17.0
 - pkg:composer/intarocrm/rest-api-client@v6.2.0
 - pkg:composer/intarocrm/rest-api-client@v6.2.1
 - pkg:composer/intarocrm/rest-api-client@v6.2.2
