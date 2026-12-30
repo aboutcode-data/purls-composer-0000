@@ -59,3 +59,4 @@
 - pkg:composer/innmind/http@8.0.0
 - pkg:composer/innmind/http@9.0.0
 - pkg:composer/innmind/http@9.1.0
+- pkg:composer/innmind/http@9.2.0
