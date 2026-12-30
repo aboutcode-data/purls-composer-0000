@@ -1,4 +1,9 @@
 - pkg:composer/in2code/in2mcp@1.0.0
+- pkg:composer/in2code/in2mcp@10.0.0
+- pkg:composer/in2code/in2mcp@11.0.0
+- pkg:composer/in2code/in2mcp@12.0.0
+- pkg:composer/in2code/in2mcp@12.1.0
+- pkg:composer/in2code/in2mcp@13.0.0
 - pkg:composer/in2code/in2mcp@2.0.0
 - pkg:composer/in2code/in2mcp@2.1.0
 - pkg:composer/in2code/in2mcp@2.2.0
