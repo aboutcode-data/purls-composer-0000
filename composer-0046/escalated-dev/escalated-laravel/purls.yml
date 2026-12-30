@@ -55,6 +55,8 @@
 - pkg:composer/escalated-dev/escalated-laravel@v1.9.26
 - pkg:composer/escalated-dev/escalated-laravel@v1.9.26.1
 - pkg:composer/escalated-dev/escalated-laravel@v1.9.27
+- pkg:composer/escalated-dev/escalated-laravel@v1.9.27.1
+- pkg:composer/escalated-dev/escalated-laravel@v1.9.28
 - pkg:composer/escalated-dev/escalated-laravel@v1.9.3
 - pkg:composer/escalated-dev/escalated-laravel@v1.9.4
 - pkg:composer/escalated-dev/escalated-laravel@v1.9.5
