@@ -41,6 +41,8 @@
 - pkg:composer/gigerit/bexio-api-client@v4.14.5
 - pkg:composer/gigerit/bexio-api-client@v4.14.6
 - pkg:composer/gigerit/bexio-api-client@v4.14.7
+- pkg:composer/gigerit/bexio-api-client@v4.14.8
+- pkg:composer/gigerit/bexio-api-client@v4.14.9
 - pkg:composer/gigerit/bexio-api-client@v4.2.0
 - pkg:composer/gigerit/bexio-api-client@v4.2.1
 - pkg:composer/gigerit/bexio-api-client@v4.3.0
