@@ -6,3 +6,4 @@
 - pkg:composer/erseco/mysql-sqlite-bridge@v0.2.3
 - pkg:composer/erseco/mysql-sqlite-bridge@v0.2.4
 - pkg:composer/erseco/mysql-sqlite-bridge@v0.3.0
+- pkg:composer/erseco/mysql-sqlite-bridge@v0.4.0
