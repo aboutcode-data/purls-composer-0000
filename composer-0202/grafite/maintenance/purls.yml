@@ -18,3 +18,4 @@
 - pkg:composer/grafite/maintenance@v0.8.0
 - pkg:composer/grafite/maintenance@v0.8.1
 - pkg:composer/grafite/maintenance@v0.8.2
+- pkg:composer/grafite/maintenance@v1.0.0
