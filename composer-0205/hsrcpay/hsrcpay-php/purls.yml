@@ -4,3 +4,4 @@
 - pkg:composer/hsrcpay/hsrcpay-php@v2.0.0
 - pkg:composer/hsrcpay/hsrcpay-php@v3.0.0
 - pkg:composer/hsrcpay/hsrcpay-php@v4.0.0
+- pkg:composer/hsrcpay/hsrcpay-php@v4.1.0
