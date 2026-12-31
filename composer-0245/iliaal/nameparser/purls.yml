@@ -8,6 +8,8 @@
 - pkg:composer/iliaal/nameparser@1.7.3
 - pkg:composer/iliaal/nameparser@1.7.4
 - pkg:composer/iliaal/nameparser@1.8.0
+- pkg:composer/iliaal/nameparser@1.9.0
+- pkg:composer/iliaal/nameparser@1.9.1
 - pkg:composer/iliaal/nameparser@v1.0.0
 - pkg:composer/iliaal/nameparser@v1.1.0
 - pkg:composer/iliaal/nameparser@v1.2.0
