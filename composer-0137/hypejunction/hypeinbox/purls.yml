@@ -30,10 +30,13 @@
 - pkg:composer/hypejunction/hypeinbox@6.0.7
 - pkg:composer/hypejunction/hypeinbox@6.1.0
 - pkg:composer/hypejunction/hypeinbox@6.1.1
+- pkg:composer/hypejunction/hypeinbox@6.1.2
+- pkg:composer/hypejunction/hypeinbox@6.1.3
 - pkg:composer/hypejunction/hypeinbox@7.0.0
 - pkg:composer/hypejunction/hypeinbox@7.0.1
 - pkg:composer/hypejunction/hypeinbox@7.0.10
 - pkg:composer/hypejunction/hypeinbox@7.0.11
+- pkg:composer/hypejunction/hypeinbox@7.0.12
 - pkg:composer/hypejunction/hypeinbox@7.0.2
 - pkg:composer/hypejunction/hypeinbox@7.0.3
 - pkg:composer/hypejunction/hypeinbox@7.0.4
