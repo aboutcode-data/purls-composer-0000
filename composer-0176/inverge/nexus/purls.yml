@@ -10,6 +10,8 @@
 - pkg:composer/inverge/nexus@1.11.2
 - pkg:composer/inverge/nexus@1.12.0
 - pkg:composer/inverge/nexus@1.12.1
+- pkg:composer/inverge/nexus@1.13.0
+- pkg:composer/inverge/nexus@1.13.1
 - pkg:composer/inverge/nexus@1.4.0
 - pkg:composer/inverge/nexus@1.5.0
 - pkg:composer/inverge/nexus@1.5.1
