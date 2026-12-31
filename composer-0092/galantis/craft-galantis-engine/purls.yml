@@ -1,1 +1,3 @@
 - pkg:composer/galantis/craft-galantis-engine@v1.0.0
+- pkg:composer/galantis/craft-galantis-engine@v1.0.1
+- pkg:composer/galantis/craft-galantis-engine@v1.0.2
