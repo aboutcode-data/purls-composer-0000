@@ -60,6 +60,8 @@
 - pkg:composer/kipchak/driver-doctrine@1.62
 - pkg:composer/kipchak/driver-doctrine@1.63
 - pkg:composer/kipchak/driver-doctrine@1.64
+- pkg:composer/kipchak/driver-doctrine@1.65
+- pkg:composer/kipchak/driver-doctrine@1.66
 - pkg:composer/kipchak/driver-doctrine@1.7
 - pkg:composer/kipchak/driver-doctrine@1.8
 - pkg:composer/kipchak/driver-doctrine@1.9

@@ -29,6 +29,8 @@
 - pkg:composer/kipchak/driver-anthropic@2.22
 - pkg:composer/kipchak/driver-anthropic@2.23
 - pkg:composer/kipchak/driver-anthropic@2.24
+- pkg:composer/kipchak/driver-anthropic@2.25
+- pkg:composer/kipchak/driver-anthropic@2.26
 - pkg:composer/kipchak/driver-anthropic@2.3
 - pkg:composer/kipchak/driver-anthropic@2.4
 - pkg:composer/kipchak/driver-anthropic@2.5
