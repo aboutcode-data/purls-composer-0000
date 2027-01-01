@@ -1,5 +1,6 @@
 - pkg:composer/jaggx/docx-processor@v0.1.0
 - pkg:composer/jaggx/docx-processor@v0.10.0
+- pkg:composer/jaggx/docx-processor@v0.11.0
 - pkg:composer/jaggx/docx-processor@v0.2.0
 - pkg:composer/jaggx/docx-processor@v0.2.1
 - pkg:composer/jaggx/docx-processor@v0.3.0
