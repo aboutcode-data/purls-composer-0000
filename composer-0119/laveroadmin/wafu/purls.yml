@@ -1,4 +1,5 @@
 - pkg:composer/laveroadmin/wafu@v1.0.1
+- pkg:composer/laveroadmin/wafu@v1.0.10
 - pkg:composer/laveroadmin/wafu@v1.0.2
 - pkg:composer/laveroadmin/wafu@v1.0.3
 - pkg:composer/laveroadmin/wafu@v1.0.4
@@ -7,3 +8,7 @@
 - pkg:composer/laveroadmin/wafu@v1.0.7
 - pkg:composer/laveroadmin/wafu@v1.0.8
 - pkg:composer/laveroadmin/wafu@v1.0.9
+- pkg:composer/laveroadmin/wafu@v1.1.0
+- pkg:composer/laveroadmin/wafu@v1.1.1
+- pkg:composer/laveroadmin/wafu@v1.4.0
+- pkg:composer/laveroadmin/wafu@v1.5.0
