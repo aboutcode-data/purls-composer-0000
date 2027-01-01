@@ -139,7 +139,16 @@
 - pkg:composer/lakedrops/docker4drupal@v3.10.122
 - pkg:composer/lakedrops/docker4drupal@v3.10.123
 - pkg:composer/lakedrops/docker4drupal@v3.10.124
+- pkg:composer/lakedrops/docker4drupal@v3.10.125
+- pkg:composer/lakedrops/docker4drupal@v3.10.126
+- pkg:composer/lakedrops/docker4drupal@v3.10.127
+- pkg:composer/lakedrops/docker4drupal@v3.10.128
+- pkg:composer/lakedrops/docker4drupal@v3.10.129
 - pkg:composer/lakedrops/docker4drupal@v3.10.13
+- pkg:composer/lakedrops/docker4drupal@v3.10.130
+- pkg:composer/lakedrops/docker4drupal@v3.10.131
+- pkg:composer/lakedrops/docker4drupal@v3.10.132
+- pkg:composer/lakedrops/docker4drupal@v3.10.133
 - pkg:composer/lakedrops/docker4drupal@v3.10.14
 - pkg:composer/lakedrops/docker4drupal@v3.10.15
 - pkg:composer/lakedrops/docker4drupal@v3.10.16
