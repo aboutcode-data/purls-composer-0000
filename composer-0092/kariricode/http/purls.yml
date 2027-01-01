@@ -2,3 +2,9 @@
 - pkg:composer/kariricode/http@v4.1.0
 - pkg:composer/kariricode/http@v4.2.0
 - pkg:composer/kariricode/http@v5.0.0
+- pkg:composer/kariricode/http@v6.0.0
+- pkg:composer/kariricode/http@v6.0.1
+- pkg:composer/kariricode/http@v6.1.0
+- pkg:composer/kariricode/http@v6.1.1
+- pkg:composer/kariricode/http@v6.2.0
+- pkg:composer/kariricode/http@v6.3.0

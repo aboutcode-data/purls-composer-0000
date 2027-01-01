@@ -1,3 +1,6 @@
 - pkg:composer/kariricode/eventloop@v4.2.0
 - pkg:composer/kariricode/eventloop@v4.2.1
 - pkg:composer/kariricode/eventloop@v5.0.0
+- pkg:composer/kariricode/eventloop@v6.0.0
+- pkg:composer/kariricode/eventloop@v6.0.1
+- pkg:composer/kariricode/eventloop@v6.1.0
