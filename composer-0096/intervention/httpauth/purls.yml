@@ -24,3 +24,4 @@
 - pkg:composer/intervention/httpauth@5.0.0
 - pkg:composer/intervention/httpauth@5.0.1
 - pkg:composer/intervention/httpauth@5.0.2
+- pkg:composer/intervention/httpauth@5.0.3
