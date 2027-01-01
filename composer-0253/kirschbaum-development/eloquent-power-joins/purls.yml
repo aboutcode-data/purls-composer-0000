@@ -58,6 +58,7 @@
 - pkg:composer/kirschbaum-development/eloquent-power-joins@3.5.6
 - pkg:composer/kirschbaum-development/eloquent-power-joins@3.5.7
 - pkg:composer/kirschbaum-development/eloquent-power-joins@3.5.8
+- pkg:composer/kirschbaum-development/eloquent-power-joins@3.5.9
 - pkg:composer/kirschbaum-development/eloquent-power-joins@4.0.0
 - pkg:composer/kirschbaum-development/eloquent-power-joins@4.0.1
 - pkg:composer/kirschbaum-development/eloquent-power-joins@4.1.0
@@ -80,3 +81,6 @@
 - pkg:composer/kirschbaum-development/eloquent-power-joins@4.3.4
 - pkg:composer/kirschbaum-development/eloquent-power-joins@4.3.5
 - pkg:composer/kirschbaum-development/eloquent-power-joins@4.3.6
+- pkg:composer/kirschbaum-development/eloquent-power-joins@4.3.7
+- pkg:composer/kirschbaum-development/eloquent-power-joins@4.4.0
+- pkg:composer/kirschbaum-development/eloquent-power-joins@4.4.1
