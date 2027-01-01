@@ -6,3 +6,4 @@
 - pkg:composer/keboola/git-service-api-client@4.1.0
 - pkg:composer/keboola/git-service-api-client@4.2.0
 - pkg:composer/keboola/git-service-api-client@4.3.0
+- pkg:composer/keboola/git-service-api-client@4.4.0-RC1
