@@ -5,3 +5,4 @@
 - pkg:composer/key-warden/sdk@v1.5.0
 - pkg:composer/key-warden/sdk@v1.5.1
 - pkg:composer/key-warden/sdk@v1.5.2
+- pkg:composer/key-warden/sdk@v1.5.3

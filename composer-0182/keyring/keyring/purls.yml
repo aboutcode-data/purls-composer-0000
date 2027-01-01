@@ -10,3 +10,4 @@
 - pkg:composer/keyring/keyring@v0.7.1
 - pkg:composer/keyring/keyring@v0.8.0
 - pkg:composer/keyring/keyring@v0.8.1
+- pkg:composer/keyring/keyring@v0.8.2
