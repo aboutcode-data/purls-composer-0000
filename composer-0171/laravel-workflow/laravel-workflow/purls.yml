@@ -668,6 +668,7 @@
 - pkg:composer/laravel-workflow/laravel-workflow@2.50.1
 - pkg:composer/laravel-workflow/laravel-workflow@2.51.0
 - pkg:composer/laravel-workflow/laravel-workflow@2.51.1
+- pkg:composer/laravel-workflow/laravel-workflow@2.52.0
 - pkg:composer/laravel-workflow/laravel-workflow@2.6.0
 - pkg:composer/laravel-workflow/laravel-workflow@2.6.0-rc.1
 - pkg:composer/laravel-workflow/laravel-workflow@2.6.1

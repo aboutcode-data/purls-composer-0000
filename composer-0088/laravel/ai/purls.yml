@@ -62,3 +62,4 @@
 - pkg:composer/laravel/ai@v1.4.3
 - pkg:composer/laravel/ai@v1.5.0
 - pkg:composer/laravel/ai@v1.6.0
+- pkg:composer/laravel/ai@v1.7.0
