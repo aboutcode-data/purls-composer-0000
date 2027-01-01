@@ -52,3 +52,5 @@
 - pkg:composer/koh/sylius-a2a@v1.3.6
 - pkg:composer/koh/sylius-a2a@v1.3.7
 - pkg:composer/koh/sylius-a2a@v1.3.8
+- pkg:composer/koh/sylius-a2a@v1.3.9
+- pkg:composer/koh/sylius-a2a@v1.4.0

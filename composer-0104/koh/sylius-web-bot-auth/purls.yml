@@ -43,3 +43,5 @@
 - pkg:composer/koh/sylius-web-bot-auth@v1.1.8
 - pkg:composer/koh/sylius-web-bot-auth@v1.1.9
 - pkg:composer/koh/sylius-web-bot-auth@v1.2.0
+- pkg:composer/koh/sylius-web-bot-auth@v1.2.1
+- pkg:composer/koh/sylius-web-bot-auth@v1.2.2
