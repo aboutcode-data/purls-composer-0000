@@ -36,6 +36,9 @@
 - pkg:composer/j7-dev/wp-plugin-trait@0.2.19
 - pkg:composer/j7-dev/wp-plugin-trait@0.2.2
 - pkg:composer/j7-dev/wp-plugin-trait@0.2.20
+- pkg:composer/j7-dev/wp-plugin-trait@0.2.21
+- pkg:composer/j7-dev/wp-plugin-trait@0.2.22
+- pkg:composer/j7-dev/wp-plugin-trait@0.2.23
 - pkg:composer/j7-dev/wp-plugin-trait@0.2.3
 - pkg:composer/j7-dev/wp-plugin-trait@0.2.4
 - pkg:composer/j7-dev/wp-plugin-trait@0.2.5
