@@ -9,6 +9,8 @@
 - pkg:composer/johnshopkins/shared-scss@2.15.0
 - pkg:composer/johnshopkins/shared-scss@2.15.1
 - pkg:composer/johnshopkins/shared-scss@2.16.0
+- pkg:composer/johnshopkins/shared-scss@2.17.0
+- pkg:composer/johnshopkins/shared-scss@2.17.1
 - pkg:composer/johnshopkins/shared-scss@v1.0
 - pkg:composer/johnshopkins/shared-scss@v1.0.1
 - pkg:composer/johnshopkins/shared-scss@v1.1
