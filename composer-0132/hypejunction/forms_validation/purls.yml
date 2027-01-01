@@ -6,6 +6,7 @@
 - pkg:composer/hypejunction/forms_validation@4.0.0
 - pkg:composer/hypejunction/forms_validation@5.0.0
 - pkg:composer/hypejunction/forms_validation@6.0.0
+- pkg:composer/hypejunction/forms_validation@6.0.1
 - pkg:composer/hypejunction/forms_validation@7.0.0
 - pkg:composer/hypejunction/forms_validation@7.0.1
 - pkg:composer/hypejunction/forms_validation@7.0.2
