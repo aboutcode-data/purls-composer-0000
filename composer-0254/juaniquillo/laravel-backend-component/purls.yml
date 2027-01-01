@@ -4,6 +4,10 @@
 - pkg:composer/juaniquillo/laravel-backend-component@v0.11.0
 - pkg:composer/juaniquillo/laravel-backend-component@v0.12.0
 - pkg:composer/juaniquillo/laravel-backend-component@v0.12.1
+- pkg:composer/juaniquillo/laravel-backend-component@v0.13.0
+- pkg:composer/juaniquillo/laravel-backend-component@v0.13.1
+- pkg:composer/juaniquillo/laravel-backend-component@v0.14.0
+- pkg:composer/juaniquillo/laravel-backend-component@v0.14.1
 - pkg:composer/juaniquillo/laravel-backend-component@v0.2.0
 - pkg:composer/juaniquillo/laravel-backend-component@v0.2.1
 - pkg:composer/juaniquillo/laravel-backend-component@v0.3.0
