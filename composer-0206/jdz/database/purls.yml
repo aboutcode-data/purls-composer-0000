@@ -13,4 +13,7 @@
 - pkg:composer/jdz/database@2.2.1
 - pkg:composer/jdz/database@2.2.2
 - pkg:composer/jdz/database@2.3.0
+- pkg:composer/jdz/database@2.3.1
+- pkg:composer/jdz/database@2.4.0
+- pkg:composer/jdz/database@3.0.0
 - pkg:composer/jdz/database@v2.2.0
