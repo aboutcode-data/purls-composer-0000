@@ -43,3 +43,5 @@
 - pkg:composer/lava83/laravel-ddd@v1.6.0
 - pkg:composer/lava83/laravel-ddd@v1.7.0
 - pkg:composer/lava83/laravel-ddd@v1.8.0
+- pkg:composer/lava83/laravel-ddd@v1.9.0
+- pkg:composer/lava83/laravel-ddd@v1.9.1
