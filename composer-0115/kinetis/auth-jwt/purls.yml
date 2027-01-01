@@ -24,3 +24,4 @@
 - pkg:composer/kinetis/auth-jwt@v1.6.2
 - pkg:composer/kinetis/auth-jwt@v1.6.3
 - pkg:composer/kinetis/auth-jwt@v1.6.4
+- pkg:composer/kinetis/auth-jwt@v1.6.5

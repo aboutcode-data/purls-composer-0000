@@ -30,3 +30,5 @@
 - pkg:composer/kinetis/database-bridge@v1.7.5
 - pkg:composer/kinetis/database-bridge@v1.7.6
 - pkg:composer/kinetis/database-bridge@v1.8.0
+- pkg:composer/kinetis/database-bridge@v1.9.0
+- pkg:composer/kinetis/database-bridge@v1.9.1
