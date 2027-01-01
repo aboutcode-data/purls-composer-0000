@@ -15,3 +15,4 @@
 - pkg:composer/jostar/savedate-client@v0.7.5
 - pkg:composer/jostar/savedate-client@v0.7.6
 - pkg:composer/jostar/savedate-client@v0.7.7
+- pkg:composer/jostar/savedate-client@v0.8.0
