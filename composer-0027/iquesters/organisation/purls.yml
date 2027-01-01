@@ -12,6 +12,8 @@
 - pkg:composer/iquesters/organisation@v2.0.0
 - pkg:composer/iquesters/organisation@v2.1.0
 - pkg:composer/iquesters/organisation@v2.1.1
+- pkg:composer/iquesters/organisation@v2.10.0
+- pkg:composer/iquesters/organisation@v2.11.0
 - pkg:composer/iquesters/organisation@v2.2.0
 - pkg:composer/iquesters/organisation@v2.2.1
 - pkg:composer/iquesters/organisation@v2.2.2
@@ -19,3 +21,7 @@
 - pkg:composer/iquesters/organisation@v2.4.0
 - pkg:composer/iquesters/organisation@v2.5.0
 - pkg:composer/iquesters/organisation@v2.5.1
+- pkg:composer/iquesters/organisation@v2.6.0
+- pkg:composer/iquesters/organisation@v2.7.0
+- pkg:composer/iquesters/organisation@v2.8.0
+- pkg:composer/iquesters/organisation@v2.9.0
