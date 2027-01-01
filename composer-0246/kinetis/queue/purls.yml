@@ -20,6 +20,7 @@
 - pkg:composer/kinetis/queue@v1.12.2
 - pkg:composer/kinetis/queue@v1.12.3
 - pkg:composer/kinetis/queue@v1.13.0
+- pkg:composer/kinetis/queue@v1.13.1
 - pkg:composer/kinetis/queue@v1.2.0
 - pkg:composer/kinetis/queue@v1.3.0
 - pkg:composer/kinetis/queue@v1.3.1

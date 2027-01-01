@@ -28,6 +28,8 @@
 - pkg:composer/kinetis/orm@v1.19.4
 - pkg:composer/kinetis/orm@v1.19.5
 - pkg:composer/kinetis/orm@v1.2.0
+- pkg:composer/kinetis/orm@v1.20.0
+- pkg:composer/kinetis/orm@v1.20.1
 - pkg:composer/kinetis/orm@v1.3.0
 - pkg:composer/kinetis/orm@v1.4.0
 - pkg:composer/kinetis/orm@v1.5.0
