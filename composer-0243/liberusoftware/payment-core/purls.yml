@@ -1,3 +1,6 @@
+- pkg:composer/liberusoftware/payment-core@2.0.0
+- pkg:composer/liberusoftware/payment-core@2.1.0
+- pkg:composer/liberusoftware/payment-core@2.1.1
 - pkg:composer/liberusoftware/payment-core@v1.0.0
 - pkg:composer/liberusoftware/payment-core@v1.1.0
 - pkg:composer/liberusoftware/payment-core@v1.1.1
