@@ -9,6 +9,9 @@
 - pkg:composer/jurager/filterable@1.8
 - pkg:composer/jurager/filterable@1.9
 - pkg:composer/jurager/filterable@1.9.1
+- pkg:composer/jurager/filterable@1.9.10
+- pkg:composer/jurager/filterable@1.9.11
+- pkg:composer/jurager/filterable@1.9.12
 - pkg:composer/jurager/filterable@1.9.2
 - pkg:composer/jurager/filterable@1.9.3
 - pkg:composer/jurager/filterable@1.9.4
@@ -17,3 +20,7 @@
 - pkg:composer/jurager/filterable@1.9.7
 - pkg:composer/jurager/filterable@1.9.8
 - pkg:composer/jurager/filterable@1.9.9
+- pkg:composer/jurager/filterable@2.0
+- pkg:composer/jurager/filterable@2.1
+- pkg:composer/jurager/filterable@2.1.1
+- pkg:composer/jurager/filterable@2.1.2
