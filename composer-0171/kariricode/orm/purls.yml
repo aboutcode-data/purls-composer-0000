@@ -1,3 +1,12 @@
 - pkg:composer/kariricode/orm@v5.0.0
 - pkg:composer/kariricode/orm@v5.1.0
 - pkg:composer/kariricode/orm@v6.0.0
+- pkg:composer/kariricode/orm@v7.0.0
+- pkg:composer/kariricode/orm@v7.1.0
+- pkg:composer/kariricode/orm@v8.0.0
+- pkg:composer/kariricode/orm@v8.1.0
+- pkg:composer/kariricode/orm@v8.1.1
+- pkg:composer/kariricode/orm@v8.1.2
+- pkg:composer/kariricode/orm@v8.2.0
+- pkg:composer/kariricode/orm@v8.2.1
+- pkg:composer/kariricode/orm@v8.3.0
