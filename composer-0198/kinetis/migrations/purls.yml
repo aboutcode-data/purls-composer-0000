@@ -19,3 +19,7 @@
 - pkg:composer/kinetis/migrations@v1.5.6
 - pkg:composer/kinetis/migrations@v1.5.7
 - pkg:composer/kinetis/migrations@v1.6.0
+- pkg:composer/kinetis/migrations@v1.6.1
+- pkg:composer/kinetis/migrations@v1.6.2
+- pkg:composer/kinetis/migrations@v1.6.3
+- pkg:composer/kinetis/migrations@v1.6.4

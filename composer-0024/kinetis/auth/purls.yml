@@ -16,3 +16,8 @@
 - pkg:composer/kinetis/auth@v1.3.8
 - pkg:composer/kinetis/auth@v1.3.9
 - pkg:composer/kinetis/auth@v1.4.0
+- pkg:composer/kinetis/auth@v1.4.1
+- pkg:composer/kinetis/auth@v1.4.2
+- pkg:composer/kinetis/auth@v1.4.3
+- pkg:composer/kinetis/auth@v1.4.4
+- pkg:composer/kinetis/auth@v1.4.5
