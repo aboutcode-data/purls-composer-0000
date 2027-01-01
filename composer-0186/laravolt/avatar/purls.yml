@@ -57,9 +57,13 @@
 - pkg:composer/laravolt/avatar@6.2.0
 - pkg:composer/laravolt/avatar@6.3.1
 - pkg:composer/laravolt/avatar@6.4.0
+- pkg:composer/laravolt/avatar@6.4.1
 - pkg:composer/laravolt/avatar@6.5.0
 - pkg:composer/laravolt/avatar@6.5.1
+- pkg:composer/laravolt/avatar@6.5.2
 - pkg:composer/laravolt/avatar@7.0.0
+- pkg:composer/laravolt/avatar@7.0.1
 - pkg:composer/laravolt/avatar@8.0.0
 - pkg:composer/laravolt/avatar@8.0.1
 - pkg:composer/laravolt/avatar@8.0.2
+- pkg:composer/laravolt/avatar@8.0.3
