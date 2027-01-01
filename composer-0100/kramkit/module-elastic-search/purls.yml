@@ -1,0 +1,2 @@
+- pkg:composer/kramkit/module-elastic-search@v1.2.0
+- pkg:composer/kramkit/module-elastic-search@v1.2.1-rc.1
