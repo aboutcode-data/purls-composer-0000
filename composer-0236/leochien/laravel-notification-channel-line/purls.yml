@@ -2,3 +2,5 @@
 - pkg:composer/leochien/laravel-notification-channel-line@1.1.0
 - pkg:composer/leochien/laravel-notification-channel-line@1.2.0
 - pkg:composer/leochien/laravel-notification-channel-line@1.3.0
+- pkg:composer/leochien/laravel-notification-channel-line@1.4.0
+- pkg:composer/leochien/laravel-notification-channel-line@1.4.1
