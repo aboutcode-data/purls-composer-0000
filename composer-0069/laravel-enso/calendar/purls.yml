@@ -97,3 +97,4 @@
 - pkg:composer/laravel-enso/calendar@3.5.8
 - pkg:composer/laravel-enso/calendar@3.5.9
 - pkg:composer/laravel-enso/calendar@v3.5.11
+- pkg:composer/laravel-enso/calendar@v3.5.12
