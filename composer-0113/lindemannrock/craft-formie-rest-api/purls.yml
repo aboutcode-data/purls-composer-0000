@@ -24,3 +24,4 @@
 - pkg:composer/lindemannrock/craft-formie-rest-api@3.9.0
 - pkg:composer/lindemannrock/craft-formie-rest-api@4.0.0
 - pkg:composer/lindemannrock/craft-formie-rest-api@4.0.1
+- pkg:composer/lindemannrock/craft-formie-rest-api@4.0.2
