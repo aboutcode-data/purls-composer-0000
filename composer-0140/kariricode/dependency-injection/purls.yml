@@ -10,3 +10,4 @@
 - pkg:composer/kariricode/dependency-injection@v5.3.2
 - pkg:composer/kariricode/dependency-injection@v5.4.0
 - pkg:composer/kariricode/dependency-injection@v5.4.1
+- pkg:composer/kariricode/dependency-injection@v5.5.0
