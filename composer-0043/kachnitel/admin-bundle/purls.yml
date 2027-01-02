@@ -32,6 +32,7 @@
 - pkg:composer/kachnitel/admin-bundle@0.20.1
 - pkg:composer/kachnitel/admin-bundle@0.20.2
 - pkg:composer/kachnitel/admin-bundle@0.21.0
+- pkg:composer/kachnitel/admin-bundle@0.22.0
 - pkg:composer/kachnitel/admin-bundle@0.3.0
 - pkg:composer/kachnitel/admin-bundle@0.3.1
 - pkg:composer/kachnitel/admin-bundle@0.4.0
